@@ -1,0 +1,68 @@
+<dragonBones name="xushujianfla" frameRate="30" version="2.3">
+ <armature name="xushujian">
+  <bone name="图层 1">
+   <transform x="0.5" y="61" skX="180" skY="-180" scX="-1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="jian_00000.png" type="image">
+     <transform x="-16.5" y="-65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="xushujian" fadeInTime="0" duration="3" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="0.5" y="61" skX="180" skY="-180" scX="-1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="0.5" y="61" skX="180" skY="-180" scX="-1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="xushujian-chengse">
+  <bone name="图层 2">
+   <transform x="-1.5" y="60" skX="180" skY="-180" scX="-1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 2" parent="图层 2" z="0">
+    <display name="chense.png" type="image">
+     <transform x="-18.5" y="-65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="xushujian-chengse" fadeInTime="0" duration="3" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 2" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="-1.5" y="60" skX="180" skY="-180" scX="-1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="-1.5" y="60" skX="180" skY="-180" scX="-1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="xushujian-zise">
+  <bone name="图层 3">
+   <transform x="-0.5" y="57" skX="180" skY="-180" scX="-1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 3" parent="图层 3" z="0">
+    <display name="zise.png" type="image">
+     <transform x="-16.5" y="-65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="xushujian-zise" fadeInTime="0" duration="3" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="-0.5" y="57" skX="180" skY="-180" scX="-1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="-0.5" y="57" skX="180" skY="-180" scX="-1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

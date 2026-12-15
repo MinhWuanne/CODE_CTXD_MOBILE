@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Ver>0.4.1</Ver>
+
+<TemplateUI>
+    <TemplateData ID="20724716" UIType="Panel">
+        <Panel>
+            <Scale k="1"/>
+            <Rotate k="0"/>
+            <SkewX k="0"/>
+            <SkewY k="0"/>
+        </Panel>
+        <SingleModel/>
+        <Control>
+            <Name k="Panel"/>
+            <Expand k="0"/>
+            <Visible k="1"/>
+            <GrayTouch k="0"/>
+            <ClipSelf k="0"/>
+            <ClipChild k="0"/>
+            <Lock k="0"/>
+            <TemplateID k="20724716"/>
+            <TemplateVer k="1"/>
+            <TouchableMode k="0"/>
+            <ModelAlignment k="1"/>
+            <SizeCalculate k="0"/>
+            <RenderLayer k="0"/>
+            <CreateRenderLayer k="0"/>
+            <PosX k="0"/>
+            <PosY k="0"/>
+            <Width k="64"/>
+            <Height k="64"/>
+            <ActionAnchorX k="0.5"/>
+            <ActionAnchorY k="0.5"/>
+        </Control>
+    </TemplateData>
+</TemplateUI>

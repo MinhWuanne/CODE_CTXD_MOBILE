@@ -1,0 +1,63 @@
+<TextureAtlas name="zhuazi" imagePath="zhuazi_t.png">
+ <SubTexture name="assets/di/001.png" x="1445" y="1720" width="131" height="82"/>
+ <SubTexture name="assets/di/006.png" x="1043" y="1650" width="132" height="85"/>
+ <SubTexture name="assets/di/010.png" x="1886" y="1719" width="132" height="85"/>
+ <SubTexture name="assets/di/015.png" x="909" y="1720" width="132" height="85"/>
+ <SubTexture name="assets/di/019.png" x="1177" y="1650" width="132" height="85"/>
+ <SubTexture name="assets/di/024.png" x="1311" y="1713" width="132" height="85"/>
+ <SubTexture name="assets/di/028.png" x="1618" y="1632" width="132" height="85"/>
+ <SubTexture name="assets/di/033.png" x="1484" y="1632" width="132" height="86"/>
+ <SubTexture name="assets/di/037.png" x="775" y="1631" width="132" height="91"/>
+ <SubTexture name="assets/di/042.png" x="641" y="1631" width="132" height="97"/>
+ <SubTexture name="assets/di/046.png" x="507" y="1631" width="132" height="102"/>
+ <SubTexture name="assets/di/051.png" x="0" y="1630" width="132" height="107"/>
+ <SubTexture name="assets/di/055.png" x="215" y="1628" width="132" height="112"/>
+ <SubTexture name="assets/di/060.png" x="909" y="1601" width="132" height="117"/>
+ <SubTexture name="assets/di/064.png" x="1860" y="1603" width="132" height="114"/>
+ <SubTexture name="assets/di/069.png" x="1350" y="1593" width="132" height="118"/>
+ <SubTexture name="assets/di/073.png" x="349" y="1717" width="132" height="85"/>
+ <SubTexture name="补间 3" x="1752" y="1719" width="132" height="85"/>
+ <SubTexture name="补间 4" x="1618" y="1719" width="132" height="85"/>
+ <SubTexture name="assets/zhua2/001.png" x="1962" y="1200" width="79" height="61"/>
+ <SubTexture name="assets/zhua2/004.png" x="349" y="1628" width="156" height="87"/>
+ <SubTexture name="assets/zhua2/007.png" x="1165" y="1537" width="183" height="111"/>
+ <SubTexture name="assets/zhua2/010.png" x="1165" y="1399" width="215" height="136"/>
+ <SubTexture name="assets/zhua2/013.png" x="909" y="1387" width="254" height="212"/>
+ <SubTexture name="assets/zhua2/016.png" x="627" y="1378" width="280" height="251"/>
+ <SubTexture name="assets/zhua2/019.png" x="0" y="1132" width="297" height="258"/>
+ <SubTexture name="assets/zhua2/022.png" x="975" y="1120" width="304" height="265"/>
+ <SubTexture name="assets/zhua2/025.png" x="0" y="861" width="315" height="269"/>
+ <SubTexture name="assets/zhua2/028.png" x="652" y="1104" width="321" height="272"/>
+ <SubTexture name="assets/zhua2/031.png" x="1638" y="1101" width="322" height="271"/>
+ <SubTexture name="assets/zhua2/034.png" x="1337" y="578" width="331" height="269"/>
+ <SubTexture name="assets/zhua2/037.png" x="991" y="849" width="328" height="269"/>
+ <SubTexture name="assets/zhua2/040.png" x="321" y="834" width="329" height="270"/>
+ <SubTexture name="assets/zhua2/043.png" x="1005" y="576" width="330" height="271"/>
+ <SubTexture name="assets/zhua2/046.png" x="1678" y="568" width="332" height="269"/>
+ <SubTexture name="assets/zhua2/049.png" x="327" y="294" width="334" height="269"/>
+ <SubTexture name="assets/zhua2/052.png" x="327" y="565" width="335" height="267"/>
+ <SubTexture name="assets/zhua2/055.png" x="664" y="577" width="337" height="263"/>
+ <SubTexture name="补间 1" x="652" y="842" width="337" height="260"/>
+ <SubTexture name="补间 2" x="1670" y="839" width="337" height="260"/>
+ <SubTexture name="assets/zhua1/001.png" x="1962" y="1101" width="79" height="97"/>
+ <SubTexture name="assets/zhua1/004.png" x="1382" y="1399" width="156" height="192"/>
+ <SubTexture name="assets/zhua1/007.png" x="1860" y="1374" width="183" height="227"/>
+ <SubTexture name="assets/zhua1/010.png" x="0" y="1392" width="213" height="236"/>
+ <SubTexture name="assets/zhua1/013.png" x="299" y="1382" width="255" height="244"/>
+ <SubTexture name="assets/zhua1/016.png" x="1578" y="1374" width="280" height="256"/>
+ <SubTexture name="assets/zhua1/019.png" x="1281" y="1131" width="295" height="266"/>
+ <SubTexture name="assets/zhua1/022.png" x="317" y="1106" width="308" height="274"/>
+ <SubTexture name="assets/zhua1/025.png" x="1321" y="849" width="315" height="280"/>
+ <SubTexture name="assets/zhua1/028.png" x="0" y="577" width="319" height="282"/>
+ <SubTexture name="assets/zhua1/031.png" x="1005" y="293" width="323" height="281"/>
+ <SubTexture name="assets/zhua1/034.png" x="0" y="292" width="325" height="283"/>
+ <SubTexture name="assets/zhua1/037.png" x="1349" y="291" width="327" height="285"/>
+ <SubTexture name="assets/zhua1/040.png" x="675" y="288" width="328" height="287"/>
+ <SubTexture name="assets/zhua1/043.png" x="1349" y="0" width="332" height="289"/>
+ <SubTexture name="assets/zhua1/046.png" x="1015" y="0" width="332" height="291"/>
+ <SubTexture name="assets/zhua1/049.png" x="339" y="0" width="334" height="292"/>
+ <SubTexture name="assets/zhua1/052.png" x="0" y="0" width="337" height="290"/>
+ <SubTexture name="assets/zhua1/055.png" x="675" y="0" width="338" height="286"/>
+ <SubTexture name="补间 5" x="1683" y="0" width="338" height="282"/>
+ <SubTexture name="补间 6" x="1683" y="284" width="338" height="282"/>
+</TextureAtlas>

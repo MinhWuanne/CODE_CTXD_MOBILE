@@ -1,0 +1,12 @@
+<TextureAtlas name="hudun" imagePath="hudun_t.png">
+ <SubTexture name="assets/buff/001.png" x="653" y="0" width="215" height="237"/>
+ <SubTexture name="assets/buff/004.png" x="0" y="239" width="214" height="238"/>
+ <SubTexture name="assets/buff/007.png" x="436" y="0" width="215" height="237"/>
+ <SubTexture name="assets/buff/010.png" x="218" y="238" width="215" height="237"/>
+ <SubTexture name="assets/buff/013.png" x="218" y="0" width="216" height="236"/>
+ <SubTexture name="assets/buff/016.png" x="435" y="239" width="215" height="236"/>
+ <SubTexture name="assets/buff/019.png" x="432" y="477" width="214" height="236"/>
+ <SubTexture name="assets/buff/022.png" x="216" y="477" width="214" height="236"/>
+ <SubTexture name="assets/buff/025.png" x="652" y="239" width="215" height="236"/>
+ <SubTexture name="assets/buff/028.png" x="0" y="0" width="216" height="237"/>
+</TextureAtlas>

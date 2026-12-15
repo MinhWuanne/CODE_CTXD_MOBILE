@@ -1,0 +1,14 @@
+<TextureAtlas name="qiaoshanzhenhu3" imagePath="qiaoshanzhenhu3_t.png">
+ <SubTexture name="assets/xuli/003.png" x="302" y="522" width="298" height="256"/>
+ <SubTexture name="assets/xuli/005.png" x="0" y="524" width="298" height="256"/>
+ <SubTexture name="assets/xuli/007.png" x="0" y="264" width="300" height="258"/>
+ <SubTexture name="assets/xuli/009.png" x="614" y="263" width="305" height="261"/>
+ <SubTexture name="assets/xuli/011.png" x="614" y="0" width="305" height="261"/>
+ <SubTexture name="assets/xuli/013.png" x="307" y="0" width="305" height="262"/>
+ <SubTexture name="assets/xuli/015.png" x="0" y="0" width="305" height="262"/>
+ <SubTexture name="assets/xuli/017.png" x="302" y="264" width="301" height="256"/>
+ <SubTexture name="assets/xuli/019.png" x="602" y="526" width="295" height="250"/>
+ <SubTexture name="assets/xuli/021.png" x="602" y="778" width="286" height="241"/>
+ <SubTexture name="assets/xuli/023.png" x="300" y="780" width="241" height="210"/>
+ <SubTexture name="assets/xuli/025.png" x="0" y="782" width="230" height="197"/>
+</TextureAtlas>

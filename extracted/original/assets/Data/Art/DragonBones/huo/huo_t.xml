@@ -1,0 +1,17 @@
+<TextureAtlas name="huo" imagePath="huo_t.png">
+ <SubTexture name="assets/huo/001.png" x="0" y="323" width="547" height="321"/>
+ <SubTexture name="assets/huo/003.png" x="549" y="323" width="546" height="321"/>
+ <SubTexture name="assets/huo/005.png" x="0" y="0" width="552" height="321"/>
+ <SubTexture name="assets/huo/007.png" x="1106" y="0" width="550" height="321"/>
+ <SubTexture name="assets/huo/009.png" x="554" y="0" width="550" height="321"/>
+ <SubTexture name="assets/huo/011.png" x="0" y="646" width="544" height="321"/>
+ <SubTexture name="assets/huo/013.png" x="0" y="969" width="535" height="321"/>
+ <SubTexture name="assets/huo/015.png" x="1062" y="1292" width="529" height="321"/>
+ <SubTexture name="assets/huo/017.png" x="1070" y="969" width="530" height="321"/>
+ <SubTexture name="assets/huo/019.png" x="531" y="1292" width="529" height="321"/>
+ <SubTexture name="assets/huo/021.png" x="0" y="1292" width="529" height="321"/>
+ <SubTexture name="assets/huo/023.png" x="537" y="969" width="531" height="321"/>
+ <SubTexture name="assets/huo/025.png" x="1089" y="646" width="536" height="321"/>
+ <SubTexture name="assets/huo/027.png" x="546" y="646" width="541" height="321"/>
+ <SubTexture name="assets/huo/029.png" x="1097" y="323" width="544" height="321"/>
+</TextureAtlas>

@@ -1,0 +1,4 @@
+<TextureAtlas name="xinshouyindao" imagePath="xinshouyindao_t.png">
+ <SubTexture name="quansucai" x="0" y="0" width="169" height="169"/>
+ <SubTexture name="shousucai" x="0" y="171" width="149" height="139"/>
+</TextureAtlas>

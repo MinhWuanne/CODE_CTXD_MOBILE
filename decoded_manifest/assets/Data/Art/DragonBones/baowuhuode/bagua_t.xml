@@ -1,0 +1,3 @@
+<TextureAtlas name="bagua" imagePath="bagua_t.png">
+ <SubTexture name="fawef" x="0" y="0" width="600" height="700"/>
+</TextureAtlas>

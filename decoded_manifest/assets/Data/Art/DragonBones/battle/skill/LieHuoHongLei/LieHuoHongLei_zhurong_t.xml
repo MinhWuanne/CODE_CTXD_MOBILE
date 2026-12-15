@@ -1,0 +1,30 @@
+<TextureAtlas name="LieHuoHongLei_zhurong" imagePath="LieHuoHongLei_zhurong_t.png">
+ <SubTexture name="0000.png" x="452" y="1008" width="450" height="250"/>
+ <SubTexture name="0002.png" x="904" y="504" width="450" height="250"/>
+ <SubTexture name="0004.png" x="1356" y="1512" width="450" height="250"/>
+ <SubTexture name="0006.png" x="0" y="1512" width="450" height="250"/>
+ <SubTexture name="0008.png" x="1356" y="756" width="450" height="250"/>
+ <SubTexture name="0010.png" x="0" y="0" width="450" height="250"/>
+ <SubTexture name="0012.png" x="0" y="756" width="450" height="250"/>
+ <SubTexture name="0014.png" x="452" y="252" width="450" height="250"/>
+ <SubTexture name="0016.png" x="904" y="252" width="450" height="250"/>
+ <SubTexture name="0018.png" x="452" y="1260" width="450" height="250"/>
+ <SubTexture name="0020.png" x="1356" y="0" width="450" height="250"/>
+ <SubTexture name="0022.png" x="904" y="1512" width="450" height="250"/>
+ <SubTexture name="0024.png" x="904" y="756" width="450" height="250"/>
+ <SubTexture name="0026.png" x="0" y="1008" width="450" height="250"/>
+ <SubTexture name="0028.png" x="1356" y="1008" width="450" height="250"/>
+ <SubTexture name="0030.png" x="1356" y="504" width="450" height="250"/>
+ <SubTexture name="0032.png" x="0" y="1260" width="450" height="250"/>
+ <SubTexture name="0034.png" x="452" y="0" width="450" height="250"/>
+ <SubTexture name="0036.png" x="452" y="504" width="450" height="250"/>
+ <SubTexture name="0038.png" x="0" y="504" width="450" height="250"/>
+ <SubTexture name="0040.png" x="452" y="1512" width="450" height="250"/>
+ <SubTexture name="0042.png" x="1356" y="1260" width="450" height="250"/>
+ <SubTexture name="0044.png" x="904" y="0" width="450" height="250"/>
+ <SubTexture name="0046.png" x="904" y="1260" width="450" height="250"/>
+ <SubTexture name="0048.png" x="452" y="756" width="450" height="250"/>
+ <SubTexture name="0050.png" x="904" y="1008" width="450" height="250"/>
+ <SubTexture name="0052.png" x="1356" y="252" width="450" height="250"/>
+ <SubTexture name="sucai" x="0" y="252" width="450" height="250"/>
+</TextureAtlas>

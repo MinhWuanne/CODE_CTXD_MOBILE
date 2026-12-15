@@ -1,0 +1,32 @@
+<TextureAtlas name="xuanfu" imagePath="xuanfu_t.png">
+ <SubTexture name="assets/png/001.png" x="0" y="382" width="92" height="92"/>
+ <SubTexture name="assets/png/002.png" x="94" y="476" width="92" height="92"/>
+ <SubTexture name="assets/png/003.png" x="282" y="193" width="92" height="92"/>
+ <SubTexture name="assets/png/004.png" x="94" y="288" width="92" height="92"/>
+ <SubTexture name="assets/png/005.png" x="282" y="475" width="92" height="92"/>
+ <SubTexture name="assets/png/006.png" x="188" y="381" width="92" height="92"/>
+ <SubTexture name="assets/png/007.png" x="188" y="475" width="92" height="92"/>
+ <SubTexture name="assets/png/008.png" x="188" y="287" width="92" height="92"/>
+ <SubTexture name="assets/png/009.png" x="376" y="475" width="92" height="92"/>
+ <SubTexture name="assets/png/010.png" x="94" y="382" width="92" height="92"/>
+ <SubTexture name="assets/png/011.png" x="188" y="193" width="92" height="92"/>
+ <SubTexture name="assets/png/012.png" x="376" y="193" width="92" height="92"/>
+ <SubTexture name="assets/png/013.png" x="188" y="0" width="92" height="96"/>
+ <SubTexture name="assets/png/014.png" x="94" y="0" width="92" height="97"/>
+ <SubTexture name="assets/png/015.png" x="0" y="0" width="92" height="98"/>
+ <SubTexture name="assets/png/016.png" x="376" y="0" width="92" height="96"/>
+ <SubTexture name="assets/png/017.png" x="282" y="0" width="92" height="96"/>
+ <SubTexture name="assets/png/018.png" x="376" y="381" width="92" height="92"/>
+ <SubTexture name="assets/png/019.png" x="0" y="476" width="92" height="92"/>
+ <SubTexture name="assets/png/020.png" x="282" y="381" width="92" height="92"/>
+ <SubTexture name="assets/png/021.png" x="0" y="288" width="92" height="92"/>
+ <SubTexture name="assets/png/022.png" x="282" y="287" width="92" height="92"/>
+ <SubTexture name="assets/png/023.png" x="0" y="194" width="92" height="92"/>
+ <SubTexture name="assets/png/024.png" x="94" y="194" width="92" height="92"/>
+ <SubTexture name="assets/png/025.png" x="94" y="99" width="92" height="93"/>
+ <SubTexture name="assets/png/026.png" x="376" y="98" width="92" height="93"/>
+ <SubTexture name="assets/png/027.png" x="188" y="98" width="92" height="93"/>
+ <SubTexture name="assets/png/028.png" x="282" y="98" width="92" height="93"/>
+ <SubTexture name="assets/png/029.png" x="0" y="100" width="92" height="92"/>
+ <SubTexture name="assets/png/030.png" x="376" y="287" width="92" height="92"/>
+</TextureAtlas>

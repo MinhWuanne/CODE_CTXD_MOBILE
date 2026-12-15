@@ -1,0 +1,10 @@
+<TextureAtlas name="tujin" imagePath="tujin_t.png">
+ <SubTexture name="tujin_00000.png" x="202" y="0" width="200" height="150"/>
+ <SubTexture name="tujin_00001.png" x="202" y="304" width="200" height="150"/>
+ <SubTexture name="tujin_00002.png" x="0" y="0" width="200" height="150"/>
+ <SubTexture name="tujin_00003.png" x="202" y="152" width="200" height="150"/>
+ <SubTexture name="tujin_00004.png" x="202" y="456" width="200" height="150"/>
+ <SubTexture name="tujin_00005.png" x="0" y="304" width="200" height="150"/>
+ <SubTexture name="tujin_00006.png" x="0" y="456" width="200" height="150"/>
+ <SubTexture name="tujin_00007.png" x="0" y="152" width="200" height="150"/>
+</TextureAtlas>

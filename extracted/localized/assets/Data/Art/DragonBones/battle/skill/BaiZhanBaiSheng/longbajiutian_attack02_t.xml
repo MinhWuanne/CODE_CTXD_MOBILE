@@ -1,0 +1,18 @@
+<TextureAtlas name="longbajiutian_attack02" imagePath="longbajiutian_attack02_t.png">
+ <SubTexture name="wt/tx_31" x="0" y="604" width="634" height="149"/>
+ <SubTexture name="wt/tx_32" x="0" y="0" width="634" height="149"/>
+ <SubTexture name="wt/tx_33" x="1272" y="604" width="634" height="149"/>
+ <SubTexture name="wt/tx_34" x="636" y="0" width="634" height="149"/>
+ <SubTexture name="wt/tx_35" x="636" y="151" width="634" height="149"/>
+ <SubTexture name="wt/tx_36" x="1272" y="302" width="634" height="149"/>
+ <SubTexture name="wt/tx_37" x="636" y="302" width="634" height="149"/>
+ <SubTexture name="wt/tx_38" x="0" y="453" width="634" height="149"/>
+ <SubTexture name="wt/tx_39" x="0" y="755" width="634" height="149"/>
+ <SubTexture name="wt/tx_310" x="636" y="604" width="634" height="149"/>
+ <SubTexture name="wt/tx_311" x="0" y="151" width="634" height="149"/>
+ <SubTexture name="wt/tx_312" x="0" y="302" width="634" height="149"/>
+ <SubTexture name="wt/tx_313" x="636" y="453" width="634" height="149"/>
+ <SubTexture name="wt/tx_314" x="1272" y="453" width="634" height="149"/>
+ <SubTexture name="wt/tx_315" x="1272" y="151" width="634" height="149"/>
+ <SubTexture name="wt/tx_316" x="1272" y="0" width="634" height="149"/>
+</TextureAtlas>

@@ -1,0 +1,15 @@
+<TextureAtlas name="shan_xian" imagePath="shan_xian_t.png">
+ <SubTexture name="assets/shan_xian/001.png" x="382" y="0" width="380" height="379"/>
+ <SubTexture name="assets/shan_xian/002.png" x="0" y="0" width="380" height="380"/>
+ <SubTexture name="assets/shan_xian/003.png" x="764" y="0" width="348" height="347"/>
+ <SubTexture name="assets/shan_xian/004.png" x="1114" y="0" width="334" height="334"/>
+ <SubTexture name="assets/shan_xian/005.png" x="1450" y="0" width="326" height="326"/>
+ <SubTexture name="assets/shan_xian/006.png" x="1450" y="328" width="321" height="324"/>
+ <SubTexture name="assets/shan_xian/007.png" x="1114" y="336" width="320" height="322"/>
+ <SubTexture name="assets/shan_xian/008.png" x="764" y="349" width="311" height="314"/>
+ <SubTexture name="assets/shan_xian/009.png" x="382" y="381" width="304" height="305"/>
+ <SubTexture name="assets/shan_xian/010.png" x="0" y="382" width="298" height="298"/>
+ <SubTexture name="assets/shan_xian/011.png" x="1778" y="0" width="268" height="271"/>
+ <SubTexture name="assets/shan_xian/012.png" x="1778" y="273" width="213" height="213"/>
+ <SubTexture name="assets/shan_xian/013.png" x="1773" y="488" width="204" height="204"/>
+</TextureAtlas>

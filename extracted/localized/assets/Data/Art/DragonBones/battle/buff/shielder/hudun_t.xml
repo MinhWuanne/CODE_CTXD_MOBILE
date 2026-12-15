@@ -1,0 +1,12 @@
+<TextureAtlas name="hudun" imagePath="hudun_t.png">
+ <SubTexture name="dun_00032.png" x="0" y="302" width="300" height="300"/>
+ <SubTexture name="dun_00035.png" x="0" y="0" width="300" height="300"/>
+ <SubTexture name="dun_00038.png" x="604" y="302" width="300" height="300"/>
+ <SubTexture name="dun_00041.png" x="302" y="302" width="300" height="300"/>
+ <SubTexture name="dun_00044.png" x="302" y="604" width="300" height="300"/>
+ <SubTexture name="dun_00047.png" x="0" y="906" width="300" height="300"/>
+ <SubTexture name="dun_00050.png" x="604" y="604" width="300" height="300"/>
+ <SubTexture name="dun_00053.png" x="604" y="0" width="300" height="300"/>
+ <SubTexture name="dun_00056.png" x="0" y="604" width="300" height="300"/>
+ <SubTexture name="dun_00059.png" x="302" y="0" width="300" height="300"/>
+</TextureAtlas>

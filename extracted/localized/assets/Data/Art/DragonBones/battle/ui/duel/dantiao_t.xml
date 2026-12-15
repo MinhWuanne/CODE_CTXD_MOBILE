@@ -1,0 +1,14 @@
+<TextureAtlas name="dantiao" imagePath="dantiao_t.png">
+ <SubTexture name="baok_00000.png" x="677" y="250" width="250" height="250"/>
+ <SubTexture name="baok_00002.png" x="250" y="750" width="250" height="250"/>
+ <SubTexture name="baok_00004.png" x="500" y="750" width="250" height="250"/>
+ <SubTexture name="baok_00006.png" x="0" y="427" width="250" height="250"/>
+ <SubTexture name="baok_00008.png" x="677" y="0" width="250" height="250"/>
+ <SubTexture name="baok_00010.png" x="427" y="250" width="250" height="250"/>
+ <SubTexture name="baok_00012.png" x="500" y="500" width="250" height="250"/>
+ <SubTexture name="baok_00014.png" x="0" y="677" width="250" height="250"/>
+ <SubTexture name="baok_00016.png" x="427" y="0" width="250" height="250"/>
+ <SubTexture name="baok_00018.png" x="750" y="500" width="250" height="250"/>
+ <SubTexture name="baok_00020.png" x="250" y="500" width="250" height="250"/>
+ <SubTexture name="cafwaef" x="0" y="0" width="428" height="428"/>
+</TextureAtlas>

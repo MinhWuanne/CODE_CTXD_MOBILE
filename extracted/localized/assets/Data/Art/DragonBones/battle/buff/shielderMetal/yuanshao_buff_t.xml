@@ -1,0 +1,12 @@
+<TextureAtlas name="yuanshao_buff" imagePath="yuanshao_buff_t.png">
+ <SubTexture name="assets/buff_jiansui/001.png" x="0" y="0" width="321" height="284"/>
+ <SubTexture name="assets/buff_jiansui/003.png" x="323" y="0" width="309" height="277"/>
+ <SubTexture name="assets/buff_jiansui/005.png" x="634" y="0" width="268" height="253"/>
+ <SubTexture name="assets/buff_jiansui/007.png" x="634" y="255" width="239" height="271"/>
+ <SubTexture name="assets/buff_jiansui/009.png" x="323" y="279" width="232" height="253"/>
+ <SubTexture name="assets/buff_jiansui/011.png" x="0" y="286" width="255" height="186"/>
+ <SubTexture name="assets/buff_jiansui/013.png" x="779" y="528" width="219" height="200"/>
+ <SubTexture name="assets/buff_jiansui/015.png" x="0" y="474" width="220" height="203"/>
+ <SubTexture name="assets/buff_jiansui/017.png" x="557" y="528" width="220" height="202"/>
+ <SubTexture name="assets/buff_jian/001.png" x="904" y="0" width="64" height="147"/>
+</TextureAtlas>

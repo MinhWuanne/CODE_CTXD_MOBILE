@@ -1,0 +1,12 @@
+<TextureAtlas name="ewaishanghai" imagePath="ewaishanghai_t.png">
+ <SubTexture name="assets/shanghaiewai/001.png" x="731" y="0" width="247" height="263"/>
+ <SubTexture name="assets/shanghaiewai/003.png" x="0" y="687" width="313" height="348"/>
+ <SubTexture name="assets/shanghaiewai/005.png" x="0" y="0" width="367" height="366"/>
+ <SubTexture name="assets/shanghaiewai/007.png" x="369" y="343" width="357" height="344"/>
+ <SubTexture name="assets/shanghaiewai/009.png" x="369" y="0" width="360" height="341"/>
+ <SubTexture name="assets/shanghaiewai/011.png" x="0" y="368" width="359" height="317"/>
+ <SubTexture name="assets/shanghaiewai/013.png" x="315" y="689" width="355" height="270"/>
+ <SubTexture name="assets/shanghaiewai/015.png" x="0" y="1037" width="356" height="262"/>
+ <SubTexture name="assets/shanghaiewai/017.png" x="672" y="942" width="348" height="246"/>
+ <SubTexture name="assets/shanghaiewai/019.png" x="672" y="689" width="347" height="251"/>
+</TextureAtlas>

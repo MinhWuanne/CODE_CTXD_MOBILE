@@ -1,0 +1,18 @@
+<TextureAtlas name="putonggongji" imagePath="putonggongji_t.png">
+ <SubTexture name="assets/biaoxue/001.png" x="1344" y="243" width="322" height="255"/>
+ <SubTexture name="assets/biaoxue/002.png" x="1344" y="0" width="334" height="243"/>
+ <SubTexture name="assets/biaoxue/003.png" x="1678" y="0" width="334" height="243"/>
+ <SubTexture name="assets/biaoxue/004.png" x="682" y="0" width="331" height="247"/>
+ <SubTexture name="assets/biaoxue/005.png" x="1013" y="0" width="331" height="247"/>
+ <SubTexture name="assets/biaoxue/006.png" x="1666" y="243" width="331" height="245"/>
+ <SubTexture name="assets/biaoxue/007.png" x="0" y="247" width="331" height="245"/>
+ <SubTexture name="assets/biaoxue/008.png" x="341" y="0" width="341" height="247"/>
+ <SubTexture name="assets/biaoxue/009.png" x="0" y="0" width="341" height="247"/>
+ <SubTexture name="assets/biaoxue/010.png" x="331" y="486" width="327" height="239"/>
+ <SubTexture name="assets/biaoxue/011.png" x="658" y="486" width="327" height="239"/>
+ <SubTexture name="assets/biaoxue/012.png" x="666" y="247" width="335" height="239"/>
+ <SubTexture name="assets/biaoxue/013.png" x="331" y="247" width="335" height="239"/>
+ <SubTexture name="assets/biaoxue/014.png" x="1666" y="488" width="304" height="237"/>
+ <SubTexture name="assets/biaoxue/015.png" x="1001" y="247" width="329" height="240"/>
+ <SubTexture name="assets/biaoxue/016.png" x="985" y="487" width="318" height="239"/>
+</TextureAtlas>

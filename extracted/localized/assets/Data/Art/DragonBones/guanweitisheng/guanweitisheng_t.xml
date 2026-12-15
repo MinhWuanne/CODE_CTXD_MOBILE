@@ -1,0 +1,5 @@
+<TextureAtlas name="guanweitisheng" imagePath="guanweitisheng_t.png">
+ <SubTexture name="heiseyanchen" x="0" y="57" width="144" height="39"/>
+ <SubTexture name="shouhuchengchi0" x="0" y="0" width="166" height="55"/>
+ <SubTexture name="shouhuchengchi" x="0" y="97" width="141" height="39"/>
+</TextureAtlas>

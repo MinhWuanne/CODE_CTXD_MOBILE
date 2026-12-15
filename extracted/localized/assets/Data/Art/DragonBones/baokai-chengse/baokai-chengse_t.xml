@@ -1,0 +1,24 @@
+<TextureAtlas name="baokai-chengse" imagePath="baokai-chengse_t.png">
+ <SubTexture name="assets/baokai-chengse/002.png" x="804" y="402" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/003.png" x="1206" y="0" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/004.png" x="0" y="402" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/007.png" x="1608" y="0" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/010.png" x="804" y="1206" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/013.png" x="1206" y="804" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/016.png" x="804" y="804" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/019.png" x="402" y="402" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/022.png" x="1206" y="1206" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/025.png" x="804" y="0" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/028.png" x="0" y="1206" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/031.png" x="1608" y="804" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/034.png" x="402" y="0" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/037.png" x="0" y="0" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/040.png" x="1206" y="402" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/043.png" x="0" y="804" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/046.png" x="402" y="804" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/049.png" x="1608" y="402" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/052.png" x="402" y="1206" width="400" height="400"/>
+ <SubTexture name="assets/baokai-chengse/055.png" x="1608" y="1206" width="381" height="381"/>
+ <SubTexture name="assets/baokai-chengse/058.png" x="1608" y="1589" width="359" height="358"/>
+ <SubTexture name="sucai0" x="0" y="1608" width="339" height="344"/>
+</TextureAtlas>

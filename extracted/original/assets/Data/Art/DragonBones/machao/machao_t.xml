@@ -1,0 +1,27 @@
+<TextureAtlas name="machao" imagePath="machao_t.png">
+ <SubTexture name="0000.png 复制" x="1032" y="258" width="256" height="256"/>
+ <SubTexture name="0002.png 复制" x="0" y="0" width="256" height="256"/>
+ <SubTexture name="0004.png 复制" x="0" y="258" width="256" height="256"/>
+ <SubTexture name="0005.png 复制" x="1548" y="0" width="256" height="256"/>
+ <SubTexture name="0007.png 复制" x="258" y="0" width="256" height="256"/>
+ <SubTexture name="0009.png 复制" x="1290" y="0" width="256" height="256"/>
+ <SubTexture name="0011.png 复制" x="0" y="516" width="256" height="256"/>
+ <SubTexture name="0013.png 复制" x="1290" y="258" width="256" height="256"/>
+ <SubTexture name="0015.png" x="774" y="0" width="256" height="256"/>
+ <SubTexture name="hit_00000.png" x="1066" y="516" width="200" height="200"/>
+ <SubTexture name="hit_00001.png" x="864" y="516" width="200" height="200"/>
+ <SubTexture name="hit_00003.png" x="1470" y="516" width="200" height="200"/>
+ <SubTexture name="hit_00005.png" x="1806" y="0" width="200" height="200"/>
+ <SubTexture name="hit_00007.png" x="1806" y="404" width="200" height="200"/>
+ <SubTexture name="hit_00009.png" x="1268" y="516" width="200" height="200"/>
+ <SubTexture name="hit_00011.png" x="1806" y="202" width="200" height="200"/>
+ <SubTexture name="hit_00013.png" x="460" y="516" width="200" height="200"/>
+ <SubTexture name="hit_00015.png" x="662" y="516" width="200" height="200"/>
+ <SubTexture name="hit_00017.png" x="258" y="516" width="200" height="200"/>
+ <SubTexture name="0000.png 复制 8" x="516" y="258" width="256" height="256"/>
+ <SubTexture name="0002.png 复制 8" x="516" y="0" width="256" height="256"/>
+ <SubTexture name="0004.png 复制 8" x="1548" y="258" width="256" height="256"/>
+ <SubTexture name="0006.png 复制 8" x="774" y="258" width="256" height="256"/>
+ <SubTexture name="0008.png 复制 8" x="258" y="258" width="256" height="256"/>
+ <SubTexture name="0010.png 复制 8" x="1032" y="0" width="256" height="256"/>
+</TextureAtlas>

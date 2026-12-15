@@ -1,0 +1,27 @@
+<TextureAtlas name="buff" imagePath="buff_t.png">
+ <SubTexture name="assets/buff/001.png" x="165" y="708" width="152" height="165"/>
+ <SubTexture name="assets/buff/003.png" x="319" y="708" width="152" height="164"/>
+ <SubTexture name="assets/buff/005.png" x="473" y="708" width="152" height="164"/>
+ <SubTexture name="assets/buff/007.png" x="0" y="708" width="163" height="166"/>
+ <SubTexture name="assets/buff/009.png" x="708" y="706" width="171" height="171"/>
+ <SubTexture name="assets/buff/011.png" x="708" y="531" width="175" height="173"/>
+ <SubTexture name="assets/buff/013.png" x="708" y="177" width="175" height="175"/>
+ <SubTexture name="assets/buff/015.png" x="177" y="531" width="175" height="175"/>
+ <SubTexture name="assets/buff/017.png" x="177" y="0" width="175" height="175"/>
+ <SubTexture name="assets/buff/019.png" x="0" y="0" width="175" height="175"/>
+ <SubTexture name="assets/buff/021.png" x="354" y="354" width="175" height="175"/>
+ <SubTexture name="assets/buff/023.png" x="531" y="0" width="175" height="175"/>
+ <SubTexture name="assets/buff/025.png" x="531" y="531" width="175" height="175"/>
+ <SubTexture name="assets/buff/027.png" x="0" y="354" width="175" height="175"/>
+ <SubTexture name="assets/buff/029.png" x="708" y="0" width="175" height="175"/>
+ <SubTexture name="assets/buff/031.png" x="177" y="354" width="175" height="175"/>
+ <SubTexture name="assets/buff/033.png" x="0" y="531" width="175" height="175"/>
+ <SubTexture name="assets/buff/035.png" x="354" y="0" width="175" height="175"/>
+ <SubTexture name="assets/buff/037.png" x="354" y="177" width="175" height="175"/>
+ <SubTexture name="assets/buff/039.png" x="531" y="354" width="175" height="175"/>
+ <SubTexture name="assets/buff/041.png" x="354" y="531" width="175" height="175"/>
+ <SubTexture name="assets/buff/043.png" x="708" y="354" width="175" height="175"/>
+ <SubTexture name="assets/buff/045.png" x="177" y="177" width="175" height="175"/>
+ <SubTexture name="assets/buff/047.png" x="531" y="177" width="175" height="175"/>
+ <SubTexture name="assets/buff/049.png" x="0" y="177" width="175" height="175"/>
+</TextureAtlas>

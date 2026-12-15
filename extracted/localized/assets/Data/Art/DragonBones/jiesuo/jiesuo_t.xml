@@ -1,0 +1,19 @@
+<TextureAtlas name="jiesuo" imagePath="jiesuo_t.png">
+ <SubTexture name="suolian0001.png" x="1706" y="0" width="200" height="204"/>
+ <SubTexture name="suolian0002.png" x="1302" y="0" width="200" height="204"/>
+ <SubTexture name="suolian0003.png" x="1302" y="206" width="200" height="204"/>
+ <SubTexture name="suolian0004.png" x="1504" y="0" width="200" height="204"/>
+ <SubTexture name="suolian0005.png" x="1504" y="206" width="200" height="204"/>
+ <SubTexture name="assets/zhuangbeijiesuo/001.png" x="1706" y="206" width="194" height="200"/>
+ <SubTexture name="zhuangbeijiesuo_00002.png" x="822" y="0" width="326" height="329"/>
+ <SubTexture name="zhuangbeijiesuo_00004.png" x="1003" y="331" width="206" height="141"/>
+ <SubTexture name="zhuangbeijiesuo_00006.png" x="1908" y="97" width="117" height="76"/>
+ <SubTexture name="zhuangbeijiesuo_00008.png" x="0" y="0" width="820" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_000100.png" x="1908" y="175" width="62" height="69"/>
+ <SubTexture name="zhuangbeijiesuo_000120.png" x="1902" y="246" width="144" height="105"/>
+ <SubTexture name="zhuangbeijiesuo_00014.png" x="1150" y="0" width="150" height="262"/>
+ <SubTexture name="zhuangbeijiesuo_00020.png" x="1908" y="0" width="106" height="95"/>
+ <SubTexture name="zhuangbeijiesuo_00022.png 复制" x="1972" y="175" width="44" height="31"/>
+ <SubTexture name="zhuangbeijiesuo_00029.png" x="1706" y="408" width="168" height="104"/>
+ <SubTexture name="fewfwe" x="822" y="331" width="179" height="173"/>
+</TextureAtlas>

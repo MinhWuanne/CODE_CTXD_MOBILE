@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DevInfor>
+	<SinaWeibo
+		AppKey="_YMN_VARIABLE_AS_EMPTY_"
+		AppSecret="_YMN_VARIABLE_AS_EMPTY_"
+		RedirectUrl="http://www.sharesdk.cn"
+		ShareByAppClient="false" />
+	<TencentWeibo
+		AppKey="801307650"
+		AppSecret="ae36f4ee3946e1cbb98d6965b0b2ff5c"
+		Enable="true"
+		Id="2"
+		RedirectUri="http://sharesdk.cn"
+		SortId="2" />
+	<Douban Enable="false" />
+	<QZone
+		AppId="101363719"
+		AppKey="f1e6b07488e383fc2af2a7bd1f34bcfa"
+		BypassApproval="false"
+		Enable="true"
+		Id="3"
+		ShareByAppClient="true"
+		SortId="3" />
+	<Renren Enable="false" />
+	<KaiXin Enable="false" />
+	<Facebook
+		ConsumerKey="_YMN_VARIABLE_AS_EMPTY_"
+		ConsumerSecret="_YMN_VARIABLE_AS_EMPTY_"
+		RedirectUrl="https://mob.com" />
+	<Twitter Enable="false" />
+	<Evernote Enable="false" />
+	<FourSquare Enable="false" />
+	<GooglePlus Enable="false" />
+	<Instagram Enable="false" />
+	<LinkedIn Enable="false" />
+	<Tumblr Enable="false" />
+	<Email Enable="false" />
+	<ShortMessage Enable="false" />
+	<Wechat
+		AppId="wx6d0fecb143fcdc15"
+		AppSecret="ace094a9a56468638997a3ead13b02d3"
+		BypassApproval="false"
+		Enable="true"
+		Id="4"
+		MiniprogramType="0"
+		SortId="4"
+		WithShareTicket="true"
+		path="${wxShare_path}"
+		userName="_YMN_VARIABLE_AS_EMPTY_" />
+	<WechatMoments
+		AppId="wx6d0fecb143fcdc15"
+		AppSecret="ace094a9a56468638997a3ead13b02d3"
+		BypassApproval="false"
+		Enable="true"
+		Id="5"
+		SortId="5" />
+	<QQ
+		AppId="101363719"
+		AppKey="f1e6b07488e383fc2af2a7bd1f34bcfa"
+		ShareByAppClient="true" />
+	<Instapaper Enable="false" />
+	<Pocket Enable="false" />
+	<YouDao Enable="false" />
+	<Pinterest Enable="false" />
+	<Flickr Enable="false" />
+	<Dropbox Enable="false" />
+	<VKontakte Enable="false" />
+	<WechatFavorite Enable="false" />
+	<Yixin Enable="false" />
+	<YixinMoments Enable="false" />
+	<Mingdao Enable="false" />
+	<Line
+		ChannelID="_YMN_VARIABLE_AS_EMPTY_"
+		ChannelSecret="_YMN_VARIABLE_AS_EMPTY_"
+		Enable="true"
+		Id="32"
+		SortId="32" />
+	<WhatsApp Enable="true" Id="35" SortId="35" />
+	<KakaoTalk Enable="false" />
+	<KakaoStory Enable="false" />
+	<FacebookMessenger
+		AppId="_YMN_VARIABLE_AS_EMPTY_"
+		Enable="true"
+		Id="39"
+		SortId="39" />
+	<Alipay Enable="false" />
+	<AlipayMoments Enable="false" />
+	<Dingding Enable="false" />
+	<Youtube Enable="false" />
+	<Meipai Enable="false" />
+	<Telegram Enable="false" />
+	<Cmcc Enable="false" />
+	<Reddit Enable="false" />
+	<Telecom Enable="false" />
+	<Accountkit Enable="false" />
+	<Douyin Enable="false" />
+</DevInfor>

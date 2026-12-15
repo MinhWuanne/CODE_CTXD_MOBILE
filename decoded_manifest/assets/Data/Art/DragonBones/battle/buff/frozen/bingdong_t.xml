@@ -1,0 +1,12 @@
+<TextureAtlas name="bingdong" imagePath="bingdong_t.png">
+ <SubTexture name="assets/bingdong/001.png" x="596" y="516" width="298" height="250"/>
+ <SubTexture name="assets/bingdong/005.png" x="298" y="516" width="298" height="252"/>
+ <SubTexture name="assets/bingdong/009.png" x="0" y="262" width="298" height="255"/>
+ <SubTexture name="assets/bingdong/013.png" x="610" y="261" width="302" height="255"/>
+ <SubTexture name="assets/bingdong/017.png" x="610" y="0" width="303" height="261"/>
+ <SubTexture name="assets/bingdong/021.png" x="596" y="766" width="296" height="250"/>
+ <SubTexture name="assets/bingdong/025.png" x="0" y="517" width="296" height="252"/>
+ <SubTexture name="assets/bingdong/029.png" x="298" y="262" width="298" height="254"/>
+ <SubTexture name="assets/bingdong/033.png" x="306" y="0" width="304" height="262"/>
+ <SubTexture name="assets/bingdong/037.png" x="0" y="0" width="306" height="262"/>
+</TextureAtlas>

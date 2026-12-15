@@ -1,0 +1,34 @@
+<TextureAtlas name="sunshangxiang" imagePath="sunshangxiang_t.png">
+ <SubTexture name="assets/gongji2/003.png" x="1684" y="816" width="142" height="129"/>
+ <SubTexture name="assets/gongji2/006.png" x="289" y="727" width="209" height="176"/>
+ <SubTexture name="assets/gongji2/009.png" x="1157" y="712" width="225" height="193"/>
+ <SubTexture name="assets/gongji2/012.png" x="1489" y="530" width="244" height="206"/>
+ <SubTexture name="assets/gongji2/015.png" x="1763" y="193" width="276" height="218"/>
+ <SubTexture name="assets/gongji2/018.png" x="0" y="328" width="289" height="221"/>
+ <SubTexture name="assets/gongji2/021.png" x="1754" y="413" width="278" height="214"/>
+ <SubTexture name="assets/gongji2/024.png" x="291" y="328" width="291" height="218"/>
+ <SubTexture name="assets/gongji2/027.png" x="584" y="211" width="299" height="220"/>
+ <SubTexture name="assets/gongji2/030.png" x="885" y="314" width="300" height="218"/>
+ <SubTexture name="sucai0000" x="1187" y="314" width="300" height="218"/>
+ <SubTexture name="assets/hengfei-5/003.png" x="1828" y="816" width="138" height="117"/>
+ <SubTexture name="assets/hengfei-5/006.png" x="0" y="729" width="179" height="151"/>
+ <SubTexture name="assets/hengfei-5/009.png" x="813" y="714" width="216" height="171"/>
+ <SubTexture name="assets/hengfei-5/012.png" x="581" y="640" width="230" height="201"/>
+ <SubTexture name="assets/hengfei-5/015.png" x="1489" y="314" width="263" height="214"/>
+ <SubTexture name="assets/hengfei-5/018.png" x="584" y="433" width="279" height="205"/>
+ <SubTexture name="assets/hengfei-5/021.png" x="1735" y="629" width="270" height="185"/>
+ <SubTexture name="assets/hengfei-5/024.png" x="0" y="551" width="287" height="176"/>
+ <SubTexture name="assets/hengfei-5/027.png" x="291" y="548" width="288" height="177"/>
+ <SubTexture name="assets/hengfei-5/030.png" x="865" y="534" width="290" height="178"/>
+ <SubTexture name="sucai001" x="1157" y="534" width="290" height="176"/>
+ <SubTexture name="assets/hengfei/002.png" x="500" y="843" width="157" height="92"/>
+ <SubTexture name="assets/hengfei/004.png" x="659" y="887" width="375" height="114"/>
+ <SubTexture name="assets/hengfei/006.png" x="0" y="211" width="582" height="115"/>
+ <SubTexture name="assets/hengfei/008.png" x="976" y="193" width="785" height="119"/>
+ <SubTexture name="assets/hengfei/010.png" x="0" y="0" width="977" height="117"/>
+ <SubTexture name="assets/hengfei/012.png" x="0" y="119" width="974" height="90"/>
+ <SubTexture name="assets/hengfei/014.png" x="979" y="98" width="973" height="93"/>
+ <SubTexture name="assets/hengfei/016.png" x="979" y="0" width="974" height="96"/>
+ <SubTexture name="quan_00017.png" x="1513" y="738" width="169" height="121"/>
+ <SubTexture name="red_00002.png" x="1384" y="738" width="127" height="183"/>
+</TextureAtlas>

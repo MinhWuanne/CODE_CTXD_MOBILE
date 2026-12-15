@@ -1,0 +1,455 @@
+<dragonBones name="hanyuesuishi" frameRate="30" version="2.3">
+ <armature name="export/dimian">
+  <bone name="图层 1">
+   <transform x="7.8" y="-5.88" skX="0" skY="0" scX="0.742188" scY="0.742188"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="assets/dimian/001.png" type="image">
+     <transform x="-140.72" y="-104.32" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/dimian/008.png" type="image">
+     <transform x="-158.93" y="-111.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/dimian/010.png" type="image">
+     <transform x="-166.4" y="-109.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/dimian/012.png" type="image">
+     <transform x="-181.02" y="-112.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/dimian/013.png" type="image">
+     <transform x="-158.93" y="-105.62" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="sucai000" type="image">
+     <transform x="0" y="0.03" skX="0" skY="0" scX="1" scY="1" pX="118.17" pY="74.07"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="dimian" fadeInTime="0" duration="47" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="14">
+     <transform x="7.8" y="-5.88" skX="0" skY="0" scX="0.742188" scY="0.742188" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="4">
+     <transform x="3.45" y="-2.24" skX="0" skY="0" scX="0.742188" scY="0.742188" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="4">
+     <transform x="3.22" y="-3.67" skX="0" skY="0" scX="0.742188" scY="0.742188" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="4">
+     <transform x="3.97" y="-1.27" skX="0" skY="0" scX="0.742188" scY="0.742188" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="10">
+     <transform x="3.45" y="-6.34" skX="0" skY="0" scX="0.742188" scY="0.742188" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" tweenEasing="0" duration="9">
+     <transform x="3.67" y="-2.01" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="1">
+     <transform x="3.67" y="-2.01" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="export/feixing">
+  <bone name="图层 4">
+   <transform x="-1.66" y="2.31" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 4" parent="图层 4" z="0">
+    <display name="assets/feixingdilie/001.png" type="image">
+     <transform x="-144.62" y="-106.27" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/feixingdilie/003.png" type="image">
+     <transform x="-144.62" y="-110.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/feixingdilie/005.png" type="image">
+     <transform x="-144.62" y="-110.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/feixingdilie/007.png" type="image">
+     <transform x="-144.62" y="-107.9" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/feixingdilie/009.png" type="image">
+     <transform x="-141.37" y="-109.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="feixing" fadeInTime="0" duration="19" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 4" scale="1" offset="0">
+    <frame z="0" duration="4">
+     <transform x="-1.66" y="2.31" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="4">
+     <transform x="-1.66" y="-1.27" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="4">
+     <transform x="-1.66" y="-1.27" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="4">
+     <transform x="-1.66" y="1.98" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="0.94" y="0.03" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="export/qishou">
+  <bone name="图层 3">
+   <transform x="11.34" y="-99.09" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 4">
+   <transform x="5.75" y="2.67" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 3" parent="图层 3" z="0">
+    <display name="assets/qishoudun/001.png" type="image">
+     <transform x="-40.62" y="-47.77" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun/002.png" type="image">
+     <transform x="-94.9" y="-101.72" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun/003.png" type="image">
+     <transform x="-74.42" y="-112.77" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun/004.png" type="image">
+     <transform x="-74.42" y="-112.77" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun/005.png" type="image">
+     <transform x="-100.42" y="-117.32" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun/006.png" type="image">
+     <transform x="-127.4" y="-131.95" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun/007.png" type="image">
+     <transform x="-129.68" y="-141.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun/008.png" type="image">
+     <transform x="-88.72" y="-101.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun/009.png" type="image">
+     <transform x="-70.53" y="-56.55" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun/010.png" type="image">
+     <transform x="-69.55" y="-57.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun/011.png" type="image">
+     <transform x="-60.77" y="-58.17" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+   <slot name="图层 4" parent="图层 4" z="1">
+    <display name="qishi-1" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="127.3" pY="167.15"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="qishou" fadeInTime="0" duration="27" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="11.34" y="-99.09" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-33.83" y="-72.44" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="-8.16" y="-78.94" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="-8.16" y="-78.94" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="2.24" y="-76.99" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="1.27" y="-85.12" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="2">
+     <transform x="0.94" y="-84.47" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="2">
+     <transform x="-15.31" y="-69.52" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="2">
+     <transform x="4.19" y="-22.07" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="2">
+     <transform x="2.57" y="-19.47" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="10" duration="2">
+     <transform x="-5.56" y="-17.19" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="5" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 4" scale="1" offset="0">
+    <frame duration="16" displayIndex="-1"/>
+    <frame z="1" duration="5">
+     <transform x="5.75" y="2.67" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="4">
+     <transform x="5.75" y="2.67" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="5.75" y="2.67" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="export/qishou-5">
+  <bone name="图层 3">
+   <transform x="-10.01" y="-66.2" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 4">
+   <transform x="0.39" y="0.81" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 3" parent="图层 3" z="0">
+    <display name="assets/qishoudun-5/001.png" type="image">
+     <transform x="-38.02" y="-47.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun-5/002.png" type="image">
+     <transform x="-96.52" y="-77.03" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun-5/003.png" type="image">
+     <transform x="-63.37" y="-96.52" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun-5/004.png" type="image">
+     <transform x="-63.37" y="-96.52" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun-5/005.png" type="image">
+     <transform x="-100.42" y="-114.72" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun-5/006.png" type="image">
+     <transform x="-127.4" y="-123.82" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun-5/007.png" type="image">
+     <transform x="-130" y="-130.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun/009.png" type="image">
+     <transform x="-70.53" y="-56.55" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun/010.png" type="image">
+     <transform x="-69.55" y="-57.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudun/011.png" type="image">
+     <transform x="-60.77" y="-58.17" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+   <slot name="图层 4" parent="图层 4" z="1">
+    <display name="qishou-5" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="65.26" pY="169.58"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="qishou-5" fadeInTime="0" duration="27" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="-10.01" y="-66.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="37.44" y="-54.83" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="-1.56" y="-72.38" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="-1.56" y="-72.38" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="-4.81" y="-76.93" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="-3.84" y="-86.03" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="2">
+     <transform x="-3.19" y="-92.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="2">
+     <transform x="-9.98" y="-25.22" skX="0" skY="0" scX="-1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="2">
+     <transform x="-8.35" y="-22.62" skX="0" skY="0" scX="-1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="2">
+     <transform x="-0.23" y="-20.35" skX="0" skY="0" scX="-1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="7" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 4" scale="1" offset="0">
+    <frame duration="12" displayIndex="-1"/>
+    <frame z="1" duration="4">
+     <transform x="0.39" y="0.81" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="5">
+     <transform x="0.39" y="0.81" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="4">
+     <transform x="0.39" y="0.81" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="0.39" y="0.81" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="export/qishou-dimian">
+  <bone name="图层 3">
+   <transform x="0.94" y="-31.2" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 3" parent="图层 3" z="0">
+    <display name="assets/qishoudimian/001.png" type="image">
+     <transform x="-113.42" y="-107.25" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudimian/002.png" type="image">
+     <transform x="-112.77" y="-104.97" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudimian/004.png" type="image">
+     <transform x="-111.15" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudimian/005.png" type="image">
+     <transform x="-111.15" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/qishoudimian/007.png" type="image">
+     <transform x="-111.15" y="-70.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="qishou" fadeInTime="0" duration="15" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame z="0" duration="3">
+     <transform x="0.94" y="-31.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="3">
+     <transform x="1.59" y="-33.47" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="3">
+     <transform x="-0.03" y="1.3" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="3">
+     <transform x="-0.03" y="1.3" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="-0.03" y="1.3" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="export/shan">
+  <bone name="图层 1">
+   <transform x="12.25" y="-23.47" skX="0" skY="0" scX="0.959183" scY="0.959183"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="assets/shan/001.png" type="image">
+     <transform x="-84.17" y="-89.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/shan/002.png" type="image">
+     <transform x="-99.12" y="-117.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/shan/003.png" type="image">
+     <transform x="-104.65" y="-118.95" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/shan/004.png" type="image">
+     <transform x="-112.45" y="-119.92" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/shan/005.png" type="image">
+     <transform x="-117.65" y="-119.92" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/shan/006.png" type="image">
+     <transform x="-121.55" y="-119.6" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/shan/007.png" type="image">
+     <transform x="-126.1" y="-119.6" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/shan/008.png" type="image">
+     <transform x="-203.12" y="-168.02" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/shan/009.png" type="image">
+     <transform x="-214.82" y="-167.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/shan/010.png" type="image">
+     <transform x="-249.27" y="-170.3" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/shan/011.png" type="image">
+     <transform x="-284.7" y="-167.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/shan/012.png" type="image">
+     <transform x="-296.73" y="-160.87" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/shan/013.png" type="image">
+     <transform x="-300.95" y="-146.25" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/shan/014.png" type="image">
+     <transform x="-305.17" y="-120.9" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/shan/016.png" type="image">
+     <transform x="-303.87" y="-120.25" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/shan/018.png" type="image">
+     <transform x="-299.98" y="-120.25" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="shan" fadeInTime="0" duration="47" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="3">
+     <transform x="12.25" y="-23.47" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="3">
+     <transform x="9.75" y="-34.68" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="3">
+     <transform x="10.04" y="-33.44" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="3">
+     <transform x="9.43" y="-32.5" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="3">
+     <transform x="9.43" y="-32.5" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="3">
+     <transform x="9.43" y="-32.79" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="3">
+     <transform x="9.39" y="-32.79" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="3">
+     <transform x="1.01" y="-35.62" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="2">
+     <transform x="-10.2" y="-32.18" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="2">
+     <transform x="-13.32" y="-29.06" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="10" duration="2">
+     <transform x="-33.64" y="-24.73" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="11" duration="2">
+     <transform x="-43.26" y="-18.17" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="12" duration="2">
+     <transform x="-47.32" y="-4.78" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="13" duration="4">
+     <transform x="-56.39" y="18.92" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="14" duration="4">
+     <transform x="-57.62" y="18.3" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="15" duration="4">
+     <transform x="-59.51" y="18.3" skX="0" skY="0" scX="0.959183" scY="0.959183" pX="0" pY="0"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

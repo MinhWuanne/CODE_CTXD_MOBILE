@@ -1,0 +1,76 @@
+.class final Landroidx/media3/extractor/mp4/BoxParser$StriData;
+.super Ljava/lang/Object;
+.source "BoxParser.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/media3/extractor/mp4/BoxParser;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1a
+    name = "StriData"
+.end annotation
+
+
+# instance fields
+.field private final eyeViewsReversed:Z
+
+.field private final hasLeftEyeView:Z
+
+.field private final hasRightEyeView:Z
+
+
+# direct methods
+.method public constructor <init>(ZZZ)V
+    .locals 0
+    .param p1, "hasLeftEyeView"    # Z
+    .param p2, "hasRightEyeView"    # Z
+    .param p3, "eyeViewsReversed"    # Z
+
+    .line 2742
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2743
+    iput-boolean p1, p0, Landroidx/media3/extractor/mp4/BoxParser$StriData;->hasLeftEyeView:Z
+
+    .line 2744
+    iput-boolean p2, p0, Landroidx/media3/extractor/mp4/BoxParser$StriData;->hasRightEyeView:Z
+
+    .line 2745
+    iput-boolean p3, p0, Landroidx/media3/extractor/mp4/BoxParser$StriData;->eyeViewsReversed:Z
+
+    .line 2746
+    return-void
+.end method
+
+.method static synthetic access$1200(Landroidx/media3/extractor/mp4/BoxParser$StriData;)Z
+    .locals 1
+    .param p0, "x0"    # Landroidx/media3/extractor/mp4/BoxParser$StriData;
+
+    .line 2737
+    iget-boolean v0, p0, Landroidx/media3/extractor/mp4/BoxParser$StriData;->eyeViewsReversed:Z
+
+    return v0
+.end method
+
+.method static synthetic access$1800(Landroidx/media3/extractor/mp4/BoxParser$StriData;)Z
+    .locals 1
+    .param p0, "x0"    # Landroidx/media3/extractor/mp4/BoxParser$StriData;
+
+    .line 2737
+    iget-boolean v0, p0, Landroidx/media3/extractor/mp4/BoxParser$StriData;->hasLeftEyeView:Z
+
+    return v0
+.end method
+
+.method static synthetic access$1900(Landroidx/media3/extractor/mp4/BoxParser$StriData;)Z
+    .locals 1
+    .param p0, "x0"    # Landroidx/media3/extractor/mp4/BoxParser$StriData;
+
+    .line 2737
+    iget-boolean v0, p0, Landroidx/media3/extractor/mp4/BoxParser$StriData;->hasRightEyeView:Z
+
+    return v0
+.end method

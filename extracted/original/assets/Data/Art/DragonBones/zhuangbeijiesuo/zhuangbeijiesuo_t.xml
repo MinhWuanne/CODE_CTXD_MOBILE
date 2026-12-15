@@ -1,0 +1,41 @@
+<TextureAtlas name="zhuangbeijiesuo" imagePath="zhuangbeijiesuo_t.png">
+ <SubTexture name="suolian0001.png" x="6671" y="3008" width="200" height="204"/>
+ <SubTexture name="suolian0002.png" x="7075" y="3008" width="200" height="204"/>
+ <SubTexture name="suolian0003.png" x="6469" y="3008" width="200" height="204"/>
+ <SubTexture name="suolian0004.png" x="6873" y="3008" width="200" height="204"/>
+ <SubTexture name="suolian0005.png" x="5067" y="3008" width="200" height="204"/>
+ <SubTexture name="zhuangbeijiesuo_00001.png" x="0" y="0" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00003.png" x="4008" y="0" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00004.png" x="1336" y="0" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00006.png" x="4008" y="1504" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00007.png" x="4008" y="2256" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00009.png" x="1336" y="3008" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00010.png" x="1336" y="752" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00012.png" x="5344" y="1504" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00013.png" x="6680" y="2256" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00015.png" x="6680" y="1504" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00016.png" x="5344" y="2256" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00018.png" x="0" y="1504" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00019.png" x="5344" y="0" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00021.png" x="6680" y="0" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00022.png" x="2672" y="3008" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00024.png" x="0" y="752" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00026.png" x="1336" y="2256" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00028.png" x="4008" y="752" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00030.png" x="2672" y="1504" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00032.png" x="0" y="2256" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00034.png" x="2672" y="752" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00036.png" x="0" y="3008" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00038.png" x="2672" y="2256" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00040.png" x="6680" y="752" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00042.png" x="2672" y="0" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00044.png" x="5344" y="752" width="1334" height="750"/>
+ <SubTexture name="zhuangbeijiesuo_00046.png" x="1336" y="1504" width="1334" height="750"/>
+ <SubTexture name="1.png" x="6169" y="3008" width="298" height="290"/>
+ <SubTexture name="3.png" x="4714" y="3008" width="351" height="339"/>
+ <SubTexture name="4.png" x="4361" y="3008" width="351" height="339"/>
+ <SubTexture name="6.png 复制" x="4008" y="3008" width="351" height="339"/>
+ <SubTexture name="7.png" x="5869" y="3008" width="298" height="290"/>
+ <SubTexture name="9.png" x="5569" y="3008" width="298" height="290"/>
+ <SubTexture name="10.png" x="5269" y="3008" width="298" height="290"/>
+</TextureAtlas>

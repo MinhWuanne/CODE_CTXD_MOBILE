@@ -1,0 +1,21 @@
+<TextureAtlas name="diaochan_shifa" imagePath="diaochan_shifa_t.png">
+ <SubTexture name="skill_5_00013.png" x="848" y="0" width="106" height="106"/>
+ <SubTexture name="0_00007.png" x="0" y="0" width="210" height="259"/>
+ <SubTexture name="0_00009.png" x="212" y="522" width="210" height="259"/>
+ <SubTexture name="0_00011.png" x="212" y="1044" width="210" height="259"/>
+ <SubTexture name="0_00013.png" x="0" y="783" width="210" height="259"/>
+ <SubTexture name="0_00015.png" x="636" y="261" width="210" height="259"/>
+ <SubTexture name="0_00017.png" x="636" y="783" width="210" height="259"/>
+ <SubTexture name="0_00019.png" x="636" y="522" width="210" height="259"/>
+ <SubTexture name="0_00021.png" x="0" y="1044" width="210" height="259"/>
+ <SubTexture name="0_00023.png" x="212" y="261" width="210" height="259"/>
+ <SubTexture name="0_00025.png" x="424" y="261" width="210" height="259"/>
+ <SubTexture name="0_00027.png" x="212" y="783" width="210" height="259"/>
+ <SubTexture name="0_00029.png" x="0" y="522" width="210" height="259"/>
+ <SubTexture name="0_00031.png" x="0" y="261" width="210" height="259"/>
+ <SubTexture name="0_00033.png" x="424" y="0" width="210" height="259"/>
+ <SubTexture name="0_00035.png" x="424" y="522" width="210" height="259"/>
+ <SubTexture name="0_00037.png" x="212" y="0" width="210" height="259"/>
+ <SubTexture name="0_00039.png" x="424" y="783" width="210" height="259"/>
+ <SubTexture name="0_00041.png" x="636" y="0" width="210" height="259"/>
+</TextureAtlas>

@@ -1,0 +1,45 @@
+<TextureAtlas name="wushenjianglin" imagePath="wushenjianglin_t.png">
+ <SubTexture name="assets/武神.爆点/001.png" x="814" y="1734" width="139" height="123"/>
+ <SubTexture name="assets/武神.爆点/004.png" x="0" y="1749" width="289" height="222"/>
+ <SubTexture name="assets/武神.爆点/007.png" x="1737" y="1699" width="300" height="218"/>
+ <SubTexture name="assets/武神.爆点/010.png" x="1429" y="1673" width="306" height="221"/>
+ <SubTexture name="assets/武神.刀/001.png" x="1286" y="1551" width="195" height="114"/>
+ <SubTexture name="assets/武神.刀/004.png" x="551" y="1208" width="540" height="229"/>
+ <SubTexture name="assets/武神.刀/007.png" x="1093" y="1317" width="437" height="232"/>
+ <SubTexture name="assets/武神.刀/010.png" x="0" y="1265" width="434" height="236"/>
+ <SubTexture name="assets/武神.刀/013.png" x="0" y="1503" width="324" height="244"/>
+ <SubTexture name="dimiansucai" x="986" y="1551" width="298" height="246"/>
+ <SubTexture name="assets/武神.刀/025.png" x="1196" y="0" width="681" height="354"/>
+ <SubTexture name="assets/武神.刀/028.png" x="1196" y="356" width="650" height="354"/>
+ <SubTexture name="assets/武神.刀/031.png" x="1172" y="712" width="648" height="352"/>
+ <SubTexture name="补间 5" x="551" y="860" width="619" height="346"/>
+ <SubTexture name="补间 6" x="551" y="512" width="619" height="346"/>
+ <SubTexture name="第一刀_0007.png" x="0" y="1014" width="549" height="249"/>
+ <SubTexture name="第一刀_0008.png" x="1172" y="1066" width="549" height="249"/>
+ <SubTexture name="第一刀_0009.png" x="0" y="763" width="549" height="249"/>
+ <SubTexture name="第一刀_0010.png" x="0" y="512" width="549" height="249"/>
+ <SubTexture name="补间 1" x="598" y="0" width="596" height="510"/>
+ <SubTexture name="补间 2" x="0" y="0" width="596" height="510"/>
+ <SubTexture name="刀.png" x="1879" y="0" width="104" height="276"/>
+ <SubTexture name="assets/武神.漩涡/001.png" x="1788" y="1420" width="245" height="277"/>
+ <SubTexture name="assets/武神.漩涡/004.png" x="1796" y="1070" width="230" height="348"/>
+ <SubTexture name="assets/武神.漩涡/007.png" x="1532" y="1317" width="254" height="354"/>
+ <SubTexture name="assets/武神.漩涡/010.png" x="548" y="1439" width="264" height="356"/>
+ <SubTexture name="assets/武神.漩涡/013.png" x="1822" y="736" width="223" height="332"/>
+ <SubTexture name="assets/武神.漩涡/016.png" x="1723" y="1066" width="71" height="213"/>
+ <SubTexture name="assets/武神.武神/001.png" x="326" y="1659" width="130" height="170"/>
+ <SubTexture name="assets/武神.武神/004.png" x="326" y="1503" width="161" height="154"/>
+ <SubTexture name="assets/武神.武神/007.png" x="1848" y="429" width="172" height="152"/>
+ <SubTexture name="assets/武神.武神/010.png" x="1848" y="583" width="172" height="151"/>
+ <SubTexture name="assets/武神.武神/013.png" x="814" y="1439" width="170" height="149"/>
+ <SubTexture name="assets/武神.武神/016.png" x="1879" y="278" width="167" height="149"/>
+ <SubTexture name="assets/武神.武神/019.png" x="814" y="1590" width="160" height="142"/>
+ <SubTexture name="assets/武神.武神/021.png" x="1286" y="1667" width="141" height="123"/>
+ <SubTexture name="assets/武神.武神  反/001.png" x="986" y="1439" width="88" height="104"/>
+ <SubTexture name="assets/武神.武神  反/004.png" x="436" y="1265" width="110" height="111"/>
+ <SubTexture name="assets/武神.武神  反/007.png" x="436" y="1378" width="110" height="109"/>
+ <SubTexture name="assets/武神.武神  反/010.png" x="589" y="1797" width="125" height="110"/>
+ <SubTexture name="assets/武神.武神  反/013.png" x="458" y="1797" width="129" height="110"/>
+ <SubTexture name="assets/武神.武神  反/016.png" x="1286" y="1792" width="128" height="112"/>
+ <SubTexture name="assets/武神.武神  反/019.png" x="955" y="1799" width="125" height="108"/>
+</TextureAtlas>

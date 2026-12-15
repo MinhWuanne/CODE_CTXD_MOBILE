@@ -1,0 +1,34 @@
+<TextureAtlas name="jinfantianxia" imagePath="jinfantianxia_t.png">
+ <SubTexture name="0010.png 复制 3" x="1520" y="0" width="378" height="425"/>
+ <SubTexture name="0011.png 复制 3" x="0" y="427" width="378" height="425"/>
+ <SubTexture name="0013.png 复制 3" x="0" y="0" width="378" height="425"/>
+ <SubTexture name="0014.png 复制 3" x="380" y="427" width="378" height="425"/>
+ <SubTexture name="assets/baodian1/001.png" x="1736" y="1191" width="208" height="208"/>
+ <SubTexture name="assets/baodian1/002.png" x="1770" y="951" width="213" height="238"/>
+ <SubTexture name="assets/baodian1/003.png" x="1140" y="688" width="242" height="263"/>
+ <SubTexture name="assets/baodian1/005.png" x="1782" y="687" width="244" height="262"/>
+ <SubTexture name="assets/baodian1/007.png" x="1782" y="427" width="249" height="258"/>
+ <SubTexture name="assets/baodian1/011.png" x="1140" y="427" width="254" height="259"/>
+ <SubTexture name="assets/baodian1/013.png" x="0" y="854" width="204" height="260"/>
+ <SubTexture name="assets/baodian1/017.png" x="0" y="1116" width="179" height="257"/>
+ <SubTexture name="0010.png 复制 2" x="380" y="0" width="378" height="425"/>
+ <SubTexture name="0011.png 复制 2" x="760" y="0" width="378" height="425"/>
+ <SubTexture name="0013.png 复制 2" x="760" y="427" width="378" height="425"/>
+ <SubTexture name="0016.png 复制 2" x="1140" y="0" width="378" height="425"/>
+ <SubTexture name="assets/shui_baodian1/001.png" x="1396" y="427" width="384" height="325"/>
+ <SubTexture name="assets/shui_baodian1/005.png" x="206" y="854" width="382" height="325"/>
+ <SubTexture name="assets/shui_baodian1/008.png" x="563" y="1181" width="382" height="281"/>
+ <SubTexture name="assets/shui_baodian1/011.png" x="0" y="1468" width="382" height="261"/>
+ <SubTexture name="assets/shui_baodian1/014.png" x="945" y="1549" width="382" height="238"/>
+ <SubTexture name="assets/shui_baodian1/017.png" x="384" y="1730" width="382" height="231"/>
+ <SubTexture name="assets/shui_baodian1/020.png" x="1329" y="1656" width="382" height="231"/>
+ <SubTexture name="assets/shui_baodian1/023.png" x="0" y="1731" width="382" height="230"/>
+ <SubTexture name="assets/shui_baodian5/001.png" x="1384" y="754" width="384" height="325"/>
+ <SubTexture name="assets/shui_baodian5/004.png" x="972" y="953" width="380" height="325"/>
+ <SubTexture name="assets/shui_baodian5/007.png" x="590" y="854" width="380" height="325"/>
+ <SubTexture name="assets/shui_baodian5/010.png" x="1354" y="1081" width="380" height="306"/>
+ <SubTexture name="assets/shui_baodian5/013.png" x="181" y="1181" width="380" height="285"/>
+ <SubTexture name="assets/shui_baodian5/016.png" x="563" y="1464" width="380" height="264"/>
+ <SubTexture name="assets/shui_baodian5/019.png" x="1329" y="1389" width="380" height="265"/>
+ <SubTexture name="assets/shui_baodian5/022.png" x="947" y="1280" width="380" height="267"/>
+</TextureAtlas>

@@ -1,0 +1,73 @@
+<dragonBones name="shenjiang" frameRate="30" version="2.3">
+ <armature name="kuosanquan">
+  <bone name="图层 3">
+   <transform x="15.95" y="-6.15" skX="0" skY="0" scX="1.292114" scY="1.292114"/>
+  </bone>
+  <bone name="图层 2">
+   <transform x="4.6" y="8.95" skX="0" skY="0" scX="0.825027" scY="0.825027"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 3" parent="图层 3" z="0">
+    <display name="export/quandi" type="image">
+     <transform x="-3.5" y="17" skX="0" skY="0" scX="1" scY="1" pX="472.3" pY="324.4"/>
+    </display>
+   </slot>
+   <slot name="图层 2" parent="图层 2" z="1">
+    <display name="export/guangquan" type="image">
+     <transform x="7.5" y="7.5" skX="0" skY="0" scX="1" scY="1" pX="476.85" pY="474"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="diquan" fadeInTime="0" duration="14" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="5">
+     <transform x="15.95" y="-6.15" skX="0" skY="0" scX="1.292114" scY="1.292114" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="6">
+     <transform x="15.95" y="-6.15" skX="0" skY="0" scX="1.292114" scY="1.292114" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="55" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" duration="3">
+     <transform x="15.95" y="-6.15" skX="0" skY="0" scX="1.292114" scY="1.292114" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 2" scale="1" offset="0">
+    <frame duration="5" displayIndex="-1"/>
+    <frame z="1" tweenEasing="0" duration="8">
+     <transform x="4.6" y="8.95" skX="0" skY="0" scX="0.825027" scY="0.825027" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="1">
+     <transform x="4.65" y="9" skX="0" skY="0" scX="1.175995" scY="1.175995" pX="-0.05" pY="-0.05"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="waiquan">
+  <bone name="图层 1">
+   <transform x="2.3" y="26.55" skX="0" skY="0" scX="1.191025" scY="1.191025"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="export/guang" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="384" pY="385"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="waiquan" fadeInTime="0" duration="14" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="5">
+     <transform x="2.3" y="26.55" skX="0" skY="0" scX="1.191025" scY="1.191025" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="8">
+     <transform x="-10.35" y="19" skX="0" skY="0" scX="0.824936" scY="0.824936" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="-10.35" y="19" skX="0" skY="0" scX="0.824936" scY="0.824936" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

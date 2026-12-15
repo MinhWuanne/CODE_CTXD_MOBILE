@@ -1,0 +1,15 @@
+<TextureAtlas name="longbajiutian_attack01_1" imagePath="longbajiutian_attack01_1_t.png">
+ <SubTexture name="wt/chengtu_0001.png" x="0" y="261" width="294" height="259"/>
+ <SubTexture name="wt/chengtu_0003.png" x="296" y="522" width="294" height="259"/>
+ <SubTexture name="wt/chengtu_0005.png" x="296" y="783" width="294" height="259"/>
+ <SubTexture name="wt/chengtu_0007.png" x="0" y="783" width="294" height="259"/>
+ <SubTexture name="wt/chengtu_0009.png" x="0" y="1044" width="294" height="259"/>
+ <SubTexture name="wt/chengtu_0011.png" x="592" y="261" width="294" height="259"/>
+ <SubTexture name="wt/chengtu_0013.png" x="0" y="0" width="294" height="259"/>
+ <SubTexture name="wt/chengtu_0015.png" x="0" y="522" width="294" height="259"/>
+ <SubTexture name="wt/chengtu_0017.png" x="592" y="783" width="294" height="259"/>
+ <SubTexture name="wt/chengtu_0019.png" x="296" y="0" width="294" height="259"/>
+ <SubTexture name="wt/chengtu_0021.png" x="592" y="0" width="294" height="259"/>
+ <SubTexture name="wt/chengtu_0023.png" x="296" y="261" width="294" height="259"/>
+ <SubTexture name="wt/chengtu_0025.png" x="592" y="522" width="294" height="259"/>
+</TextureAtlas>

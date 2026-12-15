@@ -1,0 +1,17 @@
+<TextureAtlas name="renwuyindao" imagePath="renwuyindao_t.png">
+ <SubTexture name="renwu_00000.png" x="322" y="336" width="320" height="110"/>
+ <SubTexture name="renwu_00002.png" x="644" y="448" width="320" height="110"/>
+ <SubTexture name="renwu_00004.png" x="322" y="112" width="320" height="110"/>
+ <SubTexture name="renwu_00006.png" x="0" y="224" width="320" height="110"/>
+ <SubTexture name="renwu_00008.png" x="644" y="336" width="320" height="110"/>
+ <SubTexture name="renwu_00010.png" x="644" y="0" width="320" height="110"/>
+ <SubTexture name="renwu_00012.png" x="322" y="448" width="320" height="110"/>
+ <SubTexture name="renwu_00014.png" x="322" y="224" width="320" height="110"/>
+ <SubTexture name="renwu_00016.png" x="0" y="448" width="320" height="110"/>
+ <SubTexture name="renwu_00018.png" x="644" y="224" width="320" height="110"/>
+ <SubTexture name="renwu_00020.png" x="644" y="112" width="320" height="110"/>
+ <SubTexture name="renwu_00022.png" x="0" y="336" width="320" height="110"/>
+ <SubTexture name="renwu_00024.png" x="322" y="0" width="320" height="110"/>
+ <SubTexture name="renwu_00026.png" x="0" y="112" width="320" height="110"/>
+ <SubTexture name="renwu_00028.png" x="0" y="0" width="320" height="110"/>
+</TextureAtlas>

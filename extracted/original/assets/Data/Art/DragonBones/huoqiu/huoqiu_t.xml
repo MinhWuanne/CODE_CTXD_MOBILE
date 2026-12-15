@@ -1,0 +1,29 @@
+<TextureAtlas name="huoqiu" imagePath="huoqiu_t.png">
+ <SubTexture name="assets/huoqiu/006.png" x="1934" y="606" width="80" height="51"/>
+ <SubTexture name="assets/huoqiu/008.png" x="1376" y="625" width="113" height="57"/>
+ <SubTexture name="assets/huoqiu/010.png" x="839" y="695" width="145" height="61"/>
+ <SubTexture name="assets/huoqiu/012.png" x="839" y="623" width="177" height="70"/>
+ <SubTexture name="assets/huoqiu/014.png" x="986" y="736" width="212" height="78"/>
+ <SubTexture name="assets/huoqiu/016.png" x="1656" y="726" width="241" height="86"/>
+ <SubTexture name="assets/huoqiu/018.png" x="1376" y="726" width="278" height="94"/>
+ <SubTexture name="assets/huoqiu/020.png" x="0" y="706" width="318" height="101"/>
+ <SubTexture name="assets/huoqiu/022.png" x="1018" y="625" width="356" height="109"/>
+ <SubTexture name="assets/huoqiu/024.png" x="451" y="623" width="386" height="113"/>
+ <SubTexture name="assets/huoqiu/026.png" x="1513" y="606" width="419" height="118"/>
+ <SubTexture name="assets/huoqiu/028.png" x="0" y="581" width="449" height="123"/>
+ <SubTexture name="assets/huoqiu/030.png" x="1032" y="506" width="479" height="117"/>
+ <SubTexture name="assets/huoqiu/032.png" x="522" y="502" width="508" height="119"/>
+ <SubTexture name="assets/huoqiu/034.png" x="0" y="464" width="520" height="115"/>
+ <SubTexture name="assets/huoqiu/036.png" x="0" y="344" width="540" height="118"/>
+ <SubTexture name="assets/huoqiu/038.png" x="0" y="214" width="545" height="128"/>
+ <SubTexture name="assets/huoqiu/040.png" x="542" y="359" width="514" height="141"/>
+ <SubTexture name="assets/huoqiu/042.png" x="1061" y="355" width="500" height="149"/>
+ <SubTexture name="assets/huoqiu/044.png" x="551" y="203" width="508" height="154"/>
+ <SubTexture name="assets/huoqiu/046.png" x="1073" y="0" width="512" height="169"/>
+ <SubTexture name="assets/huoqiu/048.png" x="1073" y="171" width="497" height="182"/>
+ <SubTexture name="assets/huoqiu/050.png" x="551" y="0" width="520" height="201"/>
+ <SubTexture name="assets/huoqiu/052.png" x="0" y="0" width="549" height="212"/>
+ <SubTexture name="assets/huoqiu/054.png" x="1587" y="0" width="453" height="208"/>
+ <SubTexture name="assets/huoqiu/056.png" x="1572" y="210" width="440" height="199"/>
+ <SubTexture name="assets/huoqiu/058.png" x="1563" y="411" width="416" height="193"/>
+</TextureAtlas>

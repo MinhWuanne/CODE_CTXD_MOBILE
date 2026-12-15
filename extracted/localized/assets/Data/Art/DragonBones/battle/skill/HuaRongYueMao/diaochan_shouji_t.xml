@@ -1,0 +1,22 @@
+<TextureAtlas name="diaochan_shouji" imagePath="diaochan_shouji_t.png">
+ <SubTexture name="assets/baokai/001.png" x="0" y="804" width="400" height="400"/>
+ <SubTexture name="assets/baokai/002.png" x="1206" y="402" width="400" height="400"/>
+ <SubTexture name="assets/baokai/003.png" x="1608" y="0" width="400" height="400"/>
+ <SubTexture name="assets/baokai/005.png" x="1206" y="804" width="400" height="400"/>
+ <SubTexture name="assets/baokai/008.png" x="402" y="1206" width="400" height="400"/>
+ <SubTexture name="assets/baokai/011.png" x="0" y="0" width="400" height="400"/>
+ <SubTexture name="assets/baokai/014.png" x="1206" y="0" width="400" height="400"/>
+ <SubTexture name="assets/baokai/017.png" x="402" y="0" width="400" height="400"/>
+ <SubTexture name="assets/baokai/020.png" x="0" y="1206" width="400" height="400"/>
+ <SubTexture name="assets/baokai/023.png" x="1608" y="804" width="400" height="400"/>
+ <SubTexture name="assets/baokai/026.png" x="804" y="0" width="400" height="400"/>
+ <SubTexture name="assets/baokai/030.png" x="804" y="1206" width="400" height="400"/>
+ <SubTexture name="assets/baokai/034.png" x="804" y="804" width="400" height="400"/>
+ <SubTexture name="assets/baokai/038.png" x="1608" y="402" width="400" height="400"/>
+ <SubTexture name="assets/baokai/042.png" x="402" y="804" width="400" height="400"/>
+ <SubTexture name="assets/baokai/046.png" x="402" y="402" width="400" height="400"/>
+ <SubTexture name="assets/baokai/050.png" x="804" y="402" width="400" height="400"/>
+ <SubTexture name="assets/baokai/054.png" x="0" y="402" width="400" height="400"/>
+ <SubTexture name="assets/baokai/058.png" x="1206" y="1206" width="364" height="364"/>
+ <SubTexture name="assets/baokai/062.png" x="1572" y="1206" width="335" height="347"/>
+</TextureAtlas>

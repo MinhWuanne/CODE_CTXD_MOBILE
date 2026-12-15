@@ -1,0 +1,1356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Ver>0.4.1</Ver>
+
+<TemplateUI>
+    <TemplateData ID="52392699" UIType="Panel">
+        <Panel>
+            <Scale k="1"/>
+            <Rotate k="0"/>
+            <SkewX k="0"/>
+            <SkewY k="0"/>
+        </Panel>
+        <SingleModel/>
+        <Control>
+            <Name k="panel_power_item"/>
+            <Expand k="1"/>
+            <Visible k="1"/>
+            <GrayTouch k="0"/>
+            <ClipSelf k="0"/>
+            <ClipChild k="0"/>
+            <Lock k="0"/>
+            <TemplateID k="52392699"/>
+            <TemplateVer k="13"/>
+            <TouchableMode k="0"/>
+            <ModelAlignment k="1"/>
+            <SizeCalculate k="0"/>
+            <RenderLayer k="0"/>
+            <CreateRenderLayer k="0"/>
+            <PosX k="0"/>
+            <PosY k="0"/>
+            <Width k="532"/>
+            <Height k="115"/>
+            <ActionAnchorX k="0.5"/>
+            <ActionAnchorY k="0.5"/>
+        </Control>
+        <ControlData Type="Label">
+            <Label>
+                <TextData>
+                    <FontTemplate k="new_red2"/>
+                    <TextType k="0"/>
+                    <Text k="san_slg_common_level_limit"/>
+                    <RectW k="128"/>
+                    <RectH k="65"/>
+                    <HorAligment k="1"/>
+                    <VerAligment k="1"/>
+                    <Color r="255" g="255" b="255" a="255"/>
+                    <TTF>
+                        <TTFFont k="0"/>
+                        <FontSize k="24"/>
+                        <DistanceField k="0"/>
+                        <Italics k="0"/>
+                        <Bold k="0"/>
+                        <Underline k="0"/>
+                        <Strikethrough k="0"/>
+                        <TTFGlyph k="0"/>
+                        <TTFEffect k="0"/>
+                        <OutlineSize k="1"/>
+                        <OutlineColor r="0" g="0" b="0" a="255"/>
+                        <GlowColor r="255" g="0" b="0" a="255"/>
+                    </TTF>
+                    <BMFont>
+                        <BMFontFont k="0"/>
+                        <BMFontScale k="1"/>
+                    </BMFont>
+                    <CharMap>
+                        <CharMapFont k="0"/>
+                        <CharMapScale k="1"/>
+                    </CharMap>
+                    <Common>
+                        <BreakAuto k="0"/>
+                        <BreakWithoutSpace k="0"/>
+                        <LineHeight k="0"/>
+                        <LineSpacing k="0"/>
+                        <AdditionalKerning k="0"/>
+                        <Shadow k="0"/>
+                        <ShadowColor r="0" g="0" b="0" a="255"/>
+                        <ShadowOffser x="2" y="-2"/>
+                        <ShadowBlurRadius k="0"/>
+                    </Common>
+                </TextData>
+            </Label>
+            <BaseLabel/>
+            <Control>
+                <Name k="lbl_limit"/>
+                <Expand k="0"/>
+                <Visible k="0"/>
+                <GrayTouch k="0"/>
+                <ClipSelf k="0"/>
+                <ClipChild k="0"/>
+                <Lock k="0"/>
+                <TemplateID k="-1"/>
+                <TemplateVer k="-1"/>
+                <TouchableMode k="0"/>
+                <ModelAlignment k="1"/>
+                <SizeCalculate k="0"/>
+                <RenderLayer k="0"/>
+                <CreateRenderLayer k="0"/>
+                <PosX k="-6"/>
+                <PosY k="25"/>
+                <Width k="128"/>
+                <Height k="65"/>
+                <ActionAnchorX k="0.5"/>
+                <ActionAnchorY k="0.5"/>
+            </Control>
+        </ControlData>
+        <ControlData Type="PushButton">
+            <PushButton>
+                <HoldStart k="1"/>
+                <HoldDelta k="0.2"/>
+                <ModelInfo_Normal Type="ModuleInfo" File="25943567" Name="btn_jump">
+                    <Pos x="0" y="0"/>
+                    <Flip hor="0" ver="0"/>
+                </ModelInfo_Normal>
+            </PushButton>
+            <Button>
+                <ButtonSFX k="ButtonSFX"/>
+                <PressScale k="1"/>
+                <ScaleSmall k="1"/>
+                <ScaleChild k="1"/>
+                <PressLight k="0"/>
+                <PressGray k="0"/>
+            </Button>
+            <MultiModel/>
+            <Control>
+                <Name k="btn_jump"/>
+                <Expand k="1"/>
+                <Visible k="1"/>
+                <GrayTouch k="0"/>
+                <ClipSelf k="0"/>
+                <ClipChild k="0"/>
+                <Lock k="0"/>
+                <TemplateID k="-1"/>
+                <TemplateVer k="-1"/>
+                <TouchableMode k="1"/>
+                <ModelAlignment k="1"/>
+                <SizeCalculate k="1"/>
+                <RenderLayer k="0"/>
+                <CreateRenderLayer k="0"/>
+                <PosX k="427"/>
+                <PosY k="15"/>
+                <Width k="64"/>
+                <Height k="64"/>
+                <ActionAnchorX k="0.5"/>
+                <ActionAnchorY k="0.5"/>
+            </Control>
+            <ControlData Type="Label">
+                <Label>
+                    <TextData>
+                        <FontTemplate k="new_common"/>
+                        <TextType k="0"/>
+                        <Text k="item_access_jump"/>
+                        <RectW k="128"/>
+                        <RectH k="32"/>
+                        <HorAligment k="1"/>
+                        <VerAligment k="1"/>
+                        <Color r="255" g="255" b="255" a="255"/>
+                        <TTF>
+                            <TTFFont k="0"/>
+                            <FontSize k="20"/>
+                            <DistanceField k="0"/>
+                            <Italics k="0"/>
+                            <Bold k="0"/>
+                            <Underline k="0"/>
+                            <Strikethrough k="0"/>
+                            <TTFGlyph k="0"/>
+                            <TTFEffect k="0"/>
+                            <OutlineSize k="1"/>
+                            <OutlineColor r="0" g="0" b="0" a="255"/>
+                            <GlowColor r="255" g="0" b="0" a="255"/>
+                        </TTF>
+                        <BMFont>
+                            <BMFontFont k="0"/>
+                            <BMFontScale k="1"/>
+                        </BMFont>
+                        <CharMap>
+                            <CharMapFont k="0"/>
+                            <CharMapScale k="1"/>
+                        </CharMap>
+                        <Common>
+                            <BreakAuto k="0"/>
+                            <BreakWithoutSpace k="0"/>
+                            <LineHeight k="0"/>
+                            <LineSpacing k="0"/>
+                            <AdditionalKerning k="0"/>
+                            <Shadow k="0"/>
+                            <ShadowColor r="0" g="0" b="0" a="255"/>
+                            <ShadowOffser x="2" y="-2"/>
+                            <ShadowBlurRadius k="0"/>
+                        </Common>
+                    </TextData>
+                </Label>
+                <BaseLabel/>
+                <Control>
+                    <Name k="lbl_goto"/>
+                    <Expand k="0"/>
+                    <Visible k="1"/>
+                    <GrayTouch k="0"/>
+                    <ClipSelf k="0"/>
+                    <ClipChild k="0"/>
+                    <Lock k="0"/>
+                    <TemplateID k="-1"/>
+                    <TemplateVer k="-1"/>
+                    <TouchableMode k="0"/>
+                    <ModelAlignment k="1"/>
+                    <SizeCalculate k="0"/>
+                    <RenderLayer k="0"/>
+                    <CreateRenderLayer k="0"/>
+                    <PosX k="-18"/>
+                    <PosY k="-2"/>
+                    <Width k="128"/>
+                    <Height k="32"/>
+                    <ActionAnchorX k="0.5"/>
+                    <ActionAnchorY k="0.5"/>
+                </Control>
+            </ControlData>
+        </ControlData>
+        <ControlData Type="Panel">
+            <Panel>
+                <Scale k="1"/>
+                <Rotate k="0"/>
+                <SkewX k="0"/>
+                <SkewY k="0"/>
+            </Panel>
+            <SingleModel/>
+            <Control>
+                <Name k="mine"/>
+                <Expand k="1"/>
+                <Visible k="1"/>
+                <GrayTouch k="0"/>
+                <ClipSelf k="0"/>
+                <ClipChild k="0"/>
+                <Lock k="0"/>
+                <TemplateID k="-1"/>
+                <TemplateVer k="-1"/>
+                <TouchableMode k="0"/>
+                <ModelAlignment k="1"/>
+                <SizeCalculate k="0"/>
+                <RenderLayer k="0"/>
+                <CreateRenderLayer k="0"/>
+                <PosX k="102"/>
+                <PosY k="39"/>
+                <Width k="317"/>
+                <Height k="33"/>
+                <ActionAnchorX k="0.5"/>
+                <ActionAnchorY k="0.5"/>
+            </Control>
+            <ControlData Type="Label">
+                <Label>
+                    <TextData>
+                        <FontTemplate k="new_common_18"/>
+                        <TextType k="0"/>
+                        <Text k="role_power_mine_score"/>
+                        <RectW k="160"/>
+                        <RectH k="32"/>
+                        <HorAligment k="2"/>
+                        <VerAligment k="1"/>
+                        <Color r="255" g="255" b="255" a="255"/>
+                        <TTF>
+                            <TTFFont k="0"/>
+                            <FontSize k="31"/>
+                            <DistanceField k="0"/>
+                            <Italics k="0"/>
+                            <Bold k="0"/>
+                            <Underline k="0"/>
+                            <Strikethrough k="0"/>
+                            <TTFGlyph k="0"/>
+                            <TTFEffect k="0"/>
+                            <OutlineSize k="1"/>
+                            <OutlineColor r="0" g="0" b="0" a="255"/>
+                            <GlowColor r="255" g="0" b="0" a="255"/>
+                        </TTF>
+                        <BMFont>
+                            <BMFontFont k="0"/>
+                            <BMFontScale k="1"/>
+                        </BMFont>
+                        <CharMap>
+                            <CharMapFont k="0"/>
+                            <CharMapScale k="1"/>
+                        </CharMap>
+                        <Common>
+                            <BreakAuto k="0"/>
+                            <BreakWithoutSpace k="0"/>
+                            <LineHeight k="0"/>
+                            <LineSpacing k="0"/>
+                            <AdditionalKerning k="0"/>
+                            <Shadow k="0"/>
+                            <ShadowColor r="0" g="0" b="0" a="255"/>
+                            <ShadowOffser x="2" y="-2"/>
+                            <ShadowBlurRadius k="0"/>
+                        </Common>
+                    </TextData>
+                </Label>
+                <BaseLabel/>
+                <Control>
+                    <Name k="lbl_score"/>
+                    <Expand k="0"/>
+                    <Visible k="1"/>
+                    <GrayTouch k="0"/>
+                    <ClipSelf k="0"/>
+                    <ClipChild k="0"/>
+                    <Lock k="0"/>
+                    <TemplateID k="-1"/>
+                    <TemplateVer k="-1"/>
+                    <TouchableMode k="0"/>
+                    <ModelAlignment k="1"/>
+                    <SizeCalculate k="0"/>
+                    <RenderLayer k="0"/>
+                    <CreateRenderLayer k="0"/>
+                    <PosX k="6"/>
+                    <PosY k="0"/>
+                    <Width k="160"/>
+                    <Height k="32"/>
+                    <ActionAnchorX k="0.5"/>
+                    <ActionAnchorY k="0.5"/>
+                </Control>
+            </ControlData>
+            <ControlData Type="Image">
+                <Image>
+                    <TextureName k=""/>
+                    <ResScale k="1"/>
+                </Image>
+                <SingleModel>
+                    <ModelInfo Type="ModuleInfo" File="63563553" Name="common_jindu_bg">
+                        <Pos x="0" y="0"/>
+                        <Flip hor="0" ver="0"/>
+                    </ModelInfo>
+                </SingleModel>
+                <Control>
+                    <Name k="prog_bar"/>
+                    <Expand k="1"/>
+                    <Visible k="1"/>
+                    <GrayTouch k="0"/>
+                    <ClipSelf k="0"/>
+                    <ClipChild k="0"/>
+                    <Lock k="0"/>
+                    <TemplateID k="-1"/>
+                    <TemplateVer k="-1"/>
+                    <TouchableMode k="0"/>
+                    <ModelAlignment k="1"/>
+                    <SizeCalculate k="0"/>
+                    <RenderLayer k="0"/>
+                    <CreateRenderLayer k="0"/>
+                    <PosX k="170"/>
+                    <PosY k="3"/>
+                    <Width k="144"/>
+                    <Height k="25"/>
+                    <ActionAnchorX k="0.5"/>
+                    <ActionAnchorY k="0.5"/>
+                </Control>
+                <ControlData Type="Label">
+                    <Label>
+                        <TextData>
+                            <FontTemplate k="new_number3"/>
+                            <TextType k="0"/>
+                            <Text k="nation_task_occupy_pt"/>
+                            <RectW k="140"/>
+                            <RectH k="32"/>
+                            <HorAligment k="1"/>
+                            <VerAligment k="1"/>
+                            <Color r="255" g="255" b="255" a="255"/>
+                            <TTF>
+                                <TTFFont k="0"/>
+                                <FontSize k="18"/>
+                                <DistanceField k="0"/>
+                                <Italics k="0"/>
+                                <Bold k="0"/>
+                                <Underline k="0"/>
+                                <Strikethrough k="0"/>
+                                <TTFGlyph k="0"/>
+                                <TTFEffect k="0"/>
+                                <OutlineSize k="1"/>
+                                <OutlineColor r="0" g="0" b="0" a="255"/>
+                                <GlowColor r="255" g="0" b="0" a="255"/>
+                            </TTF>
+                            <BMFont>
+                                <BMFontFont k="0"/>
+                                <BMFontScale k="1"/>
+                            </BMFont>
+                            <CharMap>
+                                <CharMapFont k="0"/>
+                                <CharMapScale k="1"/>
+                            </CharMap>
+                            <Common>
+                                <BreakAuto k="0"/>
+                                <BreakWithoutSpace k="0"/>
+                                <LineHeight k="0"/>
+                                <LineSpacing k="0"/>
+                                <AdditionalKerning k="0"/>
+                                <Shadow k="0"/>
+                                <ShadowColor r="0" g="0" b="0" a="255"/>
+                                <ShadowOffser x="2" y="-2"/>
+                                <ShadowBlurRadius k="0"/>
+                            </Common>
+                        </TextData>
+                    </Label>
+                    <BaseLabel/>
+                    <Control>
+                        <Name k="lbl_score"/>
+                        <Expand k="0"/>
+                        <Visible k="1"/>
+                        <GrayTouch k="0"/>
+                        <ClipSelf k="0"/>
+                        <ClipChild k="0"/>
+                        <Lock k="0"/>
+                        <TemplateID k="-1"/>
+                        <TemplateVer k="-1"/>
+                        <TouchableMode k="0"/>
+                        <ModelAlignment k="1"/>
+                        <SizeCalculate k="0"/>
+                        <RenderLayer k="0"/>
+                        <CreateRenderLayer k="0"/>
+                        <PosX k="1"/>
+                        <PosY k="-4"/>
+                        <Width k="140"/>
+                        <Height k="32"/>
+                        <ActionAnchorX k="0.5"/>
+                        <ActionAnchorY k="0.5"/>
+                    </Control>
+                </ControlData>
+                <ControlData Type="CommonContainer">
+                    <CommonContainer/>
+                    <Container>
+                        <Index k="0"/>
+                    </Container>
+                    <Control>
+                        <Name k="con_bar"/>
+                        <Expand k="1"/>
+                        <Visible k="1"/>
+                        <GrayTouch k="0"/>
+                        <ClipSelf k="0"/>
+                        <ClipChild k="0"/>
+                        <Lock k="0"/>
+                        <TemplateID k="-1"/>
+                        <TemplateVer k="-1"/>
+                        <TouchableMode k="0"/>
+                        <ModelAlignment k="1"/>
+                        <SizeCalculate k="0"/>
+                        <RenderLayer k="0"/>
+                        <CreateRenderLayer k="0"/>
+                        <PosX k="0"/>
+                        <PosY k="0"/>
+                        <Width k="52"/>
+                        <Height k="27"/>
+                        <ActionAnchorX k="0.5"/>
+                        <ActionAnchorY k="0.5"/>
+                    </Control>
+                    <ControlData Type="ProgressBar">
+                        <ProgressBar>
+                            <ProgressDir k="0"/>
+                            <ProgressRes k="1"/>
+                        </ProgressBar>
+                        <Progress>
+                            <PercentageSrc k="0"/>
+                            <PercentageDst k="100"/>
+                            <MaxNumber k="100"/>
+                            <ProgressTime k="2"/>
+                            <ShowPre k="0"/>
+                            <DynamicNumber k="1"/>
+                            <DynamicTimer k="0"/>
+                            <StartByCur k="1"/>
+                        </Progress>
+                        <SingleModel>
+                            <ModelInfo Type="ModuleInfo" File="63563553" Name="common_jindu_shuguo">
+                                <Pos x="0" y="0"/>
+                                <Flip hor="0" ver="0"/>
+                            </ModelInfo>
+                        </SingleModel>
+                        <Control>
+                            <Name k="1"/>
+                            <Expand k="0"/>
+                            <Visible k="1"/>
+                            <GrayTouch k="0"/>
+                            <ClipSelf k="0"/>
+                            <ClipChild k="0"/>
+                            <Lock k="0"/>
+                            <TemplateID k="-1"/>
+                            <TemplateVer k="-1"/>
+                            <TouchableMode k="0"/>
+                            <ModelAlignment k="1"/>
+                            <SizeCalculate k="0"/>
+                            <RenderLayer k="0"/>
+                            <CreateRenderLayer k="0"/>
+                            <PosX k="3"/>
+                            <PosY k="4"/>
+                            <Width k="137"/>
+                            <Height k="18"/>
+                            <ActionAnchorX k="0.5"/>
+                            <ActionAnchorY k="0.5"/>
+                        </Control>
+                    </ControlData>
+                    <ControlData Type="ProgressBar">
+                        <ProgressBar>
+                            <ProgressDir k="0"/>
+                            <ProgressRes k="1"/>
+                        </ProgressBar>
+                        <Progress>
+                            <PercentageSrc k="0"/>
+                            <PercentageDst k="100"/>
+                            <MaxNumber k="100"/>
+                            <ProgressTime k="2"/>
+                            <ShowPre k="0"/>
+                            <DynamicNumber k="1"/>
+                            <DynamicTimer k="0"/>
+                            <StartByCur k="1"/>
+                        </Progress>
+                        <SingleModel>
+                            <ModelInfo Type="ModuleInfo" File="63563553" Name="common_jindu_jingyan">
+                                <Pos x="0" y="0"/>
+                                <Flip hor="0" ver="0"/>
+                            </ModelInfo>
+                        </SingleModel>
+                        <Control>
+                            <Name k="2"/>
+                            <Expand k="0"/>
+                            <Visible k="1"/>
+                            <GrayTouch k="0"/>
+                            <ClipSelf k="0"/>
+                            <ClipChild k="0"/>
+                            <Lock k="0"/>
+                            <TemplateID k="-1"/>
+                            <TemplateVer k="-1"/>
+                            <TouchableMode k="0"/>
+                            <ModelAlignment k="1"/>
+                            <SizeCalculate k="0"/>
+                            <RenderLayer k="0"/>
+                            <CreateRenderLayer k="0"/>
+                            <PosX k="3"/>
+                            <PosY k="4"/>
+                            <Width k="137"/>
+                            <Height k="18"/>
+                            <ActionAnchorX k="0.5"/>
+                            <ActionAnchorY k="0.5"/>
+                        </Control>
+                    </ControlData>
+                    <ControlData Type="ProgressBar">
+                        <ProgressBar>
+                            <ProgressDir k="0"/>
+                            <ProgressRes k="1"/>
+                        </ProgressBar>
+                        <Progress>
+                            <PercentageSrc k="0"/>
+                            <PercentageDst k="100"/>
+                            <MaxNumber k="100"/>
+                            <ProgressTime k="2"/>
+                            <ShowPre k="0"/>
+                            <DynamicNumber k="1"/>
+                            <DynamicTimer k="0"/>
+                            <StartByCur k="1"/>
+                        </Progress>
+                        <SingleModel>
+                            <ModelInfo Type="ModuleInfo" File="63563553" Name="common_jindu_qianghua">
+                                <Pos x="0" y="0"/>
+                                <Flip hor="0" ver="0"/>
+                            </ModelInfo>
+                        </SingleModel>
+                        <Control>
+                            <Name k="3"/>
+                            <Expand k="0"/>
+                            <Visible k="1"/>
+                            <GrayTouch k="0"/>
+                            <ClipSelf k="0"/>
+                            <ClipChild k="0"/>
+                            <Lock k="0"/>
+                            <TemplateID k="-1"/>
+                            <TemplateVer k="-1"/>
+                            <TouchableMode k="0"/>
+                            <ModelAlignment k="1"/>
+                            <SizeCalculate k="0"/>
+                            <RenderLayer k="0"/>
+                            <CreateRenderLayer k="0"/>
+                            <PosX k="3"/>
+                            <PosY k="4"/>
+                            <Width k="137"/>
+                            <Height k="18"/>
+                            <ActionAnchorX k="0.5"/>
+                            <ActionAnchorY k="0.5"/>
+                        </Control>
+                    </ControlData>
+                </ControlData>
+            </ControlData>
+        </ControlData>
+        <ControlData Type="Panel">
+            <Panel>
+                <Scale k="1"/>
+                <Rotate k="0"/>
+                <SkewX k="0"/>
+                <SkewY k="0"/>
+            </Panel>
+            <SingleModel/>
+            <Control>
+                <Name k="other"/>
+                <Expand k="1"/>
+                <Visible k="1"/>
+                <GrayTouch k="0"/>
+                <ClipSelf k="0"/>
+                <ClipChild k="0"/>
+                <Lock k="0"/>
+                <TemplateID k="-1"/>
+                <TemplateVer k="-1"/>
+                <TouchableMode k="0"/>
+                <ModelAlignment k="1"/>
+                <SizeCalculate k="0"/>
+                <RenderLayer k="0"/>
+                <CreateRenderLayer k="0"/>
+                <PosX k="102"/>
+                <PosY k="8"/>
+                <Width k="317"/>
+                <Height k="33"/>
+                <ActionAnchorX k="0.5"/>
+                <ActionAnchorY k="0.5"/>
+            </Control>
+            <ControlData Type="Label">
+                <Label>
+                    <TextData>
+                        <FontTemplate k="new_common_18"/>
+                        <TextType k="0"/>
+                        <Text k="role_power_mine_score"/>
+                        <RectW k="161"/>
+                        <RectH k="32"/>
+                        <HorAligment k="2"/>
+                        <VerAligment k="1"/>
+                        <Color r="255" g="255" b="255" a="255"/>
+                        <TTF>
+                            <TTFFont k="0"/>
+                            <FontSize k="31"/>
+                            <DistanceField k="0"/>
+                            <Italics k="0"/>
+                            <Bold k="0"/>
+                            <Underline k="0"/>
+                            <Strikethrough k="0"/>
+                            <TTFGlyph k="0"/>
+                            <TTFEffect k="0"/>
+                            <OutlineSize k="1"/>
+                            <OutlineColor r="0" g="0" b="0" a="255"/>
+                            <GlowColor r="255" g="0" b="0" a="255"/>
+                        </TTF>
+                        <BMFont>
+                            <BMFontFont k="0"/>
+                            <BMFontScale k="1"/>
+                        </BMFont>
+                        <CharMap>
+                            <CharMapFont k="0"/>
+                            <CharMapScale k="1"/>
+                        </CharMap>
+                        <Common>
+                            <BreakAuto k="0"/>
+                            <BreakWithoutSpace k="0"/>
+                            <LineHeight k="0"/>
+                            <LineSpacing k="0"/>
+                            <AdditionalKerning k="0"/>
+                            <Shadow k="0"/>
+                            <ShadowColor r="0" g="0" b="0" a="255"/>
+                            <ShadowOffser x="2" y="-2"/>
+                            <ShadowBlurRadius k="0"/>
+                        </Common>
+                    </TextData>
+                </Label>
+                <BaseLabel/>
+                <Control>
+                    <Name k="lbl_player"/>
+                    <Expand k="0"/>
+                    <Visible k="1"/>
+                    <GrayTouch k="0"/>
+                    <ClipSelf k="0"/>
+                    <ClipChild k="0"/>
+                    <Lock k="0"/>
+                    <TemplateID k="-1"/>
+                    <TemplateVer k="-1"/>
+                    <TouchableMode k="0"/>
+                    <ModelAlignment k="1"/>
+                    <SizeCalculate k="0"/>
+                    <RenderLayer k="0"/>
+                    <CreateRenderLayer k="0"/>
+                    <PosX k="5"/>
+                    <PosY k="0"/>
+                    <Width k="161"/>
+                    <Height k="32"/>
+                    <ActionAnchorX k="0.5"/>
+                    <ActionAnchorY k="0.5"/>
+                </Control>
+            </ControlData>
+            <ControlData Type="Image">
+                <Image>
+                    <TextureName k=""/>
+                    <ResScale k="1"/>
+                </Image>
+                <SingleModel>
+                    <ModelInfo Type="ModuleInfo" File="63563553" Name="common_jindu_bg">
+                        <Pos x="0" y="0"/>
+                        <Flip hor="0" ver="0"/>
+                    </ModelInfo>
+                </SingleModel>
+                <Control>
+                    <Name k="prog_bar"/>
+                    <Expand k="1"/>
+                    <Visible k="1"/>
+                    <GrayTouch k="0"/>
+                    <ClipSelf k="0"/>
+                    <ClipChild k="0"/>
+                    <Lock k="0"/>
+                    <TemplateID k="-1"/>
+                    <TemplateVer k="-1"/>
+                    <TouchableMode k="0"/>
+                    <ModelAlignment k="1"/>
+                    <SizeCalculate k="0"/>
+                    <RenderLayer k="0"/>
+                    <CreateRenderLayer k="0"/>
+                    <PosX k="170"/>
+                    <PosY k="3"/>
+                    <Width k="144"/>
+                    <Height k="25"/>
+                    <ActionAnchorX k="0.5"/>
+                    <ActionAnchorY k="0.5"/>
+                </Control>
+                <ControlData Type="Label">
+                    <Label>
+                        <TextData>
+                            <FontTemplate k="new_number3"/>
+                            <TextType k="0"/>
+                            <Text k="nation_task_occupy_pt"/>
+                            <RectW k="140"/>
+                            <RectH k="32"/>
+                            <HorAligment k="1"/>
+                            <VerAligment k="1"/>
+                            <Color r="255" g="255" b="255" a="255"/>
+                            <TTF>
+                                <TTFFont k="0"/>
+                                <FontSize k="18"/>
+                                <DistanceField k="0"/>
+                                <Italics k="0"/>
+                                <Bold k="0"/>
+                                <Underline k="0"/>
+                                <Strikethrough k="0"/>
+                                <TTFGlyph k="0"/>
+                                <TTFEffect k="0"/>
+                                <OutlineSize k="1"/>
+                                <OutlineColor r="0" g="0" b="0" a="255"/>
+                                <GlowColor r="255" g="0" b="0" a="255"/>
+                            </TTF>
+                            <BMFont>
+                                <BMFontFont k="0"/>
+                                <BMFontScale k="1"/>
+                            </BMFont>
+                            <CharMap>
+                                <CharMapFont k="0"/>
+                                <CharMapScale k="1"/>
+                            </CharMap>
+                            <Common>
+                                <BreakAuto k="0"/>
+                                <BreakWithoutSpace k="0"/>
+                                <LineHeight k="0"/>
+                                <LineSpacing k="0"/>
+                                <AdditionalKerning k="0"/>
+                                <Shadow k="0"/>
+                                <ShadowColor r="0" g="0" b="0" a="255"/>
+                                <ShadowOffser x="2" y="-2"/>
+                                <ShadowBlurRadius k="0"/>
+                            </Common>
+                        </TextData>
+                    </Label>
+                    <BaseLabel/>
+                    <Control>
+                        <Name k="lbl_score"/>
+                        <Expand k="0"/>
+                        <Visible k="1"/>
+                        <GrayTouch k="0"/>
+                        <ClipSelf k="0"/>
+                        <ClipChild k="0"/>
+                        <Lock k="0"/>
+                        <TemplateID k="-1"/>
+                        <TemplateVer k="-1"/>
+                        <TouchableMode k="0"/>
+                        <ModelAlignment k="1"/>
+                        <SizeCalculate k="0"/>
+                        <RenderLayer k="0"/>
+                        <CreateRenderLayer k="0"/>
+                        <PosX k="1"/>
+                        <PosY k="-4"/>
+                        <Width k="140"/>
+                        <Height k="32"/>
+                        <ActionAnchorX k="0.5"/>
+                        <ActionAnchorY k="0.5"/>
+                    </Control>
+                </ControlData>
+                <ControlData Type="CommonContainer">
+                    <CommonContainer/>
+                    <Container>
+                        <Index k="0"/>
+                    </Container>
+                    <Control>
+                        <Name k="con_bar"/>
+                        <Expand k="1"/>
+                        <Visible k="1"/>
+                        <GrayTouch k="0"/>
+                        <ClipSelf k="0"/>
+                        <ClipChild k="0"/>
+                        <Lock k="0"/>
+                        <TemplateID k="-1"/>
+                        <TemplateVer k="-1"/>
+                        <TouchableMode k="0"/>
+                        <ModelAlignment k="1"/>
+                        <SizeCalculate k="0"/>
+                        <RenderLayer k="0"/>
+                        <CreateRenderLayer k="0"/>
+                        <PosX k="0"/>
+                        <PosY k="0"/>
+                        <Width k="52"/>
+                        <Height k="27"/>
+                        <ActionAnchorX k="0.5"/>
+                        <ActionAnchorY k="0.5"/>
+                    </Control>
+                    <ControlData Type="ProgressBar">
+                        <ProgressBar>
+                            <ProgressDir k="0"/>
+                            <ProgressRes k="1"/>
+                        </ProgressBar>
+                        <Progress>
+                            <PercentageSrc k="0"/>
+                            <PercentageDst k="100"/>
+                            <MaxNumber k="100"/>
+                            <ProgressTime k="2"/>
+                            <ShowPre k="0"/>
+                            <DynamicNumber k="1"/>
+                            <DynamicTimer k="0"/>
+                            <StartByCur k="1"/>
+                        </Progress>
+                        <SingleModel>
+                            <ModelInfo Type="ModuleInfo" File="63563553" Name="common_jindu_shuguo">
+                                <Pos x="0" y="0"/>
+                                <Flip hor="0" ver="0"/>
+                            </ModelInfo>
+                        </SingleModel>
+                        <Control>
+                            <Name k="1"/>
+                            <Expand k="0"/>
+                            <Visible k="1"/>
+                            <GrayTouch k="0"/>
+                            <ClipSelf k="0"/>
+                            <ClipChild k="0"/>
+                            <Lock k="0"/>
+                            <TemplateID k="-1"/>
+                            <TemplateVer k="-1"/>
+                            <TouchableMode k="0"/>
+                            <ModelAlignment k="1"/>
+                            <SizeCalculate k="0"/>
+                            <RenderLayer k="0"/>
+                            <CreateRenderLayer k="0"/>
+                            <PosX k="3"/>
+                            <PosY k="4"/>
+                            <Width k="137"/>
+                            <Height k="18"/>
+                            <ActionAnchorX k="0.5"/>
+                            <ActionAnchorY k="0.5"/>
+                        </Control>
+                    </ControlData>
+                    <ControlData Type="ProgressBar">
+                        <ProgressBar>
+                            <ProgressDir k="0"/>
+                            <ProgressRes k="1"/>
+                        </ProgressBar>
+                        <Progress>
+                            <PercentageSrc k="0"/>
+                            <PercentageDst k="100"/>
+                            <MaxNumber k="100"/>
+                            <ProgressTime k="2"/>
+                            <ShowPre k="0"/>
+                            <DynamicNumber k="1"/>
+                            <DynamicTimer k="0"/>
+                            <StartByCur k="1"/>
+                        </Progress>
+                        <SingleModel>
+                            <ModelInfo Type="ModuleInfo" File="63563553" Name="common_jindu_jingyan">
+                                <Pos x="0" y="0"/>
+                                <Flip hor="0" ver="0"/>
+                            </ModelInfo>
+                        </SingleModel>
+                        <Control>
+                            <Name k="2"/>
+                            <Expand k="0"/>
+                            <Visible k="1"/>
+                            <GrayTouch k="0"/>
+                            <ClipSelf k="0"/>
+                            <ClipChild k="0"/>
+                            <Lock k="0"/>
+                            <TemplateID k="-1"/>
+                            <TemplateVer k="-1"/>
+                            <TouchableMode k="0"/>
+                            <ModelAlignment k="1"/>
+                            <SizeCalculate k="0"/>
+                            <RenderLayer k="0"/>
+                            <CreateRenderLayer k="0"/>
+                            <PosX k="3"/>
+                            <PosY k="4"/>
+                            <Width k="137"/>
+                            <Height k="18"/>
+                            <ActionAnchorX k="0.5"/>
+                            <ActionAnchorY k="0.5"/>
+                        </Control>
+                    </ControlData>
+                    <ControlData Type="ProgressBar">
+                        <ProgressBar>
+                            <ProgressDir k="0"/>
+                            <ProgressRes k="1"/>
+                        </ProgressBar>
+                        <Progress>
+                            <PercentageSrc k="0"/>
+                            <PercentageDst k="100"/>
+                            <MaxNumber k="100"/>
+                            <ProgressTime k="2"/>
+                            <ShowPre k="0"/>
+                            <DynamicNumber k="1"/>
+                            <DynamicTimer k="0"/>
+                            <StartByCur k="1"/>
+                        </Progress>
+                        <SingleModel>
+                            <ModelInfo Type="ModuleInfo" File="63563553" Name="common_jindu_qianghua">
+                                <Pos x="0" y="0"/>
+                                <Flip hor="0" ver="0"/>
+                            </ModelInfo>
+                        </SingleModel>
+                        <Control>
+                            <Name k="3"/>
+                            <Expand k="0"/>
+                            <Visible k="1"/>
+                            <GrayTouch k="0"/>
+                            <ClipSelf k="0"/>
+                            <ClipChild k="0"/>
+                            <Lock k="0"/>
+                            <TemplateID k="-1"/>
+                            <TemplateVer k="-1"/>
+                            <TouchableMode k="0"/>
+                            <ModelAlignment k="1"/>
+                            <SizeCalculate k="0"/>
+                            <RenderLayer k="0"/>
+                            <CreateRenderLayer k="0"/>
+                            <PosX k="3"/>
+                            <PosY k="4"/>
+                            <Width k="137"/>
+                            <Height k="18"/>
+                            <ActionAnchorX k="0.5"/>
+                            <ActionAnchorY k="0.5"/>
+                        </Control>
+                    </ControlData>
+                </ControlData>
+            </ControlData>
+        </ControlData>
+        <ControlData Type="Image">
+            <Image>
+                <TextureName k=""/>
+                <ResScale k="1"/>
+            </Image>
+            <SingleModel>
+                <ModelInfo Type="FrameInfo" File="73253113" Name="common_jiaobiao_xinxi_bg_orange">
+                    <Pos x="0" y="0"/>
+                    <Flip hor="0" ver="0"/>
+                </ModelInfo>
+            </SingleModel>
+            <Control>
+                <Name k="recommend"/>
+                <Expand k="1"/>
+                <Visible k="1"/>
+                <GrayTouch k="0"/>
+                <ClipSelf k="0"/>
+                <ClipChild k="0"/>
+                <Lock k="0"/>
+                <TemplateID k="-1"/>
+                <TemplateVer k="-1"/>
+                <TouchableMode k="0"/>
+                <ModelAlignment k="1"/>
+                <SizeCalculate k="1"/>
+                <RenderLayer k="0"/>
+                <CreateRenderLayer k="0"/>
+                <PosX k="1"/>
+                <PosY k="84"/>
+                <Width k="64"/>
+                <Height k="64"/>
+                <ActionAnchorX k="0.5"/>
+                <ActionAnchorY k="0.5"/>
+            </Control>
+            <ControlData Type="Label">
+                <Label>
+                    <TextData>
+                        <FontTemplate k="new_orange2"/>
+                        <TextType k="0"/>
+                        <Text k="role_power_recommend"/>
+                        <RectW k="58"/>
+                        <RectH k="32"/>
+                        <HorAligment k="1"/>
+                        <VerAligment k="1"/>
+                        <Color r="255" g="255" b="255" a="255"/>
+                        <TTF>
+                            <TTFFont k="0"/>
+                            <FontSize k="20"/>
+                            <DistanceField k="0"/>
+                            <Italics k="0"/>
+                            <Bold k="0"/>
+                            <Underline k="0"/>
+                            <Strikethrough k="0"/>
+                            <TTFGlyph k="0"/>
+                            <TTFEffect k="0"/>
+                            <OutlineSize k="1"/>
+                            <OutlineColor r="0" g="0" b="0" a="255"/>
+                            <GlowColor r="255" g="0" b="0" a="255"/>
+                        </TTF>
+                        <BMFont>
+                            <BMFontFont k="0"/>
+                            <BMFontScale k="1"/>
+                        </BMFont>
+                        <CharMap>
+                            <CharMapFont k="0"/>
+                            <CharMapScale k="1"/>
+                        </CharMap>
+                        <Common>
+                            <BreakAuto k="0"/>
+                            <BreakWithoutSpace k="0"/>
+                            <LineHeight k="0"/>
+                            <LineSpacing k="0"/>
+                            <AdditionalKerning k="0"/>
+                            <Shadow k="0"/>
+                            <ShadowColor r="0" g="0" b="0" a="255"/>
+                            <ShadowOffser x="2" y="-2"/>
+                            <ShadowBlurRadius k="0"/>
+                        </Common>
+                    </TextData>
+                </Label>
+                <BaseLabel/>
+                <Control>
+                    <Name k="lbl_recom"/>
+                    <Expand k="0"/>
+                    <Visible k="1"/>
+                    <GrayTouch k="0"/>
+                    <ClipSelf k="0"/>
+                    <ClipChild k="0"/>
+                    <Lock k="0"/>
+                    <TemplateID k="-1"/>
+                    <TemplateVer k="-1"/>
+                    <TouchableMode k="0"/>
+                    <ModelAlignment k="1"/>
+                    <SizeCalculate k="0"/>
+                    <RenderLayer k="0"/>
+                    <CreateRenderLayer k="0"/>
+                    <PosX k="0"/>
+                    <PosY k="-2"/>
+                    <Width k="58"/>
+                    <Height k="32"/>
+                    <ActionAnchorX k="0.5"/>
+                    <ActionAnchorY k="0.5"/>
+                </Control>
+            </ControlData>
+            <ControlData Type="Image">
+                <Image>
+                    <TextureName k=""/>
+                    <ResScale k="1"/>
+                </Image>
+                <SingleModel>
+                    <ModelInfo Type="DragonBonesInfo" File="13942279" Name="export/xuanfu/xuanfu">
+                        <Pos x="0" y="0"/>
+                        <Flip hor="0" ver="0"/>
+                    </ModelInfo>
+                </SingleModel>
+                <Control>
+                    <Name k="img_shine"/>
+                    <Expand k="0"/>
+                    <Visible k="1"/>
+                    <GrayTouch k="0"/>
+                    <ClipSelf k="0"/>
+                    <ClipChild k="0"/>
+                    <Lock k="0"/>
+                    <TemplateID k="-1"/>
+                    <TemplateVer k="-1"/>
+                    <TouchableMode k="0"/>
+                    <ModelAlignment k="1"/>
+                    <SizeCalculate k="1"/>
+                    <RenderLayer k="0"/>
+                    <CreateRenderLayer k="0"/>
+                    <PosX k="-14"/>
+                    <PosY k="-31"/>
+                    <Width k="64"/>
+                    <Height k="64"/>
+                    <ActionAnchorX k="0.5"/>
+                    <ActionAnchorY k="0.5"/>
+                </Control>
+            </ControlData>
+        </ControlData>
+        <ControlData Type="Label">
+            <Label>
+                <TextData>
+                    <FontTemplate k="new_common_24"/>
+                    <TextType k="0"/>
+                    <Text k=""/>
+                    <RectW k="244"/>
+                    <RectH k="32"/>
+                    <HorAligment k="0"/>
+                    <VerAligment k="1"/>
+                    <Color r="255" g="255" b="255" a="255"/>
+                    <TTF>
+                        <TTFFont k="0"/>
+                        <FontSize k="31"/>
+                        <DistanceField k="0"/>
+                        <Italics k="0"/>
+                        <Bold k="0"/>
+                        <Underline k="0"/>
+                        <Strikethrough k="0"/>
+                        <TTFGlyph k="0"/>
+                        <TTFEffect k="0"/>
+                        <OutlineSize k="1"/>
+                        <OutlineColor r="0" g="0" b="0" a="255"/>
+                        <GlowColor r="255" g="0" b="0" a="255"/>
+                    </TTF>
+                    <BMFont>
+                        <BMFontFont k="0"/>
+                        <BMFontScale k="1"/>
+                    </BMFont>
+                    <CharMap>
+                        <CharMapFont k="0"/>
+                        <CharMapScale k="1"/>
+                    </CharMap>
+                    <Common>
+                        <BreakAuto k="0"/>
+                        <BreakWithoutSpace k="0"/>
+                        <LineHeight k="0"/>
+                        <LineSpacing k="0"/>
+                        <AdditionalKerning k="0"/>
+                        <Shadow k="0"/>
+                        <ShadowColor r="0" g="0" b="0" a="255"/>
+                        <ShadowOffser x="2" y="-2"/>
+                        <ShadowBlurRadius k="0"/>
+                    </Common>
+                </TextData>
+            </Label>
+            <BaseLabel/>
+            <Control>
+                <Name k="lbl_name"/>
+                <Expand k="0"/>
+                <Visible k="1"/>
+                <GrayTouch k="0"/>
+                <ClipSelf k="0"/>
+                <ClipChild k="0"/>
+                <Lock k="0"/>
+                <TemplateID k="-1"/>
+                <TemplateVer k="-1"/>
+                <TouchableMode k="0"/>
+                <ModelAlignment k="1"/>
+                <SizeCalculate k="0"/>
+                <RenderLayer k="0"/>
+                <CreateRenderLayer k="0"/>
+                <PosX k="106"/>
+                <PosY k="75"/>
+                <Width k="244"/>
+                <Height k="32"/>
+                <ActionAnchorX k="0.5"/>
+                <ActionAnchorY k="0.5"/>
+            </Control>
+        </ControlData>
+        <ControlData Type="Image">
+            <Image>
+                <TextureName k=""/>
+                <ResScale k="1"/>
+            </Image>
+            <SingleModel>
+                <ModelInfo Type="FrameInfo" File="24245114" Name="bianqiang_icon_bg">
+                    <Pos x="0" y="0"/>
+                    <Flip hor="0" ver="0"/>
+                </ModelInfo>
+            </SingleModel>
+            <Control>
+                <Name k="icon_bg"/>
+                <Expand k="1"/>
+                <Visible k="1"/>
+                <GrayTouch k="0"/>
+                <ClipSelf k="0"/>
+                <ClipChild k="0"/>
+                <Lock k="0"/>
+                <TemplateID k="-1"/>
+                <TemplateVer k="-1"/>
+                <TouchableMode k="0"/>
+                <ModelAlignment k="1"/>
+                <SizeCalculate k="1"/>
+                <RenderLayer k="0"/>
+                <CreateRenderLayer k="0"/>
+                <PosX k="9"/>
+                <PosY k="11"/>
+                <Width k="64"/>
+                <Height k="64"/>
+                <ActionAnchorX k="0.5"/>
+                <ActionAnchorY k="0.5"/>
+            </Control>
+            <ControlData Type="RulesClip">
+                <RulesClip>
+                    <ClipType k="1"/>
+                    <Inverted k="0"/>
+                    <ForceStencil k="0"/>
+                </RulesClip>
+                <Clip/>
+                <Primitives>
+                    <OffsetX k="0"/>
+                    <OffsetY k="0"/>
+                </Primitives>
+                <Control>
+                    <Name k="clip"/>
+                    <Expand k="1"/>
+                    <Visible k="1"/>
+                    <GrayTouch k="0"/>
+                    <ClipSelf k="0"/>
+                    <ClipChild k="0"/>
+                    <Lock k="0"/>
+                    <TemplateID k="-1"/>
+                    <TemplateVer k="-1"/>
+                    <TouchableMode k="0"/>
+                    <ModelAlignment k="1"/>
+                    <SizeCalculate k="0"/>
+                    <RenderLayer k="0"/>
+                    <CreateRenderLayer k="0"/>
+                    <PosX k="3"/>
+                    <PosY k="3"/>
+                    <Width k="90"/>
+                    <Height k="90"/>
+                    <ActionAnchorX k="0.5"/>
+                    <ActionAnchorY k="0.5"/>
+                </Control>
+                <ControlData Type="Image">
+                    <Image>
+                        <TextureName k=""/>
+                        <ResScale k="1"/>
+                    </Image>
+                    <SingleModel>
+                        <ModelInfo Type="FrameInfo" File="36511729" Name="bulianshi">
+                            <Pos x="0" y="0"/>
+                            <Flip hor="0" ver="0"/>
+                        </ModelInfo>
+                    </SingleModel>
+                    <Control>
+                        <Name k="icon"/>
+                        <Expand k="0"/>
+                        <Visible k="1"/>
+                        <GrayTouch k="0"/>
+                        <ClipSelf k="0"/>
+                        <ClipChild k="0"/>
+                        <Lock k="0"/>
+                        <TemplateID k="-1"/>
+                        <TemplateVer k="-1"/>
+                        <TouchableMode k="0"/>
+                        <ModelAlignment k="1"/>
+                        <SizeCalculate k="0"/>
+                        <RenderLayer k="0"/>
+                        <CreateRenderLayer k="0"/>
+                        <PosX k="0"/>
+                        <PosY k="0"/>
+                        <Width k="90"/>
+                        <Height k="90"/>
+                        <ActionAnchorX k="0.5"/>
+                        <ActionAnchorY k="0.5"/>
+                    </Control>
+                </ControlData>
+            </ControlData>
+        </ControlData>
+        <ControlData Type="Image">
+            <Image>
+                <TextureName k=""/>
+                <ResScale k="1"/>
+            </Image>
+            <SingleModel>
+                <ModelInfo Type="ModuleInfo" File="63563553" Name="common_bianqiang_bg_liebiao">
+                    <Pos x="0" y="0"/>
+                    <Flip hor="0" ver="0"/>
+                </ModelInfo>
+            </SingleModel>
+            <Control>
+                <Name k="img_huawen"/>
+                <Expand k="0"/>
+                <Visible k="1"/>
+                <GrayTouch k="0"/>
+                <ClipSelf k="0"/>
+                <ClipChild k="0"/>
+                <Lock k="0"/>
+                <TemplateID k="-1"/>
+                <TemplateVer k="-1"/>
+                <TouchableMode k="0"/>
+                <ModelAlignment k="1"/>
+                <SizeCalculate k="0"/>
+                <RenderLayer k="0"/>
+                <CreateRenderLayer k="0"/>
+                <PosX k="6"/>
+                <PosY k="6"/>
+                <Width k="520"/>
+                <Height k="110"/>
+                <ActionAnchorX k="0.5"/>
+                <ActionAnchorY k="0.5"/>
+            </Control>
+        </ControlData>
+        <ControlData Type="Panel">
+            <Panel>
+                <Scale k="1"/>
+                <Rotate k="-90"/>
+                <SkewX k="0"/>
+                <SkewY k="0"/>
+            </Panel>
+            <SingleModel/>
+            <Control>
+                <Name k="bg"/>
+                <Expand k="0"/>
+                <Visible k="1"/>
+                <GrayTouch k="0"/>
+                <ClipSelf k="0"/>
+                <ClipChild k="0"/>
+                <Lock k="0"/>
+                <TemplateID k="-1"/>
+                <TemplateVer k="-1"/>
+                <TouchableMode k="0"/>
+                <ModelAlignment k="1"/>
+                <SizeCalculate k="0"/>
+                <RenderLayer k="0"/>
+                <CreateRenderLayer k="0"/>
+                <PosX k="62"/>
+                <PosY k="2"/>
+                <Width k="64"/>
+                <Height k="64"/>
+                <ActionAnchorX k="0.5"/>
+                <ActionAnchorY k="0.5"/>
+            </Control>
+            <ControlData Type="Image">
+                <Image>
+                    <TextureName k=""/>
+                    <ResScale k="1"/>
+                </Image>
+                <SingleModel>
+                    <ModelInfo Type="ModuleInfo" File="63563553" Name="tanchuang_liebiao_bg">
+                        <Pos x="0" y="0"/>
+                        <Flip hor="0" ver="0"/>
+                    </ModelInfo>
+                </SingleModel>
+                <Control>
+                    <Name k="bg"/>
+                    <Expand k="0"/>
+                    <Visible k="1"/>
+                    <GrayTouch k="0"/>
+                    <ClipSelf k="0"/>
+                    <ClipChild k="0"/>
+                    <Lock k="0"/>
+                    <TemplateID k="-1"/>
+                    <TemplateVer k="-1"/>
+                    <TouchableMode k="0"/>
+                    <ModelAlignment k="1"/>
+                    <SizeCalculate k="0"/>
+                    <RenderLayer k="0"/>
+                    <CreateRenderLayer k="0"/>
+                    <PosX k="0"/>
+                    <PosY k="-470"/>
+                    <Width k="118"/>
+                    <Height k="531"/>
+                    <ActionAnchorX k="0.5"/>
+                    <ActionAnchorY k="0.5"/>
+                </Control>
+            </ControlData>
+        </ControlData>
+    </TemplateData>
+</TemplateUI>

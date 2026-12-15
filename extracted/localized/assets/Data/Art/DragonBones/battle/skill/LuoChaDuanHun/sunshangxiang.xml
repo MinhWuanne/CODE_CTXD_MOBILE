@@ -1,0 +1,377 @@
+<dragonBones name="sunshangxiang" frameRate="30" version="2.3">
+ <armature name="export/gongji2">
+  <bone name="图层 1">
+   <transform x="5.78" y="-26.13" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="assets/gongji2/003.png" type="image">
+     <transform x="-70.68" y="-64.07" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/gongji2/006.png" type="image">
+     <transform x="-104.22" y="-87.72" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/gongji2/009.png" type="image">
+     <transform x="-112.2" y="-96.25" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/gongji2/012.png" type="image">
+     <transform x="-121.55" y="-102.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/gongji2/015.png" type="image">
+     <transform x="-137.77" y="-108.63" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/gongji2/018.png" type="image">
+     <transform x="-144.1" y="-110" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/gongji2/021.png" type="image">
+     <transform x="-138.6" y="-106.97" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/gongji2/024.png" type="image">
+     <transform x="-145.48" y="-108.9" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/gongji2/027.png" type="image">
+     <transform x="-149.33" y="-109.72" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/gongji2/030.png" type="image">
+     <transform x="-149.6" y="-108.9" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="sucai0000" type="image">
+     <transform x="-149.6" y="-108.63" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="gongji2" fadeInTime="0" duration="25" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="5.78" y="-26.13" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="25.58" y="-49.78" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="62.7" y="-57.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="72.05" y="-63.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="86.63" y="-69.57" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="90.2" y="-70.95" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="2">
+     <transform x="84.15" y="-67.93" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="2">
+     <transform x="91.03" y="-69.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="2">
+     <transform x="94.88" y="-70.68" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="2">
+     <transform x="95.15" y="-69.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="10" tweenEasing="0" duration="4">
+     <transform x="95.15" y="-69.57" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="10" duration="1">
+     <transform x="95.15" y="-69.57" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="export/gongji2_5">
+  <bone name="图层 1">
+   <transform x="-15.95" y="0" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="assets/hengfei-5/003.png" type="image">
+     <transform x="-68.75" y="-58.3" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei-5/006.png" type="image">
+     <transform x="-89.38" y="-75.07" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei-5/009.png" type="image">
+     <transform x="-107.8" y="-85.25" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei-5/012.png" type="image">
+     <transform x="-114.95" y="-100.1" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei-5/015.png" type="image">
+     <transform x="-131.45" y="-106.97" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei-5/018.png" type="image">
+     <transform x="-139.15" y="-102.02" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei-5/021.png" type="image">
+     <transform x="-134.75" y="-92.13" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei-5/024.png" type="image">
+     <transform x="-143.27" y="-87.72" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei-5/027.png" type="image">
+     <transform x="-143.83" y="-88.27" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei-5/030.png" type="image">
+     <transform x="-144.93" y="-88.55" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="sucai001" type="image">
+     <transform x="-144.93" y="-87.72" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="gongji2_5" fadeInTime="0" duration="25" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="-15.95" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-46.47" y="17.33" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="-74.8" y="33" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="-88" y="34.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="-106.7" y="38.23" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="-110.55" y="39.33" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="2">
+     <transform x="-106.15" y="45.93" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="2">
+     <transform x="-114.68" y="50.88" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="2">
+     <transform x="-115.22" y="50.33" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="2">
+     <transform x="-116.32" y="50.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="10" tweenEasing="0" duration="4">
+     <transform x="-116.32" y="50.33" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="10" duration="1">
+     <transform x="-116.32" y="50.33" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="export/hengfei">
+  <bone name="图层 1">
+   <transform x="53.05" y="0.83" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="assets/hengfei/002.png" type="image">
+     <transform x="-78.37" y="-45.92" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei/004.png" type="image">
+     <transform x="-187.27" y="-56.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei/006.png" type="image">
+     <transform x="-290.95" y="-57.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei/008.png" type="image">
+     <transform x="-392.15" y="-59.13" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei/010.png" type="image">
+     <transform x="-488.13" y="-58.03" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei/012.png" type="image">
+     <transform x="-486.75" y="-44.82" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei/014.png" type="image">
+     <transform x="-486.47" y="-46.47" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hengfei/016.png" type="image">
+     <transform x="-486.75" y="-47.57" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="hengfei" fadeInTime="0" duration="17" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="53.05" y="0.83" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="171.85" y="0" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="277.72" y="-2.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="380.57" y="-2.47" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="476.55" y="-0.28" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="477.92" y="-1.37" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="2">
+     <transform x="478.2" y="-2.47" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="2">
+     <transform x="477.92" y="-0.82" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="export/shoujihe">
+  <bone name="图层 7">
+   <transform x="-440.08" y="-136.95" skX="15" skY="15" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 6">
+   <transform x="288.23" y="-82.33" skX="166.78" skY="166.78" scX="0.999985" scY="0.999985"/>
+  </bone>
+  <bone name="图层 5">
+   <transform x="194.7" y="262.08" skX="-127.41" skY="-127.41" scX="0.999969" scY="0.999969"/>
+  </bone>
+  <bone name="图层 4">
+   <transform x="-260.84" y="282.92" skX="-55.15" skY="-55.15" scX="0.999985" scY="0.999985"/>
+  </bone>
+  <bone name="图层 3">
+   <transform x="194.7" y="262.08" skX="-126.59" skY="-126.59" scX="0.999969" scY="0.999969"/>
+  </bone>
+  <bone name="图层 2">
+   <transform x="-150.78" y="-174.73" skX="45.68" skY="45.68" scX="0.999969" scY="0.999969"/>
+  </bone>
+  <bone name="图层 1">
+   <transform x="242" y="70.13" skX="-164.32" skY="-164.32" scX="0.999954" scY="0.999954"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 7" parent="图层 7" z="0">
+    <display name="export/hengfei" type="armature">
+     <transform x="-53.02" y="-0.82" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+   <slot name="图层 6" parent="图层 6" z="1">
+    <display name="export/hengfei" type="armature">
+     <transform x="-53.02" y="-0.8" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+   <slot name="图层 5" parent="图层 5" z="2">
+    <display name="export/hengfei" type="armature">
+     <transform x="-52.99" y="-0.82" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+   <slot name="图层 4" parent="图层 4" z="3">
+    <display name="export/hengfei" type="armature">
+     <transform x="-52.99" y="-0.8" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+   <slot name="图层 3" parent="图层 3" z="4">
+    <display name="export/hengfei" type="armature">
+     <transform x="-52.99" y="-0.8" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+   <slot name="图层 2" parent="图层 2" z="5">
+    <display name="export/hengfei" type="armature">
+     <transform x="-52.99" y="-0.8" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+   <slot name="图层 1" parent="图层 1" z="6">
+    <display name="export/hengfei" type="armature">
+     <transform x="-53.02" y="-0.82" skX="0" skY="0" scX="1" scY="1"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="shoujihe" fadeInTime="0" duration="46" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 7" scale="1" offset="0">
+    <frame z="0" duration="46">
+     <transform x="-440.08" y="-136.95" skX="15" skY="15" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 6" scale="1" offset="0">
+    <frame duration="4" displayIndex="-1"/>
+    <frame z="1" duration="42">
+     <transform x="288.23" y="-82.33" skX="166.78" skY="166.78" scX="0.999985" scY="0.999985" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 5" scale="1" offset="0">
+    <frame duration="9" displayIndex="-1"/>
+    <frame z="2" duration="37">
+     <transform x="194.7" y="262.08" skX="-127.41" skY="-127.41" scX="0.999969" scY="0.999969" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 4" scale="1" offset="0">
+    <frame duration="13" displayIndex="-1"/>
+    <frame z="3" duration="33">
+     <transform x="-260.84" y="282.92" skX="-55.15" skY="-55.15" scX="0.999985" scY="0.999985" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame duration="21" displayIndex="-1"/>
+    <frame z="4" duration="25">
+     <transform x="194.7" y="262.08" skX="-126.59" skY="-126.59" scX="0.999969" scY="0.999969" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 2" scale="1" offset="0">
+    <frame duration="26" displayIndex="-1"/>
+    <frame z="5" duration="20">
+     <transform x="-150.78" y="-174.73" skX="45.68" skY="45.68" scX="0.999969" scY="0.999969" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame duration="29" displayIndex="-1"/>
+    <frame z="6" duration="17">
+     <transform x="242" y="70.13" skX="-164.32" skY="-164.32" scX="0.999954" scY="0.999954" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="blue">
+  <bone name="图层 1">
+   <transform x="1.93" y="3" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="quan_00017.png" type="image">
+     <transform x="-84.43" y="-60.22" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="blue" fadeInTime="0" duration="3" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="1.93" y="3" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="1.93" y="3" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="red">
+  <bone name="图层 1">
+   <transform x="0" y="-31.9" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="red_00002.png" type="image">
+     <transform x="-63.25" y="-91.3" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="red" fadeInTime="0" duration="2" scale="5" loop="0" autoTween="0" tweenEasing="2">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="1">
+     <transform x="0" y="-31.9" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="0" y="-31.9" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

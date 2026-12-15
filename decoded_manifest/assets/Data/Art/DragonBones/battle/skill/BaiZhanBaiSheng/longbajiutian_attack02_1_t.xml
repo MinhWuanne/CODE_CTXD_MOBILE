@@ -1,0 +1,13 @@
+<TextureAtlas name="longbajiutian_attack02_1" imagePath="longbajiutian_attack02_1_t.png">
+ <SubTexture name="jifalizi_0005.png" x="1422" y="291" width="472" height="289"/>
+ <SubTexture name="jifalizi_0007.png" x="474" y="0" width="472" height="289"/>
+ <SubTexture name="jifalizi_0009.png" x="948" y="291" width="472" height="289"/>
+ <SubTexture name="jifalizi_0011.png" x="948" y="582" width="472" height="289"/>
+ <SubTexture name="jifalizi_0013.png" x="0" y="582" width="472" height="289"/>
+ <SubTexture name="jifalizi_0015.png" x="0" y="0" width="472" height="289"/>
+ <SubTexture name="jifalizi_0017.png" x="1422" y="0" width="472" height="289"/>
+ <SubTexture name="jifalizi_0019.png" x="948" y="0" width="472" height="289"/>
+ <SubTexture name="jifalizi_0021.png" x="474" y="291" width="472" height="289"/>
+ <SubTexture name="jifalizi_0023.png" x="474" y="582" width="472" height="289"/>
+ <SubTexture name="jifalizi_0025.png" x="0" y="291" width="472" height="289"/>
+</TextureAtlas>

@@ -1,0 +1,22 @@
+<TextureAtlas name="dazhao" imagePath="dazhao_t.png">
+ <SubTexture name="di_00000.png" x="0" y="404" width="156" height="100"/>
+ <SubTexture name="di_00002.png" x="158" y="404" width="156" height="100"/>
+ <SubTexture name="di_00004.png" x="790" y="408" width="156" height="100"/>
+ <SubTexture name="di_00006.png" x="860" y="0" width="156" height="100"/>
+ <SubTexture name="di_00008.png" x="632" y="404" width="156" height="100"/>
+ <SubTexture name="di_00010.png" x="860" y="204" width="156" height="100"/>
+ <SubTexture name="di_00012.png" x="860" y="102" width="156" height="100"/>
+ <SubTexture name="di_00014.png" x="474" y="404" width="156" height="100"/>
+ <SubTexture name="di_00016.png" x="860" y="306" width="156" height="100"/>
+ <SubTexture name="di_00018.png" x="316" y="404" width="156" height="100"/>
+ <SubTexture name="fire_00001.png" x="344" y="202" width="170" height="200"/>
+ <SubTexture name="fire_00003.png" x="516" y="0" width="170" height="200"/>
+ <SubTexture name="fire_00005.png" x="688" y="0" width="170" height="200"/>
+ <SubTexture name="fire_00007.png" x="172" y="202" width="170" height="200"/>
+ <SubTexture name="fire_00009.png" x="344" y="0" width="170" height="200"/>
+ <SubTexture name="fire_00011.png" x="0" y="202" width="170" height="200"/>
+ <SubTexture name="fire_00013.png" x="688" y="202" width="170" height="200"/>
+ <SubTexture name="fire_00015.png" x="0" y="0" width="170" height="200"/>
+ <SubTexture name="fire_00017.png" x="516" y="202" width="170" height="200"/>
+ <SubTexture name="fire_00019.png" x="172" y="0" width="170" height="200"/>
+</TextureAtlas>

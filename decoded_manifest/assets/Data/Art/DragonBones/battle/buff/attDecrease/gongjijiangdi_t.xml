@@ -1,0 +1,19 @@
+<TextureAtlas name="gongjijiangdi" imagePath="gongjijiangdi_t.png">
+ <SubTexture name="assets/gongjijiangdid/001.png" x="1750" y="0" width="270" height="245"/>
+ <SubTexture name="assets/gongjijiangdid/003.png" x="1716" y="386" width="329" height="314"/>
+ <SubTexture name="assets/gongjijiangdid/005.png" x="1716" y="702" width="323" height="315"/>
+ <SubTexture name="assets/gongjijiangdid/007.png" x="406" y="728" width="406" height="331"/>
+ <SubTexture name="assets/gongjijiangdid/009.png" x="406" y="402" width="417" height="324"/>
+ <SubTexture name="assets/gongjijiangdid/011.png" x="0" y="400" width="404" height="346"/>
+ <SubTexture name="assets/gongjijiangdid/013.png" x="890" y="0" width="437" height="377"/>
+ <SubTexture name="assets/gongjijiangdid/015.png" x="0" y="0" width="470" height="398"/>
+ <SubTexture name="assets/gongjijiangdid/017.png" x="1329" y="0" width="419" height="384"/>
+ <SubTexture name="assets/gongjijiangdid/019.png" x="472" y="0" width="416" height="400"/>
+ <SubTexture name="assets/gongjijiangdid/021.png" x="1303" y="386" width="411" height="346"/>
+ <SubTexture name="assets/gongjijiangdid/023.png" x="890" y="379" width="411" height="350"/>
+ <SubTexture name="assets/gongjijiangdid/025.png" x="814" y="1033" width="411" height="298"/>
+ <SubTexture name="assets/gongjijiangdid/027.png" x="1227" y="734" width="411" height="299"/>
+ <SubTexture name="assets/gongjijiangdid/029.png" x="814" y="731" width="411" height="300"/>
+ <SubTexture name="assets/gongjijiangdid/031.png" x="1227" y="1035" width="411" height="295"/>
+ <SubTexture name="assets/gongjijiangdid/033.png" x="0" y="1061" width="411" height="277"/>
+</TextureAtlas>

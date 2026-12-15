@@ -1,0 +1,36 @@
+<TextureAtlas name="zhugeliang" imagePath="zhugeliang_t.png">
+ <SubTexture name="assets/eye/001.png" x="563" y="107" width="254" height="105"/>
+ <SubTexture name="assets/eye/003.png" x="563" y="0" width="257" height="105"/>
+ <SubTexture name="assets/eye/005.png" x="563" y="214" width="241" height="105"/>
+ <SubTexture name="assets/eye/007.png" x="222" y="737" width="220" height="103"/>
+ <SubTexture name="assets/eye/009.png" x="666" y="650" width="220" height="103"/>
+ <SubTexture name="assets/eye/011.png" x="0" y="736" width="220" height="103"/>
+ <SubTexture name="assets/eye/013.png" x="444" y="632" width="220" height="103"/>
+ <SubTexture name="assets/eye/015.png" x="454" y="527" width="220" height="103"/>
+ <SubTexture name="assets/eye/017.png" x="676" y="545" width="220" height="103"/>
+ <SubTexture name="assets/eye/019.png" x="222" y="632" width="220" height="103"/>
+ <SubTexture name="assets/eye/021.png" x="0" y="631" width="220" height="103"/>
+ <SubTexture name="assets/eye/023.png" x="444" y="737" width="220" height="103"/>
+ <SubTexture name="assets/eye/025.png" x="796" y="440" width="220" height="103"/>
+ <SubTexture name="assets/eye/027.png" x="232" y="527" width="220" height="103"/>
+ <SubTexture name="assets/eye/029.png" x="563" y="321" width="233" height="101"/>
+ <SubTexture name="assets/eye/031.png" x="563" y="424" width="231" height="101"/>
+ <SubTexture name="assets/eye/033.png" x="0" y="527" width="230" height="102"/>
+ <SubTexture name="assets/b/001.png" x="819" y="165" width="94" height="53"/>
+ <SubTexture name="assets/b/002.png" x="902" y="275" width="94" height="53"/>
+ <SubTexture name="assets/b/003.png" x="822" y="55" width="94" height="53"/>
+ <SubTexture name="assets/b/004.png" x="798" y="385" width="94" height="53"/>
+ <SubTexture name="assets/b/005.png" x="918" y="0" width="94" height="53"/>
+ <SubTexture name="assets/b/006.png" x="894" y="385" width="94" height="53"/>
+ <SubTexture name="assets/b/007.png" x="915" y="165" width="94" height="53"/>
+ <SubTexture name="assets/b/008.png" x="798" y="330" width="94" height="53"/>
+ <SubTexture name="assets/b/009.png" x="819" y="110" width="94" height="53"/>
+ <SubTexture name="assets/b/010.png" x="915" y="110" width="94" height="53"/>
+ <SubTexture name="assets/b/011.png" x="894" y="330" width="94" height="53"/>
+ <SubTexture name="assets/b/012.png" x="902" y="220" width="94" height="53"/>
+ <SubTexture name="assets/b/013.png" x="918" y="55" width="94" height="53"/>
+ <SubTexture name="assets/b/014.png" x="806" y="220" width="94" height="53"/>
+ <SubTexture name="assets/b/015.png" x="806" y="275" width="94" height="53"/>
+ <SubTexture name="assets/b/016.png" x="822" y="0" width="94" height="53"/>
+ <SubTexture name="bagua1" x="0" y="0" width="561" height="525"/>
+</TextureAtlas>

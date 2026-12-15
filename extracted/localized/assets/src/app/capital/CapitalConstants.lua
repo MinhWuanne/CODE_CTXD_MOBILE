@@ -1,0 +1,51 @@
+CapitalConstants = CapitalConstants or {}
+
+CapitalConstants.BuildingId = {}
+CapitalConstants.BuildingId.NONE = -1
+CapitalConstants.BuildingId.PALACE = 1
+CapitalConstants.BuildingId.FARM = 2
+CapitalConstants.BuildingId.HOUSE_1 = 7
+CapitalConstants.BuildingId.HOUSE_2 = 8
+CapitalConstants.BuildingId.HOUSE_3 = 9
+CapitalConstants.BuildingId.HOUSE_4 = 10
+CapitalConstants.BuildingId.TRAINING_GROUND_1 = 12
+CapitalConstants.BuildingId.TRAINING_GROUND_2 = 13
+CapitalConstants.BuildingId.TRAINING_GROUND_3 = 14
+CapitalConstants.BuildingId.TRAINING_GROUND_4 = 15
+CapitalConstants.BuildingId.ALTAR = 17
+CapitalConstants.BuildingId.BLACKMARKET = 18
+CapitalConstants.BuildingId.SMITHY = 19
+CapitalConstants.BuildingId.INSTITUTE = 20
+CapitalConstants.BuildingId.GEM_WORKSHOP = 21
+CapitalConstants.BuildingId.TOWNHALL = 22
+CapitalConstants.BuildingId.DRILL_GROUND = 24
+CapitalConstants.BuildingId.TAVERN = 25
+CapitalConstants.BuildingId.COUNTRY_HALL = 26
+CapitalConstants.BuildingId.SQUARE = 27
+CapitalConstants.BuildingId.EMPEROR_CITY = 28
+CapitalConstants.BuildingId.LOGGING_CAMP_1 = 29
+CapitalConstants.BuildingId.LOGGING_CAMP_2 = 30
+CapitalConstants.BuildingId.LOGGING_CAMP_3 = 31
+CapitalConstants.BuildingId.LOGGING_CAMP_4 = 32
+CapitalConstants.BuildingId.SHOP = 33
+CapitalConstants.BuildingId.RANKING_LIST = 34
+CapitalConstants.BuildingId.HILL = 35
+CapitalConstants.BuildingId.QUESTION = 36
+CapitalConstants.BuildingId.GOLDEN_HEROS_TOWER = 37
+CapitalConstants.BuildingId.ALTAR_ANOTHER = 38
+CapitalConstants.BuildingId.HERO_STARS_TEMPLE = 39
+CapitalConstants.BuildingId.FINAL_GOD_HEROS_TOWER = 40
+
+CapitalConstants.BuildingState = {}
+CapitalConstants.BuildingState.LOCKED = 1
+CapitalConstants.BuildingState.NORMAL = 2
+CapitalConstants.BuildingState.UPGRADING = 3
+
+CapitalConstants.MAX_BUILDING_CONSTRUCTOR_COUNT = 2
+CapitalConstants.BUILDING_FRAME_SCALE = 0.52
+
+CapitalConstants.BuildingUpgradeConditionType = {}
+CapitalConstants.BuildingUpgradeConditionType.LV = 0
+CapitalConstants.BuildingUpgradeConditionType.BUILDING = 1
+CapitalConstants.BuildingUpgradeConditionType.RESOURCE = 2
+CapitalConstants.BuildingUpgradeConditionType.CONSTRUCTOR = 3

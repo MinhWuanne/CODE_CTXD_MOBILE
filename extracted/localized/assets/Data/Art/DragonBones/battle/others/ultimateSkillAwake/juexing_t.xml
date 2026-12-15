@@ -1,0 +1,27 @@
+<TextureAtlas name="juexing" imagePath="juexing_t.png">
+ <SubTexture name="bagua0" x="0" y="0" width="196" height="193"/>
+ <SubTexture name="assets/juexingrenwu.juexing/001.png" x="0" y="648" width="176" height="124"/>
+ <SubTexture name="assets/juexingrenwu.juexing/002.png" x="542" y="638" width="176" height="136"/>
+ <SubTexture name="assets/juexingrenwu.juexing/003.png" x="0" y="509" width="178" height="137"/>
+ <SubTexture name="assets/juexingrenwu.juexing/004.png" x="198" y="179" width="176" height="161"/>
+ <SubTexture name="assets/juexingrenwu.juexing/005.png" x="739" y="171" width="177" height="169"/>
+ <SubTexture name="assets/juexingrenwu.juexing/006.png" x="559" y="0" width="178" height="171"/>
+ <SubTexture name="assets/juexingrenwu.juexing/007.png" x="198" y="0" width="177" height="177"/>
+ <SubTexture name="assets/juexingrenwu.juexing/008.png" x="377" y="0" width="180" height="170"/>
+ <SubTexture name="assets/juexingrenwu.juexing/009.png" x="739" y="0" width="178" height="169"/>
+ <SubTexture name="assets/juexingrenwu.juexing/010.png" x="729" y="492" width="173" height="160"/>
+ <SubTexture name="assets/juexingrenwu.juexing/011.png" x="377" y="172" width="169" height="169"/>
+ <SubTexture name="assets/juexingrenwu.juexing/012.png" x="186" y="342" width="168" height="168"/>
+ <SubTexture name="assets/juexingrenwu.juexing2/001.png" x="548" y="333" width="184" height="153"/>
+ <SubTexture name="assets/juexingrenwu.juexing2/002.png" x="548" y="173" width="185" height="158"/>
+ <SubTexture name="assets/juexingrenwu.juexing2/003.png" x="720" y="654" width="187" height="134"/>
+ <SubTexture name="assets/juexingrenwu.juexing2/004.png" x="356" y="496" width="184" height="145"/>
+ <SubTexture name="assets/juexingrenwu.juexing2/005.png" x="356" y="343" width="184" height="151"/>
+ <SubTexture name="assets/juexingrenwu.juexing2/006.png" x="180" y="643" width="186" height="142"/>
+ <SubTexture name="assets/juexingrenwu.juexing2/007.png" x="542" y="488" width="185" height="148"/>
+ <SubTexture name="assets/juexingrenwu.juexing2/008.png" x="734" y="342" width="187" height="148"/>
+ <SubTexture name="assets/juexingrenwu.juexing2/009.png" x="368" y="776" width="186" height="134"/>
+ <SubTexture name="assets/juexingrenwu.juexing2/010.png" x="0" y="195" width="184" height="156"/>
+ <SubTexture name="assets/juexingrenwu.juexing2/011.png" x="0" y="353" width="181" height="154"/>
+ <SubTexture name="assets/juexingrenwu.juexing2/012.png" x="0" y="787" width="179" height="127"/>
+</TextureAtlas>

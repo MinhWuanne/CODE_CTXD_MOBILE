@@ -1,0 +1,51 @@
+<TextureAtlas name="biyuexiuhua" imagePath="biyuexiuhua_t.png">
+ <SubTexture name="assets/buff/002.png" x="0" y="1683" width="251" height="177"/>
+ <SubTexture name="assets/buff/005.png" x="1668" y="1580" width="272" height="197"/>
+ <SubTexture name="assets/buff/007.png" x="594" y="1439" width="277" height="208"/>
+ <SubTexture name="assets/buff/010.png" x="594" y="1201" width="295" height="236"/>
+ <SubTexture name="assets/buff/011.png" x="297" y="1201" width="295" height="245"/>
+ <SubTexture name="assets/buff/013.png" x="0" y="1201" width="295" height="262"/>
+ <SubTexture name="assets/buff/016.png" x="1188" y="795" width="295" height="271"/>
+ <SubTexture name="assets/buff/017.png" x="1485" y="822" width="295" height="271"/>
+ <SubTexture name="assets/buff/019.png" x="0" y="929" width="295" height="270"/>
+ <SubTexture name="assets/buff/022.png" x="1188" y="1068" width="295" height="270"/>
+ <SubTexture name="assets/buff/023.png" x="594" y="928" width="295" height="271"/>
+ <SubTexture name="assets/buff/025.png" x="1188" y="522" width="295" height="271"/>
+ <SubTexture name="assets/buff/028.png" x="297" y="928" width="295" height="271"/>
+ <SubTexture name="assets/buff/029.png" x="891" y="842" width="295" height="271"/>
+ <SubTexture name="assets/buff/031.png" x="1485" y="1095" width="295" height="264"/>
+ <SubTexture name="补间 5" x="891" y="1115" width="295" height="264"/>
+ <SubTexture name="assets/shi_fa/001.png" x="1900" y="1779" width="125" height="110"/>
+ <SubTexture name="assets/shi_fa/003.png" x="253" y="1852" width="188" height="148"/>
+ <SubTexture name="assets/shi_fa/005.png" x="574" y="1649" width="270" height="176"/>
+ <SubTexture name="assets/shi_fa/009.png" x="271" y="1660" width="252" height="190"/>
+ <SubTexture name="assets/shi_fa/011.png" x="873" y="1598" width="272" height="191"/>
+ <SubTexture name="assets/shi_fa/013.png" x="1165" y="1577" width="272" height="206"/>
+ <SubTexture name="assets/shi_fa/017.png" x="0" y="1465" width="269" height="216"/>
+ <SubTexture name="assets/shi_fa/019.png" x="297" y="1448" width="275" height="210"/>
+ <SubTexture name="assets/shi_fa/021.png" x="891" y="1381" width="272" height="215"/>
+ <SubTexture name="assets/shi_fa/025.png" x="1188" y="1340" width="279" height="235"/>
+ <SubTexture name="assets/shi_fa/028.png" x="891" y="522" width="295" height="318"/>
+ <SubTexture name="assets/shi_fa/031.png" x="594" y="0" width="295" height="520"/>
+ <SubTexture name="assets/shi_fa/037.png" x="1188" y="0" width="295" height="520"/>
+ <SubTexture name="assets/shi_fa/039.png" x="891" y="0" width="295" height="520"/>
+ <SubTexture name="assets/shi_fa/041.png" x="297" y="0" width="295" height="520"/>
+ <SubTexture name="assets/shi_fa/045.png" x="0" y="0" width="295" height="520"/>
+ <SubTexture name="assets/shi_fa/047.png" x="1485" y="0" width="295" height="409"/>
+ <SubTexture name="assets/shi_fa/049.png" x="1485" y="411" width="295" height="409"/>
+ <SubTexture name="assets/shi_fa/053.png" x="0" y="522" width="295" height="405"/>
+ <SubTexture name="assets/shi_fa/055.png" x="594" y="522" width="295" height="404"/>
+ <SubTexture name="补间 1" x="297" y="522" width="295" height="404"/>
+ <SubTexture name="assets/shou_ji/001.png" x="1982" y="1262" width="39" height="133"/>
+ <SubTexture name="assets/shou_ji/003.png" x="1782" y="1262" width="198" height="316"/>
+ <SubTexture name="assets/shou_ji/005.png" x="1469" y="1361" width="197" height="315"/>
+ <SubTexture name="assets/shou_ji/009.png" x="1782" y="946" width="231" height="314"/>
+ <SubTexture name="assets/shou_ji/011.png" x="1782" y="0" width="236" height="314"/>
+ <SubTexture name="assets/shou_ji/013.png" x="1782" y="316" width="236" height="314"/>
+ <SubTexture name="assets/shou_ji/017.png" x="1782" y="632" width="235" height="312"/>
+ <SubTexture name="assets/shou_ji/019.png" x="846" y="1791" width="236" height="190"/>
+ <SubTexture name="assets/shou_ji/021.png" x="1147" y="1785" width="236" height="191"/>
+ <SubTexture name="assets/shou_ji/025.png" x="1662" y="1779" width="236" height="192"/>
+ <SubTexture name="assets/shou_ji/027.png" x="1439" y="1678" width="221" height="186"/>
+ <SubTexture name="补间 3" x="525" y="1827" width="221" height="184"/>
+</TextureAtlas>

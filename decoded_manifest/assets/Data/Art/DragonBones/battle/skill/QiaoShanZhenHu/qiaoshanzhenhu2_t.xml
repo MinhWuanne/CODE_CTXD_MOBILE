@@ -1,0 +1,56 @@
+<TextureAtlas name="qiaoshanzhenhu2" imagePath="qiaoshanzhenhu2_t.png">
+ <SubTexture name="assets/baodian/001.png" x="663" y="1205" width="232" height="232"/>
+ <SubTexture name="assets/baodian/003.png" x="897" y="1417" width="232" height="232"/>
+ <SubTexture name="assets/baodian/005.png" x="1590" y="1362" width="232" height="232"/>
+ <SubTexture name="assets/baodian/007.png" x="1356" y="1357" width="232" height="232"/>
+ <SubTexture name="assets/baodian/009.png" x="663" y="1439" width="230" height="230"/>
+ <SubTexture name="assets/baodian/011.png" x="430" y="1448" width="229" height="229"/>
+ <SubTexture name="assets/baodian/013.png" x="1131" y="1591" width="228" height="228"/>
+ <SubTexture name="assets/baodian/015.png" x="0" y="1453" width="227" height="230"/>
+ <SubTexture name="补间 3" x="1593" y="1596" width="230" height="225"/>
+ <SubTexture name="补间 4" x="1361" y="1596" width="230" height="225"/>
+ <SubTexture name="assets/guangquan/001.png" x="1247" y="77" width="18" height="18"/>
+ <SubTexture name="assets/guangquan/003.png" x="1950" y="0" width="96" height="96"/>
+ <SubTexture name="assets/guangquan/005.png" x="1885" y="370" width="154" height="191"/>
+ <SubTexture name="assets/guangquan/007.png" x="1187" y="1152" width="167" height="209"/>
+ <SubTexture name="assets/guangquan/009.png" x="337" y="420" width="182" height="228"/>
+ <SubTexture name="assets/guangquan/011.png" x="337" y="172" width="195" height="246"/>
+ <SubTexture name="assets/guangquan/013.png" x="455" y="1185" width="206" height="261"/>
+ <SubTexture name="assets/guangquan/015.png" x="1735" y="1091" width="216" height="269"/>
+ <SubTexture name="assets/guangquan/017.png" x="1744" y="815" width="224" height="274"/>
+ <SubTexture name="assets/guangquan/019.png" x="521" y="707" width="230" height="275"/>
+ <SubTexture name="assets/guangquan/021.png" x="0" y="707" width="230" height="275"/>
+ <SubTexture name="assets/guangquan/023.png" x="1134" y="876" width="224" height="274"/>
+ <SubTexture name="assets/guangquan/025.png" x="974" y="1152" width="211" height="263"/>
+ <SubTexture name="assets/guangquan/027.png" x="306" y="650" width="213" height="268"/>
+ <SubTexture name="assets/guangquan/029.png" x="753" y="932" width="219" height="271"/>
+ <SubTexture name="assets/guangquan/031.png" x="232" y="920" width="221" height="271"/>
+ <SubTexture name="assets/guangquan/033.png" x="0" y="984" width="218" height="270"/>
+ <SubTexture name="assets/guangquan/035.png" x="220" y="1193" width="208" height="258"/>
+ <SubTexture name="assets/shexian/001.png" x="0" y="1256" width="169" height="113"/>
+ <SubTexture name="assets/shexian/003.png" x="1360" y="1033" width="373" height="115"/>
+ <SubTexture name="assets/shexian/005.png" x="1459" y="728" width="426" height="85"/>
+ <SubTexture name="assets/shexian/007.png" x="1459" y="641" width="482" height="85"/>
+ <SubTexture name="assets/shexian/009.png" x="0" y="84" width="538" height="86"/>
+ <SubTexture name="assets/shexian/011.png" x="651" y="77" width="594" height="86"/>
+ <SubTexture name="assets/shexian/013.png" x="0" y="0" width="649" height="82"/>
+ <SubTexture name="assets/shexian/015.png" x="651" y="0" width="648" height="75"/>
+ <SubTexture name="assets/shexian/017.png" x="1301" y="0" width="647" height="59"/>
+ <SubTexture name="assets/shexian/019.png" x="1301" y="61" width="644" height="36"/>
+ <SubTexture name="assets/xulibaofa/001.png" x="1824" y="1362" width="168" height="109"/>
+ <SubTexture name="assets/xulibaofa/003.png" x="455" y="984" width="290" height="199"/>
+ <SubTexture name="assets/xulibaofa/005.png" x="1360" y="1150" width="271" height="205"/>
+ <SubTexture name="assets/xulibaofa/007.png" x="1459" y="815" width="283" height="216"/>
+ <SubTexture name="assets/xulibaofa/009.png" x="846" y="705" width="286" height="225"/>
+ <SubTexture name="assets/xulibaofa/011.png" x="1162" y="641" width="295" height="233"/>
+ <SubTexture name="assets/xulibaofa/013.png" x="0" y="443" width="304" height="262"/>
+ <SubTexture name="assets/xulibaofa/015.png" x="846" y="436" width="314" height="267"/>
+ <SubTexture name="assets/xulibaofa/017.png" x="521" y="436" width="323" height="269"/>
+ <SubTexture name="assets/xulibaofa/019.png" x="1554" y="370" width="329" height="269"/>
+ <SubTexture name="assets/xulibaofa/021.png" x="1218" y="370" width="334" height="269"/>
+ <SubTexture name="assets/xulibaofa/023.png" x="1247" y="99" width="337" height="269"/>
+ <SubTexture name="assets/xulibaofa/025.png" x="879" y="165" width="337" height="269"/>
+ <SubTexture name="assets/xulibaofa/027.png" x="0" y="172" width="335" height="269"/>
+ <SubTexture name="补间 1" x="540" y="165" width="337" height="269"/>
+ <SubTexture name="补间 2" x="1586" y="99" width="337" height="269"/>
+</TextureAtlas>

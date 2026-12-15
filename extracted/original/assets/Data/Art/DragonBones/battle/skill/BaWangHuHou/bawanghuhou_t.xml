@@ -1,0 +1,37 @@
+<TextureAtlas name="bawanghuhou" imagePath="bawanghuhou_t.png">
+ <SubTexture name="assets/baodian/001.png" x="0" y="1630" width="256" height="214"/>
+ <SubTexture name="assets/baodian/002.png" x="844" y="475" width="370" height="324"/>
+ <SubTexture name="assets/baodian/003.png" x="1708" y="0" width="331" height="313"/>
+ <SubTexture name="assets/baodian/004.png" x="1708" y="315" width="294" height="304"/>
+ <SubTexture name="assets/hutou-1/001.png" x="593" y="1635" width="235" height="180"/>
+ <SubTexture name="assets/hutou-1/003.png" x="752" y="1074" width="365" height="260"/>
+ <SubTexture name="assets/hutou-1/005.png" x="888" y="1336" width="228" height="196"/>
+ <SubTexture name="assets/hutou-5/001.png" x="888" y="1534" width="223" height="194"/>
+ <SubTexture name="assets/hutou-5/003.png" x="0" y="1025" width="344" height="297"/>
+ <SubTexture name="assets/hutou-5/005.png" x="1377" y="1705" width="197" height="214"/>
+ <SubTexture name="assets/longjuanfeng/001.png" x="1377" y="1489" width="278" height="214"/>
+ <SubTexture name="assets/longjuanfeng/003.png" x="1704" y="894" width="282" height="302"/>
+ <SubTexture name="assets/longjuanfeng/005.png" x="1119" y="1185" width="281" height="302"/>
+ <SubTexture name="assets/longjuanfeng/009.png" x="346" y="1203" width="271" height="302"/>
+ <SubTexture name="assets/longjuanfeng/013.png" x="619" y="1336" width="267" height="297"/>
+ <SubTexture name="assets/longjuanfeng/017.png" x="1402" y="1185" width="280" height="302"/>
+ <SubTexture name="assets/longjuanfeng/021.png" x="1684" y="1198" width="275" height="304"/>
+ <SubTexture name="assets/longjuanfeng/025.png" x="0" y="1324" width="269" height="304"/>
+ <SubTexture name="assets/longjuanfeng/027.png" x="1118" y="1489" width="257" height="259"/>
+ <SubTexture name="assets/qibing-1/001.png" x="258" y="1742" width="320" height="233"/>
+ <SubTexture name="assets/qibing-1/002.png" x="1704" y="621" width="320" height="271"/>
+ <SubTexture name="assets/qibing-1/003.png" x="271" y="1507" width="320" height="233"/>
+ <SubTexture name="assets/qibing-1/004.png" x="1576" y="1748" width="321" height="230"/>
+ <SubTexture name="assets/qibing-1/005.png" x="1657" y="1504" width="320" height="242"/>
+ <SubTexture name="assets/qibing-5/001.png" x="1220" y="918" width="379" height="265"/>
+ <SubTexture name="assets/qibing-5/002.png" x="381" y="928" width="369" height="273"/>
+ <SubTexture name="assets/qibing-5/003.png" x="0" y="479" width="385" height="276"/>
+ <SubTexture name="assets/qibing-5/004.png" x="844" y="801" width="374" height="271"/>
+ <SubTexture name="assets/qibing-5/005.png" x="0" y="757" width="379" height="266"/>
+ <SubTexture name="assets/shifa/003.png" x="427" y="475" width="415" height="451"/>
+ <SubTexture name="assets/shifa/005.png" x="1281" y="466" width="421" height="450"/>
+ <SubTexture name="assets/shifa/007.png" x="1281" y="0" width="425" height="464"/>
+ <SubTexture name="assets/shifa/009.png" x="427" y="0" width="425" height="473"/>
+ <SubTexture name="assets/shifa/011.png" x="0" y="0" width="425" height="477"/>
+ <SubTexture name="assets/shifa/013.png" x="854" y="0" width="425" height="473"/>
+</TextureAtlas>

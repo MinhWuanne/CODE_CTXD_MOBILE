@@ -1,0 +1,26 @@
+<TextureAtlas name="long1" imagePath="long1_t.png">
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/001.png" x="1967" y="401" width="73" height="54"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/004.png" x="300" y="1502" width="114" height="107"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/007.png" x="852" y="1450" width="128" height="160"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/010.png" x="852" y="1234" width="141" height="214"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/013.png" x="300" y="1240" width="159" height="260"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/016.png" x="1326" y="1234" width="192" height="300"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/019.png" x="1596" y="1594" width="239" height="342"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/022.png" x="1326" y="1594" width="268" height="362"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/025.png" x="0" y="1240" width="298" height="375"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/028.png" x="995" y="1234" width="329" height="381"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/031.png" x="488" y="1234" width="362" height="388"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/034.png" x="1569" y="401" width="396" height="394"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/037.png" x="1569" y="0" width="472" height="399"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/040.png" x="0" y="835" width="486" height="403"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/043.png" x="1551" y="797" width="493" height="405"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/046.png" x="0" y="423" width="506" height="410"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/049.png" x="523" y="414" width="518" height="417"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/052.png" x="1052" y="0" width="515" height="421"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/055.png" x="0" y="0" width="521" height="421"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/058.png" x="523" y="0" width="527" height="412"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/061.png" x="1043" y="423" width="506" height="404"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/064.png" x="1043" y="829" width="492" height="403"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/067.png" x="508" y="833" width="494" height="399"/>
+ <SubTexture name="assets/周瑜_输出png.龙2_角度1/070.png" x="1537" y="1204" width="497" height="388"/>
+</TextureAtlas>

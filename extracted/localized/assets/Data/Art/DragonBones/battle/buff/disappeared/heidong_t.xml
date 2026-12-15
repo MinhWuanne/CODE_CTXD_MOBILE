@@ -1,0 +1,23 @@
+<TextureAtlas name="heidong" imagePath="heidong_t.png">
+ <SubTexture name="assets/heidong/001.png" x="889" y="0" width="293" height="200"/>
+ <SubTexture name="assets/heidong/004.png" x="0" y="0" width="295" height="200"/>
+ <SubTexture name="assets/heidong/007.png" x="593" y="0" width="294" height="199"/>
+ <SubTexture name="assets/heidong/010.png" x="593" y="201" width="293" height="200"/>
+ <SubTexture name="assets/heidong/013.png" x="297" y="0" width="294" height="200"/>
+ <SubTexture name="assets/heidong/016.png" x="888" y="202" width="293" height="199"/>
+ <SubTexture name="assets/heidong/019.png" x="1184" y="0" width="293" height="200"/>
+ <SubTexture name="assets/heidong/022.png" x="0" y="404" width="292" height="199"/>
+ <SubTexture name="assets/heidong/025.png" x="1470" y="404" width="291" height="200"/>
+ <SubTexture name="assets/heidong/028.png" x="1177" y="404" width="291" height="200"/>
+ <SubTexture name="assets/heidong/031.png" x="883" y="403" width="292" height="200"/>
+ <SubTexture name="assets/heidong/034.png" x="0" y="605" width="291" height="200"/>
+ <SubTexture name="assets/heidong/037.png" x="295" y="403" width="292" height="200"/>
+ <SubTexture name="assets/heidong/040.png" x="1477" y="202" width="292" height="200"/>
+ <SubTexture name="assets/heidong/043.png" x="589" y="403" width="292" height="200"/>
+ <SubTexture name="assets/heidong/046.png" x="1183" y="202" width="292" height="200"/>
+ <SubTexture name="assets/heidong/049.png" x="1479" y="0" width="293" height="200"/>
+ <SubTexture name="assets/heidong/052.png" x="295" y="202" width="293" height="199"/>
+ <SubTexture name="assets/heidong/055.png" x="586" y="605" width="291" height="200"/>
+ <SubTexture name="assets/heidong/058.png" x="293" y="605" width="291" height="200"/>
+ <SubTexture name="assets/heidong/061.png" x="0" y="202" width="293" height="200"/>
+</TextureAtlas>

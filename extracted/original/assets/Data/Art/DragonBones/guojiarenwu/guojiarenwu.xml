@@ -1,0 +1,139 @@
+<dragonBones name="guojiarenwu" frameRate="30" version="2.3">
+ <armature name="shandian">
+  <bone name="图层 3">
+   <transform x="-13.7" y="-7.35" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 1">
+   <transform x="-155.7" y="-39.95" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 3" parent="图层 3" z="0">
+    <display name="tu_00000.png" type="image">
+     <transform x="-447.5" y="-175.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+   <slot name="图层 1" parent="图层 1" z="1">
+    <display name="__dbTextures/shandian/图层 1_0" type="image">
+     <transform x="-26.2" y="-17.55" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_2" type="image">
+     <transform x="-116.05" y="-42.25" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_6" type="image">
+     <transform x="-34" y="-30.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_10" type="image">
+     <transform x="-39.35" y="-49.1" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_15" type="image">
+     <transform x="-206.6" y="-63.1" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_19" type="image">
+     <transform x="-43.15" y="-21.9" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_23" type="image">
+     <transform x="-37" y="-52.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_27" type="image">
+     <transform x="-164.05" y="-60.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_31" type="image">
+     <transform x="-208.8" y="-46" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_35" type="image">
+     <transform x="-161.95" y="-69.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_39" type="image">
+     <transform x="-46.75" y="-38.55" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_41" type="image">
+     <transform x="-132.65" y="-39.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_43" type="image">
+     <transform x="-42" y="-36.3" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_45" type="image">
+     <transform x="-51.15" y="-27.6" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_47" type="image">
+     <transform x="-162.2" y="-39.95" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_49" type="image">
+     <transform x="-57.7" y="-54" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/shandian/图层 1_51" type="image">
+     <transform x="-55.35" y="-49.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="shandian" fadeInTime="0" duration="53" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame z="0" duration="53">
+     <transform x="-13.7" y="-7.35" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="1" tweenEasing="NaN" duration="2">
+     <transform x="-155.7" y="-39.95" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="1" tweenEasing="NaN" duration="2">
+     <transform x="-31.05" y="-15.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="2" displayIndex="-1"/>
+    <frame z="1" displayIndex="2" tweenEasing="NaN" duration="2">
+     <transform x="-172.05" y="-17.9" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="2" displayIndex="-1"/>
+    <frame z="1" displayIndex="3" tweenEasing="NaN" duration="2">
+     <transform x="-40.05" y="0.3" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="3" displayIndex="-1"/>
+    <frame z="1" displayIndex="4" tweenEasing="NaN" duration="2">
+     <transform x="-0.75" y="-24.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="2" displayIndex="-1"/>
+    <frame z="1" displayIndex="5" tweenEasing="NaN" duration="2">
+     <transform x="-45.5" y="7.1" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="2" displayIndex="-1"/>
+    <frame z="1" displayIndex="6" tweenEasing="NaN" duration="2">
+     <transform x="163.5" y="-8.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="2" displayIndex="-1"/>
+    <frame z="1" displayIndex="7" tweenEasing="NaN" duration="2">
+     <transform x="-48.75" y="-14.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="2" displayIndex="-1"/>
+    <frame z="1" displayIndex="8" tweenEasing="NaN" duration="2">
+     <transform x="-27.65" y="-24.6" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="2" displayIndex="-1"/>
+    <frame z="1" displayIndex="9" tweenEasing="NaN" duration="2">
+     <transform x="-85.9" y="-22.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="2" displayIndex="-1"/>
+    <frame z="1" displayIndex="10" tweenEasing="NaN" duration="2">
+     <transform x="-190.75" y="-23.1" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="11" tweenEasing="NaN" duration="2">
+     <transform x="-63.8" y="-31.2" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="12" tweenEasing="NaN" duration="2">
+     <transform x="-187.95" y="-11" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="13" tweenEasing="NaN" duration="2">
+     <transform x="139.05" y="-23.9" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="14" tweenEasing="NaN" duration="2">
+     <transform x="-81" y="-15.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="15" tweenEasing="NaN" duration="2">
+     <transform x="-137.2" y="-30.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="16" tweenEasing="NaN" duration="2">
+     <transform x="59.25" y="-20.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

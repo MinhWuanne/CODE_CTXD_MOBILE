@@ -1,0 +1,14 @@
+<TextureAtlas name="jiandonghua" imagePath="jiandonghua_t.png">
+ <SubTexture name="btn_miwu_zhandou.png" x="764" y="383" width="112" height="128"/>
+ <SubTexture name="jian01" x="930" y="208" width="61" height="59"/>
+ <SubTexture name="jian02" x="930" y="269" width="59" height="61"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian1/003.png" x="0" y="0" width="454" height="454"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian1/005.png" x="0" y="456" width="321" height="267"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian1/007.png" x="456" y="0" width="316" height="280"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian1/009.png" x="456" y="282" width="306" height="276"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian1/011.png" x="323" y="560" width="270" height="243"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian1/013.png" x="595" y="560" width="276" height="236"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian1/015.png" x="0" y="725" width="275" height="225"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian1/017.png" x="774" y="0" width="232" height="206"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian1/019.png" x="774" y="208" width="154" height="173"/>
+</TextureAtlas>

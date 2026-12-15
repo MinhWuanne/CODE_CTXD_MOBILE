@@ -1,0 +1,5 @@
+<TextureAtlas name="gongjixueliangzuidi" imagePath="gongjixueliangzuidi_t.png">
+ <SubTexture name="元件 5" x="0" y="0" width="101" height="90"/>
+ <SubTexture name="__dbTextures/gongjixueliangzuidi/图层 8_0" x="102" y="0" width="11" height="11"/>
+ <SubTexture name="__dbTextures/gongjixueliangzuidi/图层 8_29" x="114" y="0" width="11" height="11"/>
+</TextureAtlas>

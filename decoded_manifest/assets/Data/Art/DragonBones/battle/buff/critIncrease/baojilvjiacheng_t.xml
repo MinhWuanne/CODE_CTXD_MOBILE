@@ -1,0 +1,12 @@
+<TextureAtlas name="baojilvjiacheng" imagePath="baojilvjiacheng_t.png">
+ <SubTexture name="assets/buff/002.png" x="1173" y="431" width="257" height="174"/>
+ <SubTexture name="assets/buff/004.png" x="418" y="403" width="333" height="341"/>
+ <SubTexture name="assets/buff/006.png" x="821" y="379" width="350" height="405"/>
+ <SubTexture name="assets/buff/008.png" x="1231" y="0" width="355" height="429"/>
+ <SubTexture name="assets/buff/010.png" x="1588" y="0" width="370" height="399"/>
+ <SubTexture name="assets/buff/012.png" x="418" y="0" width="401" height="401"/>
+ <SubTexture name="assets/buff/014.png" x="0" y="0" width="416" height="408"/>
+ <SubTexture name="assets/buff/016.png" x="821" y="0" width="408" height="377"/>
+ <SubTexture name="assets/buff/018.png" x="1588" y="401" width="407" height="334"/>
+ <SubTexture name="assets/buff/020.png" x="0" y="410" width="357" height="229"/>
+</TextureAtlas>

@@ -1,0 +1,18 @@
+<TextureAtlas name="baoxiang" imagePath="baoxiang_t.png">
+ <SubTexture name="baoxiangbgbg" x="606" y="404" width="200" height="130"/>
+ <SubTexture name="sprite 428" x="961" y="82" width="57" height="58"/>
+ <SubTexture name="sprite 79" x="0" y="0" width="285" height="262"/>
+ <SubTexture name="fafwefwe" x="892" y="0" width="92" height="80"/>
+ <SubTexture name="sprite 11" x="986" y="0" width="25" height="25"/>
+ <SubTexture name="sprite 58" x="961" y="141" width="45" height="45"/>
+ <SubTexture name="sprite 54" x="892" y="82" width="68" height="65"/>
+ <SubTexture name="BXbg01" x="0" y="263" width="200" height="200"/>
+ <SubTexture name="BXbg02" x="286" y="202" width="200" height="200"/>
+ <SubTexture name="BXbg03" x="202" y="404" width="200" height="200"/>
+ <SubTexture name="BXbg04" x="690" y="0" width="200" height="200"/>
+ <SubTexture name="BXbg05" x="488" y="0" width="200" height="200"/>
+ <SubTexture name="BXbg06" x="488" y="202" width="200" height="200"/>
+ <SubTexture name="BXbg07" x="404" y="404" width="200" height="200"/>
+ <SubTexture name="BXbg08" x="690" y="202" width="200" height="200"/>
+ <SubTexture name="BXbg09" x="286" y="0" width="200" height="200"/>
+</TextureAtlas>

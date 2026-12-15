@@ -1,0 +1,17 @@
+<TextureAtlas name="chuji" imagePath="chuji_t.png">
+ <SubTexture name="assets/touxiang/001.png" x="249" y="507" width="247" height="251"/>
+ <SubTexture name="assets/touxiang/003.png" x="0" y="254" width="248" height="251"/>
+ <SubTexture name="assets/touxiang/005.png" x="250" y="254" width="248" height="251"/>
+ <SubTexture name="assets/touxiang/007.png" x="500" y="254" width="248" height="251"/>
+ <SubTexture name="assets/touxiang/009.png" x="0" y="0" width="248" height="252"/>
+ <SubTexture name="assets/touxiang/011.png" x="750" y="0" width="248" height="252"/>
+ <SubTexture name="assets/touxiang/013.png" x="250" y="0" width="248" height="252"/>
+ <SubTexture name="assets/touxiang/015.png" x="500" y="0" width="248" height="252"/>
+ <SubTexture name="assets/touxiang/017.png" x="750" y="506" width="248" height="250"/>
+ <SubTexture name="assets/touxiang/019.png" x="750" y="254" width="248" height="250"/>
+ <SubTexture name="assets/touxiang/021.png" x="0" y="760" width="247" height="250"/>
+ <SubTexture name="assets/touxiang/023.png" x="249" y="760" width="247" height="249"/>
+ <SubTexture name="assets/touxiang/025.png" x="498" y="507" width="247" height="251"/>
+ <SubTexture name="assets/touxiang/027.png" x="0" y="507" width="247" height="251"/>
+ <SubTexture name="assets/touxiang/029.png" x="747" y="758" width="247" height="251"/>
+</TextureAtlas>

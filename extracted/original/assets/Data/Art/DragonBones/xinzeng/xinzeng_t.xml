@@ -1,0 +1,6 @@
+<TextureAtlas name="xinzeng" imagePath="xinzeng_t.png">
+ <SubTexture name="sprite 16" x="469" y="0" width="10" height="10"/>
+ <SubTexture name="di" x="0" y="0" width="345" height="224"/>
+ <SubTexture name="xinzeng000" x="347" y="0" width="85" height="51"/>
+ <SubTexture name="sprite 15" x="434" y="0" width="33" height="33"/>
+</TextureAtlas>

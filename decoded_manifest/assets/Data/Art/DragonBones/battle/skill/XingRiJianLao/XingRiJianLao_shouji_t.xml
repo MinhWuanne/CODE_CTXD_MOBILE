@@ -1,0 +1,36 @@
+<TextureAtlas name="XingRiJianLao_shouji" imagePath="XingRiJianLao_shouji_t.png">
+ <SubTexture name="shouji_00000.png" x="910" y="477" width="180" height="475"/>
+ <SubTexture name="shouji_00002.png" x="0" y="1431" width="180" height="475"/>
+ <SubTexture name="shouji_00004.png" x="910" y="0" width="180" height="475"/>
+ <SubTexture name="shouji_00006.png" x="364" y="477" width="180" height="475"/>
+ <SubTexture name="shouji_00008.png" x="728" y="954" width="180" height="475"/>
+ <SubTexture name="shouji_00010.png" x="1820" y="477" width="180" height="475"/>
+ <SubTexture name="shouji_00012.png" x="182" y="954" width="180" height="475"/>
+ <SubTexture name="shouji_00014.png" x="182" y="477" width="180" height="475"/>
+ <SubTexture name="shouji_00016.png" x="1638" y="0" width="180" height="475"/>
+ <SubTexture name="shouji_00018.png" x="1092" y="0" width="180" height="475"/>
+ <SubTexture name="shouji_00020.png" x="182" y="0" width="180" height="475"/>
+ <SubTexture name="shouji_00022.png" x="728" y="0" width="180" height="475"/>
+ <SubTexture name="shouji_00024.png" x="0" y="954" width="180" height="475"/>
+ <SubTexture name="shouji_00026.png" x="910" y="954" width="180" height="475"/>
+ <SubTexture name="shouji_00028.png" x="0" y="0" width="180" height="475"/>
+ <SubTexture name="shouji_00030.png" x="1092" y="954" width="180" height="475"/>
+ <SubTexture name="shouji_00032.png" x="546" y="954" width="180" height="475"/>
+ <SubTexture name="shouji_00034.png" x="1456" y="477" width="180" height="475"/>
+ <SubTexture name="shouji_00036.png" x="1820" y="0" width="180" height="475"/>
+ <SubTexture name="shouji_00038.png" x="364" y="954" width="180" height="475"/>
+ <SubTexture name="shouji_00040.png" x="364" y="0" width="180" height="475"/>
+ <SubTexture name="shouji_00042.png" x="1274" y="0" width="180" height="475"/>
+ <SubTexture name="shouji_00044.png" x="1456" y="0" width="180" height="475"/>
+ <SubTexture name="shouji_00046.png" x="0" y="477" width="180" height="475"/>
+ <SubTexture name="shouji_00048.png" x="546" y="477" width="180" height="475"/>
+ <SubTexture name="shouji_00050.png" x="1274" y="954" width="180" height="475"/>
+ <SubTexture name="shouji_00052.png" x="1638" y="477" width="180" height="475"/>
+ <SubTexture name="shouji_00054.png" x="1820" y="954" width="180" height="475"/>
+ <SubTexture name="shouji_00056.png" x="1456" y="954" width="180" height="475"/>
+ <SubTexture name="shouji_00058.png" x="1638" y="954" width="180" height="475"/>
+ <SubTexture name="shouji_00060.png" x="1092" y="477" width="180" height="475"/>
+ <SubTexture name="shouji_00062.png" x="1274" y="477" width="180" height="475"/>
+ <SubTexture name="shouji_00064.png" x="728" y="477" width="180" height="475"/>
+ <SubTexture name="shouji_00066.png" x="546" y="0" width="180" height="475"/>
+</TextureAtlas>

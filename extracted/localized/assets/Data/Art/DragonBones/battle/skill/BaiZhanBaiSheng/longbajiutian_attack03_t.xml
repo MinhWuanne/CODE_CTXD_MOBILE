@@ -1,0 +1,15 @@
+<TextureAtlas name="longbajiutian_attack03" imagePath="longbajiutian_attack03_t.png">
+ <SubTexture name="wt/baodian_0000.png" x="0" y="630" width="424" height="313"/>
+ <SubTexture name="wt/baodian_0002.png" x="1278" y="0" width="424" height="313"/>
+ <SubTexture name="wt/baodian_0004.png" x="0" y="315" width="424" height="313"/>
+ <SubTexture name="wt/baodian_0006.png" x="426" y="315" width="424" height="313"/>
+ <SubTexture name="wt/baodian_0008.png" x="852" y="315" width="424" height="313"/>
+ <SubTexture name="wt/baodian_0010.png" x="1278" y="630" width="424" height="313"/>
+ <SubTexture name="wt/baodian_0012.png" x="0" y="0" width="424" height="313"/>
+ <SubTexture name="wt/baodian_0014.png" x="426" y="630" width="424" height="313"/>
+ <SubTexture name="wt/baodian_0016.png" x="852" y="630" width="424" height="313"/>
+ <SubTexture name="wt/baodian_0018.png" x="0" y="945" width="424" height="313"/>
+ <SubTexture name="wt/baodian_0020.png" x="1278" y="315" width="424" height="313"/>
+ <SubTexture name="wt/baodian_0022.png" x="852" y="0" width="424" height="313"/>
+ <SubTexture name="wt/baodian_0024.png" x="426" y="0" width="424" height="313"/>
+</TextureAtlas>

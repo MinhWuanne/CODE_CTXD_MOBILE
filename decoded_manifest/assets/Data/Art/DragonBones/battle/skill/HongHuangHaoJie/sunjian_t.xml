@@ -1,0 +1,32 @@
+<TextureAtlas name="sunjian" imagePath="sunjian_t.png">
+ <SubTexture name="assets/baodian/001.png" x="1173" y="1558" width="418" height="313"/>
+ <SubTexture name="assets/baodian/003.png" x="1324" y="533" width="667" height="517"/>
+ <SubTexture name="assets/baodian/005.png" x="656" y="533" width="666" height="523"/>
+ <SubTexture name="assets/baodian/007.png" x="0" y="0" width="664" height="530"/>
+ <SubTexture name="assets/baodian/009.png" x="666" y="0" width="663" height="531"/>
+ <SubTexture name="assets/baodian/011.png" x="1331" y="0" width="661" height="531"/>
+ <SubTexture name="assets/baodian/013.png" x="0" y="532" width="654" height="527"/>
+ <SubTexture name="assets/baodian/015.png" x="1324" y="1052" width="637" height="504"/>
+ <SubTexture name="assets/baodian/017.png" x="0" y="1061" width="584" height="463"/>
+ <SubTexture name="assets/baodian/019.png" x="656" y="1058" width="585" height="464"/>
+ <SubTexture name="assets/baodian/021.png" x="586" y="1524" width="585" height="458"/>
+ <SubTexture name="assets/suilie/001.png" x="1243" y="1262" width="67" height="67"/>
+ <SubTexture name="assets/suilie/002.png" x="586" y="1130" width="68" height="67"/>
+ <SubTexture name="assets/suilie/003.png" x="586" y="1061" width="68" height="67"/>
+ <SubTexture name="assets/suilie/004.png" x="1963" y="1260" width="68" height="66"/>
+ <SubTexture name="assets/suilie/005.png" x="586" y="1199" width="68" height="66"/>
+ <SubTexture name="assets/suilie/006.png" x="1963" y="1192" width="69" height="66"/>
+ <SubTexture name="assets/suilie/007.png" x="1243" y="1194" width="69" height="66"/>
+ <SubTexture name="assets/suilie/008.png" x="1243" y="1126" width="69" height="66"/>
+ <SubTexture name="assets/suilie/009.png" x="1243" y="1058" width="70" height="66"/>
+ <SubTexture name="assets/suilie/010.png" x="1963" y="1124" width="70" height="66"/>
+ <SubTexture name="assets/suilie/011.png" x="1963" y="1328" width="70" height="60"/>
+ <SubTexture name="assets/suilie/012.png" x="1243" y="1331" width="71" height="52"/>
+ <SubTexture name="assets/suilie/013.png" x="1243" y="1385" width="74" height="45"/>
+ <SubTexture name="assets/suilie/014.png" x="1963" y="1390" width="74" height="36"/>
+ <SubTexture name="assets/suilie/015.png" x="1963" y="1428" width="73" height="27"/>
+ <SubTexture name="assets/suilie/016.png" x="1243" y="1432" width="73" height="25"/>
+ <SubTexture name="suilie0" x="1963" y="1457" width="73" height="24"/>
+ <SubTexture name="assets/daoguang/010.png" x="0" y="1526" width="548" height="375"/>
+ <SubTexture name="000.png" x="1963" y="1052" width="70" height="70"/>
+</TextureAtlas>

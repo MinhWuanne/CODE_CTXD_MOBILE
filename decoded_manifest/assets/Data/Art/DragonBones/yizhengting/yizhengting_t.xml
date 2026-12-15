@@ -1,0 +1,18 @@
+<TextureAtlas name="yizhengting" imagePath="yizhengting_t.png">
+ <SubTexture name="assets/shuaxin/001.png" x="323" y="466" width="129" height="24"/>
+ <SubTexture name="assets/shuaxin/003.png" x="216" y="793" width="214" height="104"/>
+ <SubTexture name="assets/shuaxin/005.png" x="1736" y="463" width="214" height="183"/>
+ <SubTexture name="assets/shuaxin/007.png" x="1745" y="247" width="214" height="214"/>
+ <SubTexture name="assets/shuaxin/009.png" x="1736" y="648" width="214" height="172"/>
+ <SubTexture name="assets/shuaxin/011.png" x="0" y="793" width="214" height="116"/>
+ <SubTexture name="assets/shuaxin/013.png" x="1310" y="795" width="209" height="89"/>
+ <SubTexture name="assets/shuaxinpinzhi/002.png" x="0" y="0" width="464" height="464"/>
+ <SubTexture name="assets/shuaxinpinzhi/003.png" x="466" y="0" width="456" height="456"/>
+ <SubTexture name="assets/shuaxinpinzhi/004.png" x="924" y="0" width="417" height="416"/>
+ <SubTexture name="assets/shuaxinpinzhi/005.png" x="1343" y="0" width="400" height="400"/>
+ <SubTexture name="assets/shuaxinpinzhi/006.png" x="1343" y="402" width="391" height="391"/>
+ <SubTexture name="assets/shuaxinpinzhi/008.png" x="924" y="418" width="384" height="386"/>
+ <SubTexture name="assets/shuaxinpinzhi/010.png" x="466" y="458" width="365" height="366"/>
+ <SubTexture name="assets/shuaxinpinzhi/012.png" x="0" y="466" width="321" height="325"/>
+ <SubTexture name="assets/shuaxinpinzhi/014.png" x="1745" y="0" width="245" height="245"/>
+</TextureAtlas>

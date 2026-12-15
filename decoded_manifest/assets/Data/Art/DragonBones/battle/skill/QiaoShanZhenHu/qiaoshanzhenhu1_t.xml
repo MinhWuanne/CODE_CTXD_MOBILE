@@ -1,0 +1,41 @@
+<TextureAtlas name="qiaoshanzhenhu1" imagePath="qiaoshanzhenhu1_t.png">
+ <SubTexture name="export/assets/xuli/002.png" x="1855" y="1171" width="168" height="109"/>
+ <SubTexture name="export/assets/xuli/004.png" x="254" y="1478" width="290" height="199"/>
+ <SubTexture name="export/assets/xuli/006.png" x="546" y="1643" width="271" height="205"/>
+ <SubTexture name="export/assets/xuli/008.png" x="849" y="1477" width="283" height="216"/>
+ <SubTexture name="export/assets/xuli/010.png" x="1181" y="1436" width="286" height="225"/>
+ <SubTexture name="export/assets/xuli/012.png" x="552" y="1408" width="295" height="233"/>
+ <SubTexture name="export/assets/xuli/014.png" x="287" y="926" width="304" height="264"/>
+ <SubTexture name="export/assets/xuli/016.png" x="1263" y="1164" width="314" height="270"/>
+ <SubTexture name="export/assets/xuli/018.png" x="938" y="926" width="323" height="272"/>
+ <SubTexture name="export/assets/xuli/020.png" x="1605" y="896" width="329" height="273"/>
+ <SubTexture name="export/assets/xuli/022.png" x="1281" y="614" width="334" height="273"/>
+ <SubTexture name="export/assets/xuli/024.png" x="1266" y="889" width="337" height="273"/>
+ <SubTexture name="export/assets/xuli/026.png" x="1617" y="621" width="340" height="273"/>
+ <SubTexture name="export/assets/xuli/028.png" x="597" y="860" width="339" height="273"/>
+ <SubTexture name="export/assets/xuli/030.png" x="625" y="585" width="340" height="273"/>
+ <SubTexture name="export/assets/xuli/032.png" x="625" y="310" width="340" height="273"/>
+ <SubTexture name="export/xulisucai" x="593" y="1135" width="329" height="271"/>
+ <SubTexture name="assets/shoujidilie/001.png" x="0" y="1488" width="239" height="239"/>
+ <SubTexture name="assets/shoujidilie/003.png" x="1723" y="1465" width="252" height="252"/>
+ <SubTexture name="assets/shoujidilie/005.png" x="1469" y="1465" width="252" height="256"/>
+ <SubTexture name="assets/shoujidilie/007.png" x="0" y="1217" width="252" height="269"/>
+ <SubTexture name="assets/shoujidilie/009.png" x="924" y="1200" width="255" height="275"/>
+ <SubTexture name="assets/shoujidilie/011.png" x="287" y="1192" width="263" height="284"/>
+ <SubTexture name="assets/shoujidilie/013.png" x="1579" y="1171" width="274" height="292"/>
+ <SubTexture name="assets/shoujidilie/015.png" x="0" y="920" width="285" height="295"/>
+ <SubTexture name="assets/shoujidilie/017.png" x="302" y="624" width="293" height="300"/>
+ <SubTexture name="assets/shoujidilie/019.png" x="967" y="623" width="297" height="301"/>
+ <SubTexture name="assets/shoujidilie/021.png" x="0" y="617" width="300" height="301"/>
+ <SubTexture name="assets/shoujidilie/023.png" x="0" y="314" width="305" height="301"/>
+ <SubTexture name="assets/shoujidilie/025.png" x="1281" y="308" width="309" height="304"/>
+ <SubTexture name="assets/shoujidilie/027.png" x="1619" y="0" width="313" height="304"/>
+ <SubTexture name="assets/shoujidilie/029.png" x="1298" y="0" width="319" height="306"/>
+ <SubTexture name="assets/shoujidilie/031.png" x="975" y="0" width="321" height="306"/>
+ <SubTexture name="assets/shoujidilie/033.png" x="649" y="0" width="324" height="308"/>
+ <SubTexture name="assets/shoujidilie/035.png" x="323" y="0" width="324" height="308"/>
+ <SubTexture name="assets/shoujidilie/037.png" x="0" y="0" width="321" height="312"/>
+ <SubTexture name="assets/shoujidilie/039.png" x="323" y="310" width="300" height="312"/>
+ <SubTexture name="补间 1" x="1619" y="306" width="304" height="313"/>
+ <SubTexture name="补间 2" x="975" y="308" width="304" height="313"/>
+</TextureAtlas>

@@ -1,0 +1,33 @@
+<TextureAtlas name="leidongtiandi" imagePath="leidongtiandi_t.png">
+ <SubTexture name="diliesucai" x="0" y="1645" width="179" height="122"/>
+ <SubTexture name="assets/daoguang/001.png" x="0" y="0" width="569" height="407"/>
+ <SubTexture name="assets/daoguang/003.png" x="571" y="0" width="565" height="407"/>
+ <SubTexture name="assets/daoguang/005.png" x="1138" y="0" width="564" height="399"/>
+ <SubTexture name="assets/daoguang/007.png" x="1138" y="401" width="561" height="397"/>
+ <SubTexture name="assets/daoguang/008.png" x="0" y="409" width="555" height="387"/>
+ <SubTexture name="assets/daoguang/010.png" x="557" y="409" width="545" height="368"/>
+ <SubTexture name="assets/daoguang/012.png" x="557" y="779" width="504" height="330"/>
+ <SubTexture name="assets/daoguang/014.png" x="0" y="798" width="500" height="324"/>
+ <SubTexture name="daoguangsucai" x="984" y="1785" width="443" height="247"/>
+ <SubTexture name="assets/shou_ji2/001.png" x="1934" y="974" width="95" height="119"/>
+ <SubTexture name="assets/shou_ji2/002.png" x="364" y="1620" width="124" height="344"/>
+ <SubTexture name="assets/shou_ji2/003.png" x="1704" y="0" width="332" height="485"/>
+ <SubTexture name="assets/shou_ji2/004.png" x="1701" y="487" width="329" height="485"/>
+ <SubTexture name="assets/shou_ji2/006.png" x="1063" y="800" width="320" height="485"/>
+ <SubTexture name="assets/shou_ji2/008.png" x="1375" y="1324" width="249" height="408"/>
+ <SubTexture name="assets/shou_ji2/012.png" x="1626" y="1501" width="241" height="408"/>
+ <SubTexture name="assets/shou_ji2/018.png" x="248" y="1620" width="114" height="362"/>
+ <SubTexture name="assets/shou_ji2/020.png" x="1256" y="1287" width="117" height="360"/>
+ <SubTexture name="assets/shifa/001.png" x="1104" y="409" width="15" height="26"/>
+ <SubTexture name="assets/shifa/003.png" x="1256" y="1649" width="116" height="101"/>
+ <SubTexture name="assets/shifa/005.png" x="1869" y="1501" width="140" height="446"/>
+ <SubTexture name="assets/shifa/006.png" x="502" y="1111" width="258" height="521"/>
+ <SubTexture name="assets/shifa/007.png" x="1385" y="800" width="280" height="522"/>
+ <SubTexture name="assets/shifa/008.png" x="248" y="1124" width="218" height="494"/>
+ <SubTexture name="assets/shifa/010.png" x="1667" y="974" width="265" height="525"/>
+ <SubTexture name="assets/shifa/011.png" x="1040" y="1287" width="214" height="496"/>
+ <SubTexture name="assets/shifa/013.png" x="0" y="1124" width="246" height="519"/>
+ <SubTexture name="assets/shifa/014.png" x="762" y="1611" width="220" height="411"/>
+ <SubTexture name="assets/shifa/016.png" x="762" y="1111" width="276" height="498"/>
+ <SubTexture name="assets/shifa/017.png" x="490" y="1634" width="198" height="152"/>
+</TextureAtlas>

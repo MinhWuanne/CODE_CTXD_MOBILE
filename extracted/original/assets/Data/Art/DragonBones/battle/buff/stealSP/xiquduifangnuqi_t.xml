@@ -1,0 +1,18 @@
+<TextureAtlas name="xiquduifangnuqi" imagePath="xiquduifangnuqi_t.png">
+ <SubTexture name="assets/xiquduifangnuqi/001.png" x="1510" y="612" width="315" height="287"/>
+ <SubTexture name="assets/xiquduifangnuqi/002.png" x="592" y="661" width="309" height="288"/>
+ <SubTexture name="assets/xiquduifangnuqi/003.png" x="0" y="350" width="309" height="303"/>
+ <SubTexture name="assets/xiquduifangnuqi/004.png" x="1516" y="302" width="304" height="310"/>
+ <SubTexture name="assets/xiquduifangnuqi/005.png" x="625" y="350" width="301" height="311"/>
+ <SubTexture name="assets/xiquduifangnuqi/006.png" x="926" y="350" width="291" height="313"/>
+ <SubTexture name="assets/xiquduifangnuqi/007.png" x="309" y="651" width="283" height="317"/>
+ <SubTexture name="assets/xiquduifangnuqi/008.png" x="0" y="653" width="272" height="326"/>
+ <SubTexture name="assets/xiquduifangnuqi/009.png" x="1238" y="347" width="272" height="330"/>
+ <SubTexture name="assets/xiquduifangnuqi/010.png" x="1238" y="0" width="278" height="347"/>
+ <SubTexture name="assets/xiquduifangnuqi/011.png" x="938" y="0" width="300" height="350"/>
+ <SubTexture name="assets/xiquduifangnuqi/012.png" x="634" y="0" width="304" height="350"/>
+ <SubTexture name="assets/xiquduifangnuqi/013.png" x="0" y="0" width="316" height="350"/>
+ <SubTexture name="assets/xiquduifangnuqi/014.png" x="316" y="0" width="318" height="347"/>
+ <SubTexture name="assets/xiquduifangnuqi/015.png" x="316" y="347" width="309" height="304"/>
+ <SubTexture name="assets/xiquduifangnuqi/016.png" x="1516" y="0" width="315" height="302"/>
+</TextureAtlas>

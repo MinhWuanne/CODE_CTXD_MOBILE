@@ -1,0 +1,23 @@
+<TextureAtlas name="xingxing" imagePath="xingxing_t.png">
+ <SubTexture name="__dbTextures/xingxing/图层 5_2" x="347" y="468" width="106" height="106"/>
+ <SubTexture name="__dbTextures/xingxing/图层 5_4" x="1924" y="487" width="101" height="101"/>
+ <SubTexture name="__dbTextures/xingxing/图层 5_6" x="1819" y="487" width="104" height="101"/>
+ <SubTexture name="__dbTextures/xingxing/图层 5_8" x="239" y="468" width="107" height="111"/>
+ <SubTexture name="__dbTextures/xingxing/图层 5_10" x="123" y="468" width="115" height="117"/>
+ <SubTexture name="__dbTextures/xingxing/图层 5_12" x="0" y="468" width="122" height="124"/>
+ <SubTexture name="__dbTextures/xingxing/图层 5_14" x="1370" y="460" width="130" height="135"/>
+ <SubTexture name="__dbTextures/xingxing/图层 5_16" x="755" y="456" width="137" height="141"/>
+ <SubTexture name="__dbTextures/xingxing/图层 5_18" x="468" y="456" width="143" height="147"/>
+ <SubTexture name="__dbTextures/xingxing/图层 5_20" x="1370" y="309" width="144" height="150"/>
+ <SubTexture name="__dbTextures/xingxing/图层 5_22" x="612" y="456" width="142" height="136"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian2/001.png" x="0" y="0" width="466" height="466"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian2/003.png" x="468" y="0" width="454" height="454"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian2/005.png" x="1254" y="0" width="319" height="307"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian2/007.png" x="924" y="0" width="328" height="306"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian2/009.png" x="1575" y="0" width="299" height="281"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian2/011.png" x="924" y="308" width="241" height="267"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian2/013.png" x="1575" y="283" width="242" height="271"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian2/015.png" x="1167" y="309" width="201" height="265"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian2/017.png" x="1876" y="0" width="158" height="244"/>
+ <SubTexture name="assets/taotietuntian-PNG.baodian2/019.png" x="1876" y="246" width="110" height="239"/>
+</TextureAtlas>

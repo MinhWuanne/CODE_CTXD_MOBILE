@@ -1,0 +1,17 @@
+<TextureAtlas name="fanghuzhao-bai" imagePath="fanghuzhao-bai_t.png">
+ <SubTexture name="assets/fanghuzhao-bai/001.png" x="209" y="474" width="207" height="156"/>
+ <SubTexture name="assets/fanghuzhao-bai/002.png" x="209" y="316" width="207" height="156"/>
+ <SubTexture name="assets/fanghuzhao-bai/003.png" x="628" y="158" width="207" height="156"/>
+ <SubTexture name="assets/fanghuzhao-bai/004.png" x="419" y="158" width="207" height="156"/>
+ <SubTexture name="assets/fanghuzhao-bai/005.png" x="418" y="474" width="207" height="156"/>
+ <SubTexture name="assets/fanghuzhao-bai/006.png" x="630" y="0" width="208" height="156"/>
+ <SubTexture name="assets/fanghuzhao-bai/007.png" x="0" y="158" width="208" height="156"/>
+ <SubTexture name="assets/fanghuzhao-bai/008.png" x="210" y="0" width="208" height="156"/>
+ <SubTexture name="assets/fanghuzhao-bai/009.png" x="420" y="0" width="208" height="156"/>
+ <SubTexture name="assets/fanghuzhao-bai/010.png" x="0" y="0" width="208" height="156"/>
+ <SubTexture name="assets/fanghuzhao-bai/011.png" x="627" y="316" width="207" height="156"/>
+ <SubTexture name="assets/fanghuzhao-bai/012.png" x="0" y="316" width="207" height="156"/>
+ <SubTexture name="assets/fanghuzhao-bai/013.png" x="0" y="474" width="207" height="156"/>
+ <SubTexture name="assets/fanghuzhao-bai/014.png" x="210" y="158" width="207" height="156"/>
+ <SubTexture name="assets/fanghuzhao-bai/015.png" x="418" y="316" width="207" height="156"/>
+</TextureAtlas>

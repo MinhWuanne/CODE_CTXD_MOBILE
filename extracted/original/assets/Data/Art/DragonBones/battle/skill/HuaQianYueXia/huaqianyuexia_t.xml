@@ -1,0 +1,87 @@
+<TextureAtlas name="huaqianyuexia" imagePath="huaqianyuexia_t.png">
+ <SubTexture name="assets/wu_niang_magic_piaodai/003.png" x="1680" y="721" width="275" height="185"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/005.png" x="634" y="719" width="295" height="180"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/007.png" x="1004" y="707" width="315" height="180"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/009.png" x="1398" y="498" width="322" height="220"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/011.png" x="313" y="493" width="321" height="234"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/013.png" x="684" y="476" width="320" height="243"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/015.png" x="1398" y="248" width="330" height="250"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/017.png" x="1398" y="0" width="339" height="248"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/019.png" x="0" y="0" width="350" height="245"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/021.png" x="698" y="0" width="350" height="241"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/023.png" x="1048" y="241" width="350" height="234"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/025.png" x="1048" y="475" width="350" height="232"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/027.png" x="0" y="245" width="350" height="232"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/029.png" x="698" y="241" width="350" height="235"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/031.png" x="1048" y="0" width="350" height="241"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/033.png" x="350" y="0" width="348" height="245"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/035.png" x="350" y="245" width="334" height="248"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/037.png" x="0" y="477" width="313" height="248"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/039.png" x="1737" y="0" width="299" height="244"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/041.png" x="1737" y="244" width="296" height="241"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/043.png" x="1728" y="485" width="298" height="236"/>
+ <SubTexture name="assets/wu_niang_magic_piaodai/045.png" x="1392" y="718" width="288" height="201"/>
+ <SubTexture name="assets/wu_niang_buff/004.png" x="319" y="1557" width="144" height="137"/>
+ <SubTexture name="assets/wu_niang_buff/006.png" x="1278" y="1576" width="145" height="128"/>
+ <SubTexture name="assets/wu_niang_buff/008.png" x="175" y="1308" width="161" height="159"/>
+ <SubTexture name="assets/wu_niang_buff/010.png" x="1875" y="906" width="165" height="182"/>
+ <SubTexture name="assets/wu_niang_buff/012.png" x="1674" y="1095" width="185" height="182"/>
+ <SubTexture name="assets/wu_niang_buff/014.png" x="630" y="1086" width="187" height="182"/>
+ <SubTexture name="assets/wu_niang_buff/016.png" x="1098" y="1260" width="180" height="174"/>
+ <SubTexture name="assets/wu_niang_buff/018.png" x="191" y="940" width="183" height="191"/>
+ <SubTexture name="assets/wu_niang_buff/020.png" x="1338" y="919" width="192" height="188"/>
+ <SubTexture name="assets/wu_niang_buff/022.png" x="920" y="1097" width="178" height="187"/>
+ <SubTexture name="assets/wu_niang_buff/024.png" x="0" y="1125" width="177" height="182"/>
+ <SubTexture name="assets/wu_niang_buff/026.png" x="177" y="1131" width="178" height="177"/>
+ <SubTexture name="assets/wu_niang_buff/028.png" x="1875" y="1088" width="166" height="173"/>
+ <SubTexture name="assets/wu_niang_buff/030.png" x="468" y="1234" width="161" height="163"/>
+ <SubTexture name="assets/wu_niang_buff/032.png" x="0" y="1453" width="153" height="157"/>
+ <SubTexture name="assets/wu_niang_buff/034.png" x="1530" y="919" width="145" height="147"/>
+ <SubTexture name="assets/wu_niang_buff/036.png" x="1122" y="1590" width="145" height="123"/>
+ <SubTexture name="assets/wu_niang_buff/038.png" x="514" y="891" width="118" height="89"/>
+ <SubTexture name="assets/wu_niang_buff/040.png" x="355" y="1204" width="113" height="56"/>
+ <SubTexture name="assets/baodian/001.png" x="0" y="725" width="215" height="215"/>
+ <SubTexture name="assets/baodian/002.png" x="300" y="727" width="214" height="213"/>
+ <SubTexture name="assets/baodian/003.png" x="929" y="887" width="210" height="210"/>
+ <SubTexture name="assets/baodian/004.png" x="1139" y="1079" width="192" height="181"/>
+ <SubTexture name="assets/baodian/005.png" x="1680" y="906" width="195" height="189"/>
+ <SubTexture name="assets/baodian/006.png" x="1139" y="887" width="199" height="192"/>
+ <SubTexture name="assets/baodian/007.png" x="632" y="899" width="198" height="187"/>
+ <SubTexture name="assets/baodian/008.png" x="0" y="940" width="191" height="185"/>
+ <SubTexture name="assets/baodian/009.png" x="1331" y="1107" width="187" height="172"/>
+ <SubTexture name="assets/baodian/010.png" x="1122" y="1434" width="156" height="156"/>
+ <SubTexture name="assets/baodian/011.png" x="336" y="1397" width="157" height="160"/>
+ <SubTexture name="assets/baodian/012.png" x="664" y="1434" width="155" height="161"/>
+ <SubTexture name="assets/baodian/013.png" x="1518" y="1206" width="155" height="162"/>
+ <SubTexture name="assets/baodian/014.png" x="819" y="1434" width="152" height="163"/>
+ <SubTexture name="assets/baodian/015.png" x="971" y="1434" width="151" height="162"/>
+ <SubTexture name="assets/baodian/016.png" x="514" y="727" width="102" height="164"/>
+ <SubTexture name="assets/baodian/017.png" x="1955" y="721" width="89" height="152"/>
+ <SubTexture name="assets/baodian/018.png" x="215" y="725" width="85" height="150"/>
+ <SubTexture name="assets/baodian/019.png" x="1319" y="707" width="73" height="145"/>
+ <SubTexture name="assets/baodian/020.png" x="634" y="493" width="45" height="133"/>
+ <SubTexture name="assets/wu_niang_magic hit/009.png" x="1530" y="1066" width="144" height="140"/>
+ <SubTexture name="assets/wu_niang_magic hit/010.png" x="1800" y="1560" width="154" height="124"/>
+ <SubTexture name="assets/wu_niang_magic hit/011.png" x="463" y="1566" width="154" height="123"/>
+ <SubTexture name="assets/wu_niang_magic hit/012.png" x="1616" y="1571" width="151" height="126"/>
+ <SubTexture name="assets/wu_niang_magic hit/013.png" x="1449" y="1512" width="167" height="124"/>
+ <SubTexture name="assets/wu_niang_magic hit/014.png" x="1278" y="1436" width="171" height="140"/>
+ <SubTexture name="assets/wu_niang_magic hit/015.png" x="493" y="1421" width="171" height="145"/>
+ <SubTexture name="assets/wu_niang_magic hit/016.png" x="1847" y="1417" width="173" height="143"/>
+ <SubTexture name="assets/wu_niang_magic hit/017.png" x="1451" y="1368" width="175" height="144"/>
+ <SubTexture name="assets/wu_niang_magic hit/018.png" x="1673" y="1277" width="174" height="157"/>
+ <SubTexture name="assets/wu_niang_magic hit/019.png" x="1278" y="1279" width="173" height="157"/>
+ <SubTexture name="assets/wu_niang_magic hit/020.png" x="1859" y="1261" width="177" height="156"/>
+ <SubTexture name="assets/wu_niang_magic hit/021.png" x="629" y="1268" width="178" height="153"/>
+ <SubTexture name="assets/wu_niang_magic hit/022.png" x="807" y="1284" width="178" height="150"/>
+ <SubTexture name="assets/wu_niang_magic hit/023.png" x="0" y="1307" width="175" height="146"/>
+ <SubTexture name="assets/wu_niang_magic hit/024.png" x="1626" y="1434" width="174" height="137"/>
+ <SubTexture name="assets/wu_niang_magic hit/025.png" x="153" y="1467" width="166" height="133"/>
+ <SubTexture name="assets/wu_niang_magic hit/026.png" x="374" y="940" width="131" height="133"/>
+ <SubTexture name="assets/wu_niang_magic hit/027.png" x="374" y="1073" width="124" height="131"/>
+ <SubTexture name="assets/wu_niang_magic hit/028.png" x="505" y="980" width="125" height="131"/>
+ <SubTexture name="assets/wu_niang_magic hit/029.png" x="498" y="1111" width="122" height="123"/>
+ <SubTexture name="assets/wu_niang_magic hit/030.png" x="817" y="1185" width="103" height="99"/>
+ <SubTexture name="assets/wu_niang_magic hit/031.png" x="817" y="1086" width="103" height="99"/>
+ <SubTexture name="assets/wu_niang_magic hit/032.png" x="830" y="899" width="97" height="97"/>
+</TextureAtlas>

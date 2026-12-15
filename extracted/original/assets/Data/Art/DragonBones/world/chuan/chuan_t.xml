@@ -1,0 +1,15 @@
+<TextureAtlas name="chuan" imagePath="chuan_t.png">
+ <SubTexture name="assets/chuan/001.png" x="112" y="146" width="54" height="70"/>
+ <SubTexture name="assets/chuan/002.png" x="0" y="218" width="54" height="70"/>
+ <SubTexture name="assets/chuan/003.png" x="0" y="73" width="54" height="71"/>
+ <SubTexture name="assets/chuan/004.png" x="112" y="73" width="54" height="71"/>
+ <SubTexture name="assets/chuan/005.png" x="56" y="0" width="54" height="71"/>
+ <SubTexture name="assets/chuan/006.png" x="168" y="0" width="54" height="71"/>
+ <SubTexture name="assets/chuan/007.png" x="0" y="0" width="54" height="71"/>
+ <SubTexture name="assets/chuan/008.png" x="56" y="73" width="54" height="71"/>
+ <SubTexture name="assets/chuan/009.png" x="112" y="0" width="54" height="71"/>
+ <SubTexture name="assets/chuan/010.png" x="168" y="73" width="54" height="71"/>
+ <SubTexture name="assets/chuan/011.png" x="168" y="146" width="54" height="70"/>
+ <SubTexture name="assets/chuan/012.png" x="56" y="146" width="54" height="70"/>
+ <SubTexture name="assets/chuan/013.png" x="0" y="146" width="54" height="70"/>
+</TextureAtlas>

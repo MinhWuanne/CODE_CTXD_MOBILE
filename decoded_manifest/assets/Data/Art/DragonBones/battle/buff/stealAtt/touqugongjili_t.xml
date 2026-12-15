@@ -1,0 +1,18 @@
+<TextureAtlas name="touqugongjili" imagePath="touqugongjili_t.png">
+ <SubTexture name="assets/png/001.png" x="542" y="610" width="188" height="237"/>
+ <SubTexture name="assets/png/002.png" x="1705" y="601" width="207" height="247"/>
+ <SubTexture name="assets/png/003.png" x="542" y="352" width="236" height="256"/>
+ <SubTexture name="assets/png/004.png" x="0" y="352" width="270" height="279"/>
+ <SubTexture name="assets/png/005.png" x="1149" y="349" width="270" height="283"/>
+ <SubTexture name="assets/png/006.png" x="1431" y="332" width="272" height="285"/>
+ <SubTexture name="assets/png/007.png" x="1705" y="309" width="272" height="290"/>
+ <SubTexture name="assets/png/008.png" x="1705" y="0" width="272" height="307"/>
+ <SubTexture name="assets/png/009.png" x="1431" y="0" width="272" height="330"/>
+ <SubTexture name="assets/png/010.png" x="1151" y="0" width="278" height="347"/>
+ <SubTexture name="assets/png/011.png" x="584" y="0" width="285" height="350"/>
+ <SubTexture name="assets/png/012.png" x="0" y="0" width="290" height="350"/>
+ <SubTexture name="assets/png/013.png" x="292" y="0" width="290" height="350"/>
+ <SubTexture name="assets/png/014.png" x="871" y="0" width="278" height="347"/>
+ <SubTexture name="assets/png/015.png" x="272" y="352" width="268" height="280"/>
+ <SubTexture name="assets/png/016.png" x="871" y="349" width="276" height="279"/>
+</TextureAtlas>

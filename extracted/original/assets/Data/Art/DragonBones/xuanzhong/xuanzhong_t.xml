@@ -1,0 +1,4 @@
+<TextureAtlas name="xuanzhong" imagePath="xuanzhong_t.png">
+ <SubTexture name="xiaoquan" x="0" y="0" width="120" height="120"/>
+ <SubTexture name="daquan" x="120" y="0" width="109" height="105"/>
+</TextureAtlas>

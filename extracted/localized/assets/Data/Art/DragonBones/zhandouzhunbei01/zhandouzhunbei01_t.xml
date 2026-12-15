@@ -1,0 +1,17 @@
+<TextureAtlas name="zhandouzhunbei01" imagePath="zhandouzhunbei01_t.png">
+ <SubTexture name="assets/line/001.png" x="825" y="1002" width="203" height="1000"/>
+ <SubTexture name="assets/line/003.png" x="207" y="1002" width="204" height="1000"/>
+ <SubTexture name="assets/line/005.png" x="1266" y="0" width="208" height="1000"/>
+ <SubTexture name="assets/line/007.png" x="635" y="0" width="209" height="1000"/>
+ <SubTexture name="assets/line/009.png" x="0" y="0" width="210" height="1000"/>
+ <SubTexture name="assets/line/011.png" x="212" y="0" width="210" height="1000"/>
+ <SubTexture name="assets/line/013.png" x="424" y="0" width="209" height="1000"/>
+ <SubTexture name="assets/line/015.png" x="1056" y="0" width="208" height="1000"/>
+ <SubTexture name="assets/line/017.png" x="846" y="0" width="208" height="1000"/>
+ <SubTexture name="assets/line/019.png" x="1476" y="0" width="207" height="1000"/>
+ <SubTexture name="assets/line/021.png" x="413" y="1002" width="204" height="1000"/>
+ <SubTexture name="assets/line/023.png" x="1685" y="0" width="206" height="1000"/>
+ <SubTexture name="assets/line/025.png" x="0" y="1002" width="205" height="1000"/>
+ <SubTexture name="assets/line/027.png" x="1030" y="1002" width="202" height="1000"/>
+ <SubTexture name="assets/line/029.png" x="619" y="1002" width="204" height="1000"/>
+</TextureAtlas>

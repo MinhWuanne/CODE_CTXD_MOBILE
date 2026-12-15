@@ -1,0 +1,17 @@
+<TextureAtlas name="icon" imagePath="icon_t.png">
+ <SubTexture name="assets/icon/001.png" x="445" y="1362" width="442" height="449"/>
+ <SubTexture name="assets/icon/003.png" x="890" y="453" width="443" height="451"/>
+ <SubTexture name="assets/icon/005.png" x="1335" y="453" width="443" height="451"/>
+ <SubTexture name="assets/icon/007.png" x="445" y="0" width="443" height="455"/>
+ <SubTexture name="assets/icon/009.png" x="0" y="910" width="443" height="451"/>
+ <SubTexture name="assets/icon/011.png" x="445" y="457" width="443" height="451"/>
+ <SubTexture name="assets/icon/013.png" x="445" y="910" width="443" height="450"/>
+ <SubTexture name="assets/icon/015.png" x="890" y="1359" width="443" height="449"/>
+ <SubTexture name="assets/icon/017.png" x="1335" y="1359" width="443" height="449"/>
+ <SubTexture name="assets/icon/019.png" x="0" y="457" width="443" height="451"/>
+ <SubTexture name="assets/icon/021.png" x="1335" y="906" width="443" height="451"/>
+ <SubTexture name="assets/icon/023.png" x="890" y="0" width="443" height="451"/>
+ <SubTexture name="assets/icon/025.png" x="0" y="0" width="443" height="455"/>
+ <SubTexture name="assets/icon/027.png" x="1335" y="0" width="443" height="451"/>
+ <SubTexture name="assets/icon/029.png" x="890" y="906" width="443" height="451"/>
+</TextureAtlas>

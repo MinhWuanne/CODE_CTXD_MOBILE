@@ -1,0 +1,13 @@
+<TextureAtlas name="baokai" imagePath="baokai_t.png">
+ <SubTexture name="导出.抽卡2导出效果.yellow/032.png" x="0" y="0" width="425" height="368"/>
+ <SubTexture name="导出.抽卡2导出效果.yellow/034.png" x="427" y="0" width="422" height="370"/>
+ <SubTexture name="导出.抽卡2导出效果.yellow/036.png" x="851" y="0" width="422" height="369"/>
+ <SubTexture name="导出.抽卡2导出效果.yellow/038.png" x="1275" y="0" width="416" height="373"/>
+ <SubTexture name="导出.抽卡2导出效果.yellow/040.png" x="0" y="370" width="412" height="360"/>
+ <SubTexture name="导出.抽卡2导出效果.yellow/042.png" x="851" y="371" width="390" height="355"/>
+ <SubTexture name="导出.抽卡2导出效果.yellow/044.png" x="1693" y="0" width="292" height="335"/>
+ <SubTexture name="导出.抽卡2导出效果.yellow/046.png" x="1526" y="636" width="265" height="252"/>
+ <SubTexture name="导出.抽卡2导出效果.yellow/048.png" x="1243" y="375" width="281" height="262"/>
+ <SubTexture name="导出.抽卡2导出效果.yellow/050.png" x="414" y="372" width="298" height="278"/>
+ <SubTexture name="导出.抽卡2导出效果.yellow/052.png" x="1693" y="337" width="317" height="297"/>
+</TextureAtlas>

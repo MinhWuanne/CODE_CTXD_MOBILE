@@ -1,0 +1,6 @@
+<TextureAtlas name="yuyin" imagePath="yuyin_t.png">
+ <SubTexture name="liaotian_yuyin_icon.png" x="0" y="0" width="63" height="76"/>
+ <SubTexture name="xian3" x="75" y="0" width="4" height="20"/>
+ <SubTexture name="xian2" x="70" y="0" width="4" height="29"/>
+ <SubTexture name="xian" x="65" y="0" width="4" height="38"/>
+</TextureAtlas>

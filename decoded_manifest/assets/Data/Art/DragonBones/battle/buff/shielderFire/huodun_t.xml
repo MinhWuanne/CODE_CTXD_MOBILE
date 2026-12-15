@@ -1,0 +1,16 @@
+<TextureAtlas name="huodun" imagePath="huodun_t.png">
+ <SubTexture name="assets/导出.火盾/001.png" x="260" y="454" width="263" height="219"/>
+ <SubTexture name="assets/导出.火盾/003.png" x="0" y="680" width="257" height="216"/>
+ <SubTexture name="assets/导出.火盾/005.png" x="0" y="898" width="258" height="209"/>
+ <SubTexture name="assets/导出.火盾/007.png" x="260" y="903" width="260" height="215"/>
+ <SubTexture name="assets/导出.火盾/009.png" x="525" y="454" width="262" height="220"/>
+ <SubTexture name="assets/导出.火盾/011.png" x="267" y="229" width="262" height="223"/>
+ <SubTexture name="assets/导出.火盾/013.png" x="520" y="676" width="254" height="225"/>
+ <SubTexture name="assets/导出.火盾/015.png" x="0" y="451" width="258" height="227"/>
+ <SubTexture name="assets/导出.火盾/017.png" x="536" y="0" width="263" height="228"/>
+ <SubTexture name="assets/导出.火盾/019.png" x="269" y="0" width="265" height="227"/>
+ <SubTexture name="assets/导出.火盾/021.png" x="0" y="0" width="267" height="227"/>
+ <SubTexture name="assets/导出.火盾/023.png" x="531" y="230" width="268" height="222"/>
+ <SubTexture name="assets/导出.火盾/025.png" x="0" y="229" width="265" height="220"/>
+ <SubTexture name="assets/导出.火盾/027.png" x="260" y="675" width="258" height="222"/>
+</TextureAtlas>

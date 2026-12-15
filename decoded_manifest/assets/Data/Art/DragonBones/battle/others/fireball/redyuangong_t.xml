@@ -1,0 +1,33 @@
+<TextureAtlas name="redyuangong" imagePath="redyuangong_t.png">
+ <SubTexture name="assets/huoqiu/001.png" x="989" y="706" width="150" height="150"/>
+ <SubTexture name="assets/huoqiu/002.png" x="689" y="548" width="150" height="150"/>
+ <SubTexture name="assets/huoqiu/003.png" x="839" y="706" width="150" height="150"/>
+ <SubTexture name="assets/huoqiu/004.png" x="689" y="698" width="150" height="150"/>
+ <SubTexture name="assets/huoqiu/005.png" x="1519" y="701" width="150" height="150"/>
+ <SubTexture name="assets/huoqiu/006.png" x="1369" y="701" width="150" height="150"/>
+ <SubTexture name="assets/huoqiu/007.png" x="513" y="729" width="150" height="150"/>
+ <SubTexture name="assets/huoqiu/008.png" x="363" y="729" width="150" height="150"/>
+ <SubTexture name="assets/huoqiu/009.png" x="0" y="739" width="150" height="150"/>
+ <SubTexture name="assets/shifa/001.png" x="1159" y="517" width="210" height="236"/>
+ <SubTexture name="assets/shifa/003.png" x="1701" y="506" width="210" height="252"/>
+ <SubTexture name="assets/shifa/004.png" x="0" y="306" width="211" height="256"/>
+ <SubTexture name="assets/shifa/006.png" x="610" y="298" width="253" height="250"/>
+ <SubTexture name="assets/shifa/007.png" x="1186" y="265" width="258" height="252"/>
+ <SubTexture name="assets/shifa/009.png" x="1740" y="253" width="268" height="253"/>
+ <SubTexture name="assets/shifa/010.png" x="1740" y="0" width="278" height="253"/>
+ <SubTexture name="assets/shifa/012.png" x="1186" y="0" width="281" height="265"/>
+ <SubTexture name="assets/shifa/013.png" x="909" y="273" width="250" height="255"/>
+ <SubTexture name="assets/shifa/015.png" x="306" y="304" width="203" height="265"/>
+ <SubTexture name="assets/shifa/016.png" x="1911" y="506" width="119" height="206"/>
+ <SubTexture name="assets/shouji/001.png" x="0" y="0" width="306" height="306"/>
+ <SubTexture name="assets/shouji/002.png" x="306" y="0" width="304" height="304"/>
+ <SubTexture name="assets/shouji/003.png" x="610" y="0" width="299" height="298"/>
+ <SubTexture name="assets/shouji/004.png" x="909" y="0" width="277" height="273"/>
+ <SubTexture name="assets/shouji/006.png" x="1467" y="0" width="273" height="267"/>
+ <SubTexture name="assets/shouji/008.png" x="1444" y="267" width="257" height="250"/>
+ <SubTexture name="assets/shouji/010.png" x="181" y="569" width="182" height="175"/>
+ <SubTexture name="assets/shouji/012.png" x="863" y="528" width="186" height="178"/>
+ <SubTexture name="assets/shouji/014.png" x="0" y="562" width="181" height="177"/>
+ <SubTexture name="assets/shouji/016.png" x="509" y="548" width="180" height="181"/>
+ <SubTexture name="assets/shouji/018.png" x="1369" y="517" width="183" height="184"/>
+</TextureAtlas>

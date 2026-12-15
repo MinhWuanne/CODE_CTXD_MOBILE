@@ -1,0 +1,19 @@
+<TextureAtlas name="huiju" imagePath="huiju_t.png">
+ <SubTexture name="assets/huiju/003.png" x="772" y="1740" width="348" height="222"/>
+ <SubTexture name="assets/huiju/005.png" x="926" y="1407" width="403" height="331"/>
+ <SubTexture name="assets/huiju/007.png" x="929" y="0" width="460" height="472"/>
+ <SubTexture name="assets/huiju/009.png" x="465" y="0" width="462" height="474"/>
+ <SubTexture name="assets/huiju/011.png" x="0" y="0" width="463" height="476"/>
+ <SubTexture name="assets/huiju/013.png" x="1391" y="0" width="462" height="467"/>
+ <SubTexture name="assets/huiju/015.png" x="463" y="945" width="461" height="465"/>
+ <SubTexture name="assets/huiju/017.png" x="1391" y="469" width="462" height="467"/>
+ <SubTexture name="assets/huiju/019.png" x="929" y="474" width="460" height="467"/>
+ <SubTexture name="assets/huiju/021.png" x="1391" y="938" width="462" height="465"/>
+ <SubTexture name="assets/huiju/023.png" x="465" y="476" width="462" height="467"/>
+ <SubTexture name="assets/huiju/025.png" x="0" y="478" width="461" height="467"/>
+ <SubTexture name="assets/huiju/027.png" x="929" y="943" width="459" height="462"/>
+ <SubTexture name="assets/huiju/029.png" x="0" y="947" width="450" height="451"/>
+ <SubTexture name="assets/huiju/031.png" x="0" y="1400" width="426" height="425"/>
+ <SubTexture name="assets/huiju/033.png" x="1390" y="1405" width="365" height="387"/>
+ <SubTexture name="assets/huiju/035.png" x="428" y="1412" width="342" height="342"/>
+</TextureAtlas>

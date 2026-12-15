@@ -1,0 +1,4 @@
+<TextureAtlas name="cloud" imagePath="cloud_t.png">
+ <SubTexture name="fawefwefwe" x="0" y="0" width="422" height="122"/>
+ <SubTexture name="yun" x="0" y="124" width="294" height="101"/>
+</TextureAtlas>

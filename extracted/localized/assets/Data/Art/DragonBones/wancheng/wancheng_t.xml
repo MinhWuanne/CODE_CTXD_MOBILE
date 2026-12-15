@@ -1,0 +1,6 @@
+<TextureAtlas name="wancheng" imagePath="wancheng_t.png">
+ <SubTexture name="sprite 16" x="868" y="0" width="10" height="10"/>
+ <SubTexture name="di" x="0" y="0" width="750" height="150"/>
+ <SubTexture name="sprite 2" x="750" y="0" width="85" height="50"/>
+ <SubTexture name="sprite 15" x="835" y="0" width="33" height="33"/>
+</TextureAtlas>

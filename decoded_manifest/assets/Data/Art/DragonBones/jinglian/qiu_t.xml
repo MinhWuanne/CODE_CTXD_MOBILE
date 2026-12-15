@@ -1,0 +1,3 @@
+<TextureAtlas name="qiu" imagePath="qiu_t.png">
+ <SubTexture name="q" x="0" y="0" width="75" height="75"/>
+</TextureAtlas>

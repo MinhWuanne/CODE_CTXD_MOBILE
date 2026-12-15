@@ -1,0 +1,8 @@
+<TextureAtlas name="daojishi" imagePath="daojishi_t.png">
+ <SubTexture name="daojishi_00002.png" x="0" y="122" width="120" height="120"/>
+ <SubTexture name="daojishi_00003.png" x="122" y="122" width="120" height="120"/>
+ <SubTexture name="daojishi_00004.png" x="0" y="0" width="120" height="120"/>
+ <SubTexture name="daojishi_00005.png" x="244" y="0" width="120" height="120"/>
+ <SubTexture name="daojishi_00006.png" x="366" y="0" width="120" height="120"/>
+ <SubTexture name="daojishi_00007.png" x="122" y="0" width="120" height="120"/>
+</TextureAtlas>

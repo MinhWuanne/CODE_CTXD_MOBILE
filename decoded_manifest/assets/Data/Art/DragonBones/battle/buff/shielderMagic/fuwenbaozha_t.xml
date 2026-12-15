@@ -1,0 +1,33 @@
+<TextureAtlas name="fuwenbaozha" imagePath="fuwenbaozha_t.png">
+ <SubTexture name="assets/fuwenbaozha/001.png" x="1874" y="420" width="157" height="82"/>
+ <SubTexture name="assets/fuwenbaozha/003.png" x="1874" y="327" width="159" height="91"/>
+ <SubTexture name="assets/fuwenbaozha/005.png" x="1787" y="1190" width="174" height="99"/>
+ <SubTexture name="assets/fuwenbaozha/007.png" x="1837" y="779" width="182" height="99"/>
+ <SubTexture name="assets/fuwenbaozha/009.png" x="1837" y="677" width="182" height="100"/>
+ <SubTexture name="assets/fuwenbaozha/011.png" x="1837" y="880" width="180" height="101"/>
+ <SubTexture name="assets/fuwenbaozha/013.png" x="1837" y="983" width="179" height="101"/>
+ <SubTexture name="assets/fuwenbaozha/015.png" x="1787" y="1086" width="178" height="102"/>
+ <SubTexture name="assets/fuwenbaozha/017.png" x="853" y="1711" width="364" height="270"/>
+ <SubTexture name="assets/fuwenbaozha/019.png" x="0" y="1397" width="434" height="315"/>
+ <SubTexture name="assets/fuwenbaozha/021.png" x="443" y="1355" width="437" height="324"/>
+ <SubTexture name="assets/fuwenbaozha/023.png" x="436" y="1681" width="415" height="312"/>
+ <SubTexture name="assets/fuwenbaozha/025.png" x="882" y="1384" width="432" height="325"/>
+ <SubTexture name="assets/fuwenbaozha/027.png" x="0" y="1061" width="441" height="334"/>
+ <SubTexture name="assets/fuwenbaozha/029.png" x="0" y="720" width="444" height="339"/>
+ <SubTexture name="assets/fuwenbaozha/031.png" x="446" y="1012" width="442" height="341"/>
+ <SubTexture name="assets/fuwenbaozha/033.png" x="457" y="668" width="444" height="342"/>
+ <SubTexture name="assets/fuwenbaozha/035.png" x="890" y="1039" width="439" height="343"/>
+ <SubTexture name="assets/fuwenbaozha/037.png" x="903" y="694" width="441" height="343"/>
+ <SubTexture name="assets/fuwenbaozha/039.png" x="1346" y="1025" width="439" height="343"/>
+ <SubTexture name="assets/fuwenbaozha/041.png" x="1395" y="677" width="440" height="346"/>
+ <SubTexture name="assets/fuwenbaozha/043.png" x="1424" y="327" width="448" height="348"/>
+ <SubTexture name="assets/fuwenbaozha/045.png" x="963" y="0" width="459" height="357"/>
+ <SubTexture name="assets/fuwenbaozha/047.png" x="0" y="0" width="469" height="381"/>
+ <SubTexture name="assets/fuwenbaozha/049.png" x="1424" y="0" width="477" height="325"/>
+ <SubTexture name="assets/fuwenbaozha/051.png" x="471" y="0" width="490" height="330"/>
+ <SubTexture name="assets/fuwenbaozha/053.png" x="0" y="383" width="455" height="335"/>
+ <SubTexture name="assets/fuwenbaozha/055.png" x="933" y="359" width="460" height="333"/>
+ <SubTexture name="assets/fuwenbaozha/057.png" x="471" y="332" width="460" height="334"/>
+ <SubTexture name="assets/fuwenbaozha/059.png" x="1316" y="1694" width="453" height="318"/>
+ <SubTexture name="sucai" x="1331" y="1370" width="453" height="322"/>
+</TextureAtlas>

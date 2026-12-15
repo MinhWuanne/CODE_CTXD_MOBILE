@@ -1,0 +1,22 @@
+<TextureAtlas name="shubiaodianji" imagePath="shubiaodianji_t.png">
+ <SubTexture name="assets/shubiaodianji/003.png" x="290" y="172" width="64" height="80"/>
+ <SubTexture name="assets/shubiaodianji/004.png" x="850" y="449" width="103" height="123"/>
+ <SubTexture name="assets/shubiaodianji/005.png" x="137" y="321" width="119" height="135"/>
+ <SubTexture name="assets/shubiaodianji/006.png" x="721" y="146" width="150" height="157"/>
+ <SubTexture name="assets/shubiaodianji/007.png" x="556" y="0" width="163" height="164"/>
+ <SubTexture name="assets/shubiaodianji/008.png" x="372" y="0" width="182" height="169"/>
+ <SubTexture name="assets/shubiaodianji/009.png" x="0" y="0" width="185" height="169"/>
+ <SubTexture name="assets/shubiaodianji/010.png" x="187" y="0" width="183" height="170"/>
+ <SubTexture name="assets/shubiaodianji/011.png" x="721" y="0" width="168" height="144"/>
+ <SubTexture name="assets/shubiaodianji/012.png" x="556" y="166" width="151" height="144"/>
+ <SubTexture name="assets/shubiaodianji/013.png" x="372" y="171" width="143" height="146"/>
+ <SubTexture name="assets/shubiaodianji/014.png" x="0" y="171" width="145" height="146"/>
+ <SubTexture name="assets/shubiaodianji/015.png" x="873" y="152" width="146" height="145"/>
+ <SubTexture name="assets/shubiaodianji/016.png" x="517" y="312" width="140" height="146"/>
+ <SubTexture name="assets/shubiaodianji/017.png" x="147" y="172" width="141" height="147"/>
+ <SubTexture name="assets/shubiaodianji/018.png" x="873" y="299" width="140" height="148"/>
+ <SubTexture name="assets/shubiaodianji/019.png" x="709" y="305" width="139" height="149"/>
+ <SubTexture name="assets/shubiaodianji/020.png" x="0" y="319" width="135" height="151"/>
+ <SubTexture name="assets/shubiaodianji/021.png" x="891" y="0" width="131" height="150"/>
+ <SubTexture name="assets/shubiaodianji/022.png" x="290" y="319" width="133" height="152"/>
+</TextureAtlas>

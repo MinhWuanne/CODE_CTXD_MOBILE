@@ -1,0 +1,16 @@
+<TextureAtlas name="qianghuadashi" imagePath="qianghuadashi_t.png">
+ <SubTexture name="assets/qianghuapng/001.png" x="820" y="845" width="200" height="206"/>
+ <SubTexture name="assets/qianghuapng/003.png" x="573" y="581" width="245" height="273"/>
+ <SubTexture name="assets/qianghuapng/005.png" x="647" y="0" width="317" height="285"/>
+ <SubTexture name="assets/qianghuapng/007.png" x="0" y="565" width="289" height="283"/>
+ <SubTexture name="assets/qianghuapng/009.png" x="647" y="287" width="303" height="292"/>
+ <SubTexture name="assets/qianghuapng/011.png" x="328" y="0" width="317" height="287"/>
+ <SubTexture name="assets/qianghuapng/013.png" x="0" y="282" width="318" height="281"/>
+ <SubTexture name="assets/qianghuapng/015.png" x="0" y="0" width="326" height="280"/>
+ <SubTexture name="assets/qianghuapng/017.png" x="320" y="289" width="304" height="288"/>
+ <SubTexture name="assets/qianghuapng/019.png" x="291" y="579" width="280" height="285"/>
+ <SubTexture name="assets/qianghuapng/021.png" x="271" y="866" width="243" height="235"/>
+ <SubTexture name="assets/qianghuapng/023.png" x="573" y="856" width="240" height="243"/>
+ <SubTexture name="assets/qianghuapng/025.png" x="0" y="850" width="269" height="234"/>
+ <SubTexture name="assets/qianghuapng/027.png" x="820" y="581" width="185" height="262"/>
+</TextureAtlas>

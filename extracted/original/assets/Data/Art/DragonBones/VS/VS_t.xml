@@ -1,0 +1,10 @@
+<TextureAtlas name="VS" imagePath="VS_t.png">
+ <SubTexture name="qwr000009.png" x="513" y="962" width="640" height="480"/>
+ <SubTexture name="qwr000012.png" x="513" y="481" width="640" height="480"/>
+ <SubTexture name="qwr000014.png" x="1154" y="0" width="640" height="480"/>
+ <SubTexture name="qwr000016.png" x="1154" y="481" width="640" height="480"/>
+ <SubTexture name="qwr000018.png" x="1154" y="962" width="640" height="480"/>
+ <SubTexture name="qwr000020.png" x="513" y="0" width="640" height="480"/>
+ <SubTexture name="1.png 复制 4" x="1795" y="0" width="238" height="242"/>
+ <SubTexture name="fwe" x="0" y="0" width="512" height="972"/>
+</TextureAtlas>

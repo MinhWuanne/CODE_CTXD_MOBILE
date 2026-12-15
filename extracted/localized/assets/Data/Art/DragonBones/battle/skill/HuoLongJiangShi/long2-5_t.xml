@@ -1,0 +1,26 @@
+<TextureAtlas name="long2-5" imagePath="long2-5_t.png">
+ <SubTexture name="assets/long2-5/001.png" x="508" y="1665" width="108" height="108"/>
+ <SubTexture name="assets/long2-5/004.png" x="880" y="1648" width="120" height="140"/>
+ <SubTexture name="assets/long2-5/007.png" x="754" y="1648" width="124" height="175"/>
+ <SubTexture name="assets/long2-5/010.png" x="1869" y="1606" width="122" height="222"/>
+ <SubTexture name="assets/long2-5/013.png" x="1869" y="1355" width="148" height="249"/>
+ <SubTexture name="assets/long2-5/016.png" x="1601" y="1645" width="185" height="274"/>
+ <SubTexture name="assets/long2-5/019.png" x="754" y="1367" width="221" height="279"/>
+ <SubTexture name="assets/long2-5/022.png" x="508" y="1367" width="244" height="296"/>
+ <SubTexture name="assets/long2-5/025.png" x="1601" y="1355" width="266" height="288"/>
+ <SubTexture name="assets/long2-5/028.png" x="1706" y="314" width="293" height="302"/>
+ <SubTexture name="assets/long2-5/031.png" x="1706" y="0" width="327" height="312"/>
+ <SubTexture name="assets/long2-5/034.png" x="1609" y="1042" width="432" height="311"/>
+ <SubTexture name="assets/long2-5/037.png" x="0" y="1364" width="506" height="365"/>
+ <SubTexture name="assets/long2-5/040.png" x="547" y="915" width="527" height="450"/>
+ <SubTexture name="assets/long2-5/043.png" x="0" y="908" width="545" height="454"/>
+ <SubTexture name="assets/long2-5/046.png" x="574" y="0" width="564" height="459"/>
+ <SubTexture name="assets/long2-5/049.png" x="1140" y="0" width="564" height="459"/>
+ <SubTexture name="assets/long2-5/052.png" x="0" y="454" width="562" height="452"/>
+ <SubTexture name="assets/long2-5/055.png" x="0" y="0" width="572" height="452"/>
+ <SubTexture name="assets/long2-5/058.png" x="564" y="461" width="559" height="452"/>
+ <SubTexture name="assets/long2-5/061.png" x="1125" y="461" width="549" height="452"/>
+ <SubTexture name="assets/long2-5/064.png" x="1076" y="1355" width="523" height="441"/>
+ <SubTexture name="assets/long2-5/067.png" x="1076" y="915" width="531" height="438"/>
+ <SubTexture name="assets/long2-5/070.png" x="1676" y="618" width="348" height="422"/>
+</TextureAtlas>

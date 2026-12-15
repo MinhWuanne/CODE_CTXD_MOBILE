@@ -1,0 +1,17 @@
+<TextureAtlas name="战斗" imagePath="jian_t.png">
+ <SubTexture name="jian01" x="0" y="0" width="79" height="76"/>
+ <SubTexture name="jian02" x="81" y="0" width="79" height="76"/>
+ <SubTexture name="__dbTextures/jiandonghua/图层 9_19" x="0" y="78" width="71" height="54"/>
+ <SubTexture name="__dbTextures/jiandonghua/图层 9_20" x="162" y="68" width="69" height="61"/>
+ <SubTexture name="__dbTextures/jiandonghua/图层 9_21" x="162" y="0" width="67" height="66"/>
+ <SubTexture name="__dbTextures/jiandonghua/图层 8_19" x="0" y="200" width="46" height="46"/>
+ <SubTexture name="__dbTextures/jiandonghua/图层 8_20" x="111" y="196" width="52" height="62"/>
+ <SubTexture name="__dbTextures/jiandonghua/图层 8_21" x="135" y="131" width="60" height="63"/>
+ <SubTexture name="__dbTextures/jiandonghua/图层 8_22" x="0" y="134" width="55" height="64"/>
+ <SubTexture name="__dbTextures/jiandonghua/图层 8_23" x="48" y="244" width="44" height="35"/>
+ <SubTexture name="__dbTextures/jiandonghua/图层 11_19" x="165" y="197" width="46" height="51"/>
+ <SubTexture name="__dbTextures/jiandonghua/图层 11_20" x="57" y="143" width="52" height="62"/>
+ <SubTexture name="__dbTextures/jiandonghua/图层 11_21" x="73" y="78" width="60" height="63"/>
+ <SubTexture name="__dbTextures/jiandonghua/图层 11_22" x="197" y="131" width="55" height="64"/>
+ <SubTexture name="__dbTextures/jiandonghua/图层 11_23" x="48" y="207" width="44" height="35"/>
+</TextureAtlas>

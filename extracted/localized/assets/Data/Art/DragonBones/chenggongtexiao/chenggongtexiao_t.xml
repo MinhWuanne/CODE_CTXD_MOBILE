@@ -1,0 +1,13 @@
+<TextureAtlas name="chenggongtexiao" imagePath="chenggongtexiao_t.png">
+ <SubTexture name="assets/导出/003.png" x="861" y="0" width="23" height="34"/>
+ <SubTexture name="assets/导出/005.png" x="648" y="0" width="211" height="102"/>
+ <SubTexture name="assets/导出/007.png" x="510" y="741" width="416" height="102"/>
+ <SubTexture name="assets/导出/009.png" x="0" y="741" width="508" height="105"/>
+ <SubTexture name="assets/导出/011.png" x="0" y="633" width="611" height="106"/>
+ <SubTexture name="assets/导出/013.png" x="0" y="527" width="621" height="104"/>
+ <SubTexture name="assets/导出/015.png" x="0" y="420" width="632" height="105"/>
+ <SubTexture name="assets/导出/017.png" x="0" y="315" width="639" height="103"/>
+ <SubTexture name="assets/导出/019.png" x="0" y="106" width="644" height="104"/>
+ <SubTexture name="assets/导出/021.png" x="0" y="0" width="646" height="104"/>
+ <SubTexture name="assets/导出/023.png" x="0" y="212" width="644" height="101"/>
+</TextureAtlas>

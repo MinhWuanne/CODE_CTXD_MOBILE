@@ -1,0 +1,29 @@
+<TextureAtlas name="wanfumodi2" imagePath="wanfumodi2_t.png">
+ <SubTexture name="assets/shouji1/001.png" x="0" y="1638" width="360" height="214"/>
+ <SubTexture name="assets/shouji1/002.png" x="407" y="1629" width="365" height="252"/>
+ <SubTexture name="assets/shouji1/004.png" x="434" y="1328" width="432" height="299"/>
+ <SubTexture name="assets/shouji1/006.png" x="1464" y="1021" width="468" height="321"/>
+ <SubTexture name="assets/shouji1/008.png" x="487" y="1022" width="483" height="304"/>
+ <SubTexture name="assets/shouji1/010.png" x="487" y="704" width="493" height="316"/>
+ <SubTexture name="assets/shouji1/012.png" x="1028" y="690" width="499" height="327"/>
+ <SubTexture name="assets/shouji1/014.png" x="1028" y="352" width="500" height="336"/>
+ <SubTexture name="assets/shouji1/016.png" x="0" y="351" width="506" height="343"/>
+ <SubTexture name="assets/shouji1/018.png" x="522" y="0" width="511" height="348"/>
+ <SubTexture name="assets/shouji1/020.png" x="0" y="0" width="520" height="349"/>
+ <SubTexture name="assets/shouji1/023.png" x="1035" y="0" width="507" height="350"/>
+ <SubTexture name="assets/shouji1/026.png" x="522" y="350" width="504" height="352"/>
+ <SubTexture name="assets/shouji1/032.png" x="1544" y="0" width="496" height="352"/>
+ <SubTexture name="assets/shouji1/035.png" x="1530" y="354" width="487" height="348"/>
+ <SubTexture name="assets/shouji1/038.png" x="0" y="696" width="485" height="337"/>
+ <SubTexture name="补间 2" x="982" y="1019" width="480" height="315"/>
+ <SubTexture name="补间 3" x="1529" y="704" width="480" height="315"/>
+ <SubTexture name="assets/skill1daoguang/028.png" x="868" y="1336" width="436" height="286"/>
+ <SubTexture name="assets/skill1daoguang/029.png" x="0" y="1035" width="432" height="306"/>
+ <SubTexture name="assets/skill1daoguang/031.png" x="0" y="1343" width="405" height="293"/>
+ <SubTexture name="assets/skill1daoguang/033.png" x="1306" y="1344" width="382" height="297"/>
+ <SubTexture name="assets/skill1daoguang/035.png" x="868" y="1624" width="359" height="272"/>
+ <SubTexture name="assets/skill1daoguang/037.png" x="1690" y="1344" width="299" height="268"/>
+ <SubTexture name="assets/skill1daoguang/039.png" x="1690" y="1614" width="260" height="240"/>
+ <SubTexture name="assets/skill1daoguang/041.png" x="1229" y="1643" width="257" height="192"/>
+ <SubTexture name="assets/skill1daoguang/043.png" x="1229" y="1837" width="205" height="159"/>
+</TextureAtlas>

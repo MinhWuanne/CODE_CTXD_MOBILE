@@ -1,0 +1,32 @@
+<TextureAtlas name="suming" imagePath="suming_t.png">
+ <SubTexture name="assets/导出.jindu/001.png" x="0" y="1243" width="578" height="134"/>
+ <SubTexture name="assets/导出.jindu/003.png" x="1180" y="1241" width="583" height="134"/>
+ <SubTexture name="assets/导出.jindu/005.png" x="0" y="1107" width="590" height="134"/>
+ <SubTexture name="assets/导出.jindu/007.png" x="592" y="1108" width="591" height="131"/>
+ <SubTexture name="assets/导出.jindu/009.png" x="0" y="973" width="594" height="132"/>
+ <SubTexture name="assets/导出.jindu/011.png" x="598" y="835" width="596" height="134"/>
+ <SubTexture name="assets/导出.jindu/013.png" x="1196" y="836" width="596" height="133"/>
+ <SubTexture name="assets/导出.jindu/015.png" x="1193" y="971" width="595" height="133"/>
+ <SubTexture name="assets/导出.jindu/017.png" x="0" y="837" width="595" height="134"/>
+ <SubTexture name="assets/导出.jindu/019.png" x="598" y="698" width="596" height="135"/>
+ <SubTexture name="assets/导出.jindu/021.png" x="1202" y="0" width="599" height="139"/>
+ <SubTexture name="assets/导出.jindu/023.png" x="0" y="0" width="599" height="139"/>
+ <SubTexture name="assets/导出.jindu/025.png" x="601" y="0" width="599" height="139"/>
+ <SubTexture name="assets/导出.jindu/027.png" x="1200" y="420" width="597" height="138"/>
+ <SubTexture name="assets/导出.jindu/029.png" x="600" y="282" width="598" height="137"/>
+ <SubTexture name="assets/导出.jindu/031.png" x="601" y="141" width="598" height="139"/>
+ <SubTexture name="assets/导出.jindu/033.png" x="1201" y="141" width="598" height="138"/>
+ <SubTexture name="assets/导出.jindu/035.png" x="0" y="281" width="598" height="138"/>
+ <SubTexture name="assets/导出.jindu/037.png" x="0" y="421" width="598" height="136"/>
+ <SubTexture name="assets/导出.jindu/039.png" x="1201" y="281" width="598" height="137"/>
+ <SubTexture name="assets/导出.jindu/041.png" x="0" y="141" width="599" height="138"/>
+ <SubTexture name="assets/导出.jindu/043.png" x="1198" y="560" width="597" height="136"/>
+ <SubTexture name="assets/导出.jindu/045.png" x="0" y="698" width="596" height="137"/>
+ <SubTexture name="assets/导出.jindu/047.png" x="600" y="421" width="597" height="137"/>
+ <SubTexture name="assets/导出.jindu/049.png" x="0" y="559" width="597" height="137"/>
+ <SubTexture name="assets/导出.jindu/051.png" x="599" y="560" width="597" height="136"/>
+ <SubTexture name="assets/导出.jindu/053.png" x="1196" y="698" width="595" height="136"/>
+ <SubTexture name="assets/导出.jindu/055.png" x="597" y="971" width="594" height="135"/>
+ <SubTexture name="assets/导出.jindu/057.png" x="1193" y="1106" width="592" height="133"/>
+ <SubTexture name="assets/导出.jindu/059.png" x="592" y="1241" width="586" height="134"/>
+</TextureAtlas>

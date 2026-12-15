@@ -1,0 +1,95 @@
+local NoticeUpView = class("NoticeUpView", require("src.app.common.view.UIDialogNew"))
+
+function NoticeUpView:ctor(ui)
+    self.super.ctor(self, DialogType.huode)
+
+    self.change = 0
+    self.level = 0
+    self.rank = 0
+
+    self.ui = ui
+    self.ui:Hide()
+
+    self.img_open = wolf.UnitUIMgr:GetUINode(self.ui, "img_open")
+    self.img_icon = wolf.UnitUIMgr:GetUINode(self.ui, "img_icon")
+    self.richText = wolf.UnitUIMgr:GetUINode(self.ui, "text")
+
+    --
+    self.img_icon:Hide()
+    self.richText:Hide()
+    self.richText:SetLocalAlpha(0)
+end
+
+function NoticeUpView:Start(change, level, preLv)
+    self.change, self.level, self.preLv = change, level, preLv
+
+    self:Show(change, level, preLv)
+    --
+    self:SetDownTipsVisible(false)
+    self.super.SetActionStep(self, false, function() self:ShowAcion() end)
+    self.super.Start(self, self.ui, "kindom_battle_dialogbox_info_18", true, true, true)
+end
+
+function NoticeUpView:Over()
+	self.img_icon:SetLocalPos(cc.p(57, 148))
+    self.richText:SetLocalPos(cc.p(120, 69))
+    self.super.Over(self)
+end
+
+--是否晋级 =0不变 >0降级 <0晋级 level段位 rank排名
+function NoticeUpView:Show(change, level, preLv)
+    if 0 == change then
+        local str1 = Utils.GenerateHtmlStr({"kindom_battle_dialogbox_info_11", "new_common", 30})
+        local str2 = Utils.GenerateHtmlStr({"kindom_battle_duanwei_" .. level, "new_ts1", 30})
+        self.richText:SetTextStr(str1 .. str2)
+    elseif change < 0 then
+        local str = Utils.GenerateHtmlStr({string.format(Utils.GetString("arena_fight_lv_reach"), level), "new_common", 30})
+        self.richText:SetTextStr(str)
+    end
+    local rt_widht = self.richText:GetRichText():GetContentSize().x
+    UIHelper.SetUISize(self.richText, rt_widht)
+    local width = self.img_icon:GetSize().x + rt_widht
+    local total_width = self.ui:GetSize().x
+    self.img_icon:SetLocalDeltaPos(cc.p((total_width-width)/2, 0))
+    self.richText:SetLocalDeltaPos(cc.p((total_width-width)/2, 0))
+end
+
+function NoticeUpView:ShowAcion()
+    --
+    self.o_icon_pos = self.img_icon:GetLocalPos()
+    self.img_icon:SetLocalPos(cc.p(self.ui:GetSize().x/2, self.o_icon_pos.y))
+    self.img_open:SetLocalPos(cc.p(self.ui:GetSize().x/2, self.o_icon_pos.y))
+    --
+    local function ShowText()
+        local fade = wolf.DoFadeIn:Create(0.3)
+        local close = wolf.DoCallFunc:Create(function()
+            self.super.DoAfterAction(self)
+            self:SetDownTipsVisible(true)
+        end)
+        self.richText:RunAction(wolf.DoSequence:Create(fade, close))
+    end
+    local function MoveIcon()
+        local move = wolf.DoMoveTo:Create(0.3, self.o_icon_pos)
+        local callback = wolf.DoCallFunc:Create(ShowText)
+        self.img_icon:RunAction(wolf.DoSequence:Create(move, callback))
+    end
+    if self.change < 0 then -- 晋级
+        -- self.img_icon:SetImageInfo("duanwei_"..self.preLv)
+        wolf.UnitUIMgr:GetUINode(self.img_icon, "img_icon"):SetImageInfo("duanwei_"..self.preLv)
+        self.img_icon:SetLocalPos(cc.p(self.ui:GetSize().x/2, self.o_icon_pos.y))
+        self.img_icon:Show()
+        --
+        AudioMgr.PlaySound(AudioMgr.UISound.Grade_Promote)
+        --
+        Utils.Delay(function()
+            -- self.img_icon:SetImageInfo("duanwei_"..self.level)
+        	wolf.UnitUIMgr:GetUINode(self.img_icon, "img_icon"):SetImageInfo("duanwei_"..self.level)
+            self.img_icon:SetLocalPos(cc.p(self.ui:GetSize().x/2, self.o_icon_pos.y))
+            UIHelper.RunImageDB(self.img_open, MoveIcon)
+        end, 0.15)
+    else
+        UIHelper.RunImageDB(self.img_open, MoveIcon)
+    end
+end
+
+return NoticeUpView

@@ -1,0 +1,6 @@
+<TextureAtlas name="wujiangtupo" imagePath="wujiangtupo_t.png">
+ <SubTexture name="assets/baodian/001.png" x="1816" y="0" width="133" height="75"/>
+ <SubTexture name="assets/baodian/002.png" x="1683" y="0" width="133" height="75"/>
+ <SubTexture name="assets/baodian/003.png" x="1550" y="0" width="133" height="75"/>
+ <SubTexture name="assets/guang/002.png" x="0" y="0" width="1550" height="1550"/>
+</TextureAtlas>

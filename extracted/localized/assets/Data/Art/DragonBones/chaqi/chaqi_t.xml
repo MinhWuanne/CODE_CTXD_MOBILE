@@ -1,0 +1,15 @@
+<TextureAtlas name="chaqi" imagePath="chaqi_t.png">
+ <SubTexture name="chaqi_00003.png" x="680" y="0" width="170" height="220"/>
+ <SubTexture name="chaqi_00005.png" x="510" y="220" width="170" height="220"/>
+ <SubTexture name="chaqi_00007.png" x="680" y="220" width="170" height="220"/>
+ <SubTexture name="chaqi_00009.png" x="0" y="0" width="170" height="220"/>
+ <SubTexture name="chaqi_00011.png" x="170" y="0" width="170" height="220"/>
+ <SubTexture name="chaqi_00013.png" x="0" y="440" width="170" height="220"/>
+ <SubTexture name="chaqi_00015.png" x="850" y="0" width="170" height="220"/>
+ <SubTexture name="chaqi_00017.png" x="170" y="220" width="170" height="220"/>
+ <SubTexture name="chaqi_00019.png" x="510" y="0" width="170" height="220"/>
+ <SubTexture name="chaqi_00021.png" x="850" y="220" width="170" height="220"/>
+ <SubTexture name="chaqi_00023.png" x="340" y="0" width="170" height="220"/>
+ <SubTexture name="chaqi_00025.png" x="340" y="220" width="170" height="220"/>
+ <SubTexture name="chaqi_00027.png" x="0" y="220" width="170" height="220"/>
+</TextureAtlas>

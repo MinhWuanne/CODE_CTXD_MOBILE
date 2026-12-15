@@ -1,0 +1,26 @@
+<TextureAtlas name="loading-guang" imagePath="loading-guang_t.png">
+ <SubTexture name="gguang_00000.png" x="500" y="0" width="250" height="170"/>
+ <SubTexture name="gguang_00001.png" x="0" y="170" width="250" height="170"/>
+ <SubTexture name="gguang_00002.png" x="750" y="340" width="250" height="170"/>
+ <SubTexture name="gguang_00003.png" x="0" y="340" width="250" height="170"/>
+ <SubTexture name="gguang_00004.png" x="250" y="0" width="250" height="170"/>
+ <SubTexture name="gguang_00005.png" x="250" y="170" width="250" height="170"/>
+ <SubTexture name="gguang_00006.png" x="0" y="0" width="250" height="170"/>
+ <SubTexture name="gguang_00007.png" x="500" y="340" width="250" height="170"/>
+ <SubTexture name="gguang_00008.png" x="750" y="0" width="250" height="170"/>
+ <SubTexture name="gguang_00009.png" x="500" y="510" width="250" height="170"/>
+ <SubTexture name="gguang_00010.png" x="750" y="170" width="250" height="170"/>
+ <SubTexture name="gguang_00011.png" x="250" y="340" width="250" height="170"/>
+ <SubTexture name="gguang_00012.png" x="500" y="170" width="250" height="170"/>
+ <SubTexture name="gguang_00013.png" x="0" y="510" width="250" height="170"/>
+ <SubTexture name="gguang_00014.png" x="250" y="510" width="250" height="170"/>
+ <SubTexture name="gguang_00015.png" x="750" y="510" width="250" height="170"/>
+ <SubTexture name="loading_ma1.png" x="282" y="680" width="94" height="103"/>
+ <SubTexture name="loading_ma2.png" x="94" y="680" width="94" height="103"/>
+ <SubTexture name="loading_ma3.png" x="188" y="680" width="94" height="103"/>
+ <SubTexture name="loading_ma4.png" x="658" y="680" width="94" height="103"/>
+ <SubTexture name="loading_ma5.png" x="0" y="680" width="94" height="103"/>
+ <SubTexture name="loading_ma6.png" x="470" y="680" width="94" height="103"/>
+ <SubTexture name="loading_ma7.png" x="376" y="680" width="94" height="103"/>
+ <SubTexture name="loading_ma8.png" x="564" y="680" width="94" height="103"/>
+</TextureAtlas>

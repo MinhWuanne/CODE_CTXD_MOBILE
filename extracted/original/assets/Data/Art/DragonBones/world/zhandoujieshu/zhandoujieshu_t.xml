@@ -1,0 +1,22 @@
+<TextureAtlas name="zhandoujieshu" imagePath="zhandoujieshu_t.png">
+ <SubTexture name="assets/di/001.png" x="1197" y="583" width="175" height="185"/>
+ <SubTexture name="assets/di/003.png" x="1767" y="477" width="250" height="236"/>
+ <SubTexture name="assets/di/005.png" x="1197" y="302" width="285" height="279"/>
+ <SubTexture name="assets/di/007.png" x="906" y="302" width="289" height="282"/>
+ <SubTexture name="assets/di/009.png" x="1484" y="302" width="281" height="251"/>
+ <SubTexture name="assets/di/011.png" x="1812" y="239" width="230" height="236"/>
+ <SubTexture name="assets/di/013.png" x="1812" y="0" width="230" height="237"/>
+ <SubTexture name="assets/di/015.png" x="1484" y="555" width="221" height="238"/>
+ <SubTexture name="assets/di/017.png" x="906" y="586" width="135" height="220"/>
+ <SubTexture name="assets/di/019.png" x="1374" y="583" width="105" height="213"/>
+ <SubTexture name="assets/di/021.png" x="1707" y="555" width="46" height="183"/>
+ <SubTexture name="assets/shandian/001.png" x="906" y="0" width="300" height="300"/>
+ <SubTexture name="assets/shandian/003.png" x="0" y="0" width="300" height="300"/>
+ <SubTexture name="assets/shandian/005.png" x="1510" y="0" width="300" height="300"/>
+ <SubTexture name="assets/shandian/007.png" x="604" y="0" width="300" height="300"/>
+ <SubTexture name="assets/shandian/009.png" x="604" y="302" width="300" height="300"/>
+ <SubTexture name="assets/shandian/011.png" x="0" y="302" width="300" height="300"/>
+ <SubTexture name="assets/shandian/013.png" x="302" y="0" width="300" height="300"/>
+ <SubTexture name="assets/shandian/015.png" x="302" y="302" width="300" height="300"/>
+ <SubTexture name="assets/shandian/017.png" x="1208" y="0" width="300" height="300"/>
+</TextureAtlas>

@@ -1,0 +1,17 @@
+<TextureAtlas name="chengse" imagePath="finalshenjiang_t.png">
+ <SubTexture name="assets/chengse/001.png" x="1217" y="0" width="300" height="313"/>
+ <SubTexture name="assets/chengse/003.png" x="0" y="316" width="300" height="312"/>
+ <SubTexture name="assets/chengse/005.png" x="302" y="629" width="298" height="311"/>
+ <SubTexture name="assets/chengse/007.png" x="1213" y="628" width="299" height="310"/>
+ <SubTexture name="assets/chengse/009.png" x="602" y="629" width="299" height="309"/>
+ <SubTexture name="assets/chengse/011.png" x="604" y="317" width="300" height="310"/>
+ <SubTexture name="assets/chengse/013.png" x="302" y="316" width="300" height="311"/>
+ <SubTexture name="assets/chengse/015.png" x="1213" y="315" width="301" height="311"/>
+ <SubTexture name="assets/chengse/017.png" x="913" y="0" width="302" height="313"/>
+ <SubTexture name="assets/chengse/019.png" x="0" y="0" width="303" height="314"/>
+ <SubTexture name="assets/chengse/021.png" x="305" y="0" width="303" height="314"/>
+ <SubTexture name="assets/chengse/023.png" x="610" y="0" width="301" height="315"/>
+ <SubTexture name="assets/chengse/025.png" x="913" y="315" width="298" height="315"/>
+ <SubTexture name="assets/chengse/027.png" x="1516" y="316" width="297" height="314"/>
+ <SubTexture name="assets/chengse/029.png" x="1519" y="0" width="299" height="314"/>
+</TextureAtlas>

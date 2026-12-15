@@ -1,0 +1,35 @@
+<TextureAtlas name="houyisheti" imagePath="houyisheti_t.png">
+ <SubTexture name="gantanhao" x="2014" y="0" width="20" height="53"/>
+ <SubTexture name="shifa_0003.png" x="1026" y="1292" width="342" height="345"/>
+ <SubTexture name="shifa_0004.png" x="1202" y="602" width="342" height="345"/>
+ <SubTexture name="shifa_0005.png" x="684" y="947" width="342" height="345"/>
+ <SubTexture name="shifa_0006.png" x="684" y="1292" width="342" height="345"/>
+ <SubTexture name="shifa_0007.png" x="1368" y="947" width="342" height="345"/>
+ <SubTexture name="shifa_0008.png" x="1544" y="602" width="342" height="345"/>
+ <SubTexture name="shifa_0009.png" x="684" y="1637" width="342" height="345"/>
+ <SubTexture name="shifa_0010.png" x="342" y="1248" width="342" height="345"/>
+ <SubTexture name="shifa_0011.png" x="1368" y="1292" width="342" height="345"/>
+ <SubTexture name="shifa_0012.png" x="1026" y="1637" width="342" height="345"/>
+ <SubTexture name="shifa_0013.png" x="1026" y="947" width="342" height="345"/>
+ <SubTexture name="shifa_0014.png" x="860" y="602" width="342" height="345"/>
+ <SubTexture name="shifa_0015.png" x="0" y="1593" width="342" height="345"/>
+ <SubTexture name="shifa_0016.png" x="0" y="1248" width="342" height="345"/>
+ <SubTexture name="shifa_0017.png" x="342" y="903" width="342" height="345"/>
+ <SubTexture name="shifa_0018.png" x="342" y="1593" width="342" height="345"/>
+ <SubTexture name="shifa_0019.png" x="0" y="903" width="342" height="345"/>
+ <SubTexture name="gongjian_0017.png" x="1368" y="1637" width="380" height="75"/>
+ <SubTexture name="gongjian_0019.png" x="1368" y="1712" width="380" height="75"/>
+ <SubTexture name="gongjian_0018.png" x="1368" y="1787" width="380" height="75"/>
+ <SubTexture name="zhakai_0029.png" x="430" y="602" width="430" height="301"/>
+ <SubTexture name="zhakai_0030.png" x="1290" y="0" width="430" height="301"/>
+ <SubTexture name="zhakai_0031.png" x="860" y="0" width="430" height="301"/>
+ <SubTexture name="zhakai_0032.png" x="430" y="0" width="430" height="301"/>
+ <SubTexture name="zhakai_0033.png" x="1290" y="301" width="430" height="301"/>
+ <SubTexture name="zhakai_0034.png" x="0" y="301" width="430" height="301"/>
+ <SubTexture name="zhakai_0035.png" x="430" y="301" width="430" height="301"/>
+ <SubTexture name="zhakai_0036.png" x="0" y="0" width="430" height="301"/>
+ <SubTexture name="zhakai_0037.png" x="860" y="301" width="430" height="301"/>
+ <SubTexture name="zhakai_0038.png" x="0" y="602" width="430" height="301"/>
+ <SubTexture name="huoqiu_0028.png" x="1720" y="148" width="294" height="148"/>
+ <SubTexture name="huoqiu_0029.png" x="1720" y="0" width="294" height="148"/>
+</TextureAtlas>

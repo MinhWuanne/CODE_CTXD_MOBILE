@@ -1,0 +1,110 @@
+<dragonBones name="fenghuangfuhuo" frameRate="30" version="2.3">
+ <armature name="fuhuofenghuang">
+  <bone name="图层 1">
+   <transform x="-19.6" y="-21.63" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="assets/fenghuangtianyi/001.png" type="image">
+     <transform x="-77.35" y="-106.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/fenghuangtianyi/002.png" type="image">
+     <transform x="-110.6" y="-112" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/fenghuangtianyi/003.png" type="image">
+     <transform x="-99.05" y="-111.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/fenghuangtianyi/004.png" type="image">
+     <transform x="-114.45" y="-113.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/fenghuangtianyi/005.png" type="image">
+     <transform x="-112.7" y="-112" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/fenghuangtianyi/006.png" type="image">
+     <transform x="-116.9" y="-100.1" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/fenghuangtianyi/007.png" type="image">
+     <transform x="-87.15" y="-78.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="fuhuofenghuang_0007.png" type="image">
+     <transform x="-275.8" y="-246.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="fuhuofenghuang_0008.png" type="image">
+     <transform x="-275.8" y="-246.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="fuhuofenghuang_0009.png" type="image">
+     <transform x="-275.8" y="-246.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="fuhuofenghuang_0010.png" type="image">
+     <transform x="-275.8" y="-246.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/fenghuangtianyi/012.png" type="image">
+     <transform x="-154.35" y="-122.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/fenghuangtianyi/013.png" type="image">
+     <transform x="-140.35" y="-108.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/fenghuangtianyi/014.png" type="image">
+     <transform x="-135.1" y="-94.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="sucai" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="132.3" pY="88.2"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="fenghuangfuhuo" fadeInTime="0" duration="46" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="-19.6" y="-21.63" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-7.35" y="-27.23" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="-0.7" y="-26.88" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="3">
+     <transform x="18.2" y="-28.28" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="3">
+     <transform x="12.95" y="-27.23" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="3">
+     <transform x="12.95" y="-15.33" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="3">
+     <transform x="3.5" y="-37.03" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="3">
+     <transform x="1.09" y="-60.02" skX="0" skY="0" scX="0.588699" scY="0.588699" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="3">
+     <transform x="1.09" y="-60.02" skX="0" skY="0" scX="0.588699" scY="0.588699" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="3">
+     <transform x="1.09" y="-60.02" skX="0" skY="0" scX="0.588699" scY="0.588699" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="10" duration="3">
+     <transform x="1.09" y="-60.02" skX="0" skY="0" scX="0.588699" scY="0.588699" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="11" duration="3">
+     <transform x="4.9" y="-40.18" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="12" duration="3">
+     <transform x="9.1" y="-38.43" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="13" duration="3">
+     <transform x="11.55" y="-39.13" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="14" tweenEasing="0" duration="5">
+     <transform x="12.25" y="-39.13" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="14" duration="1">
+     <transform x="12.25" y="-39.13" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

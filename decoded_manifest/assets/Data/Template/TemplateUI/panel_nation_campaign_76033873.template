@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TemplateUI>
+    <TemplateData ID="76033873" UIType="Panel">
+        <Panel>
+            <Scale k="1"/>
+            <Rotate k="0"/>
+            <SkewX k="0"/>
+            <SkewY k="0"/>
+        </Panel>
+        <SingleModel>
+            <ModelInfo Type="ModuleInfo" File="63563553" Name="gongchengzhan_duilie_liebiao_bg">
+                <Pos x="0" y="0"/>
+                <Flip hor="0" ver="0"/>
+            </ModelInfo>
+        </SingleModel>
+        <Control>
+            <Name k="panel_nation_campaign"/>
+            <Expand k="1"/>
+            <Visible k="1"/>
+            <GrayTouch k="0"/>
+            <ClipSelf k="0"/>
+            <ClipChild k="0"/>
+            <Lock k="0"/>
+            <TemplateID k="76033873"/>
+            <TemplateVer k="3"/>
+            <TouchableMode k="0"/>
+            <ModelAlignment k="1"/>
+            <SizeCalculate k="0"/>
+            <RenderLayer k="0"/>
+            <CreateRenderLayer k="0"/>
+            <PosX k="0"/>
+            <PosY k="0"/>
+            <Width k="483"/>
+            <Height k="56"/>
+            <ActionAnchorX k="0.5"/>
+            <ActionAnchorY k="0.5"/>
+        </Control>
+        <ControlData Type="PushButton">
+            <PushButton>
+                <HoldStart k="1"/>
+                <HoldDelta k="0.2"/>
+            </PushButton>
+            <Button>
+                <ButtonSFX k="ButtonSFX"/>
+                <PressScale k="1"/>
+                <ScaleSmall k="1"/>
+                <ScaleChild k="1"/>
+                <PressLight k="0"/>
+                <PressGray k="0"/>
+            </Button>
+            <MultiModel/>
+            <Control>
+                <Name k="btn_chest"/>
+                <Expand k="0"/>
+                <Visible k="1"/>
+                <GrayTouch k="0"/>
+                <ClipSelf k="0"/>
+                <ClipChild k="0"/>
+                <Lock k="0"/>
+                <TemplateID k="-1"/>
+                <TemplateVer k="-1"/>
+                <TouchableMode k="1"/>
+                <ModelAlignment k="1"/>
+                <SizeCalculate k="0"/>
+                <RenderLayer k="0"/>
+                <CreateRenderLayer k="0"/>
+                <PosX k="414"/>
+                <PosY k="3"/>
+                <Width k="54"/>
+                <Height k="50"/>
+                <ActionAnchorX k="0.5"/>
+                <ActionAnchorY k="0.5"/>
+            </Control>
+            <ControlData Type="Image">
+                <Image>
+                    <TextureName k=""/>
+                    <ResScale k="0.6"/>
+                </Image>
+                <SingleModel>
+                    <ModelInfo Type="FrameInfo" File="24245114" Name="btn_shijie_gonghehongjiang">
+                        <Pos x="0" y="0"/>
+                        <Flip hor="0" ver="0"/>
+                    </ModelInfo>
+                </SingleModel>
+                <Control>
+                    <Name k="img"/>
+                    <Expand k="0"/>
+                    <Visible k="1"/>
+                    <GrayTouch k="0"/>
+                    <ClipSelf k="0"/>
+                    <ClipChild k="0"/>
+                    <Lock k="0"/>
+                    <TemplateID k="-1"/>
+                    <TemplateVer k="-1"/>
+                    <TouchableMode k="0"/>
+                    <ModelAlignment k="1"/>
+                    <SizeCalculate k="1"/>
+                    <RenderLayer k="0"/>
+                    <CreateRenderLayer k="0"/>
+                    <PosX k="-1"/>
+                    <PosY k="-3"/>
+                    <Width k="64"/>
+                    <Height k="64"/>
+                    <ActionAnchorX k="0.5"/>
+                    <ActionAnchorY k="0.5"/>
+                </Control>
+            </ControlData>
+        </ControlData>
+        <ControlData Type="Image">
+            <Image>
+                <TextureName k=""/>
+                <ResScale k="1"/>
+            </Image>
+            <SingleModel>
+                <ModelInfo Type="FrameInfo" File="73253113" Name="common_gou">
+                    <Pos x="0" y="0"/>
+                    <Flip hor="0" ver="0"/>
+                </ModelInfo>
+            </SingleModel>
+            <Control>
+                <Name k="img_statue"/>
+                <Expand k="0"/>
+                <Visible k="1"/>
+                <GrayTouch k="0"/>
+                <ClipSelf k="0"/>
+                <ClipChild k="0"/>
+                <Lock k="0"/>
+                <TemplateID k="-1"/>
+                <TemplateVer k="-1"/>
+                <TouchableMode k="0"/>
+                <ModelAlignment k="1"/>
+                <SizeCalculate k="1"/>
+                <RenderLayer k="0"/>
+                <CreateRenderLayer k="0"/>
+                <PosX k="363"/>
+                <PosY k="16"/>
+                <Width k="64"/>
+                <Height k="64"/>
+                <ActionAnchorX k="0.5"/>
+                <ActionAnchorY k="0.5"/>
+            </Control>
+        </ControlData>
+        <ControlData Type="Label">
+            <Label>
+                <TextData>
+                    <FontTemplate k="new_common"/>
+                    <TextType k="0"/>
+                    <Text k="完成三路进击事件"/>
+                    <RectW k="265"/>
+                    <RectH k="32"/>
+                    <HorAligment k="0"/>
+                    <VerAligment k="1"/>
+                    <Color r="255" g="255" b="255" a="255"/>
+                    <TTF>
+                        <TTFFont k="0"/>
+                        <FontSize k="24"/>
+                        <DistanceField k="0"/>
+                        <Italics k="0"/>
+                        <Bold k="0"/>
+                        <Underline k="0"/>
+                        <Strikethrough k="0"/>
+                        <TTFGlyph k="0"/>
+                        <TTFEffect k="0"/>
+                        <OutlineSize k="1"/>
+                        <OutlineColor r="0" g="0" b="0" a="255"/>
+                        <GlowColor r="255" g="0" b="0" a="255"/>
+                    </TTF>
+                    <BMFont>
+                        <BMFontFont k="0"/>
+                        <BMFontScale k="1"/>
+                    </BMFont>
+                    <CharMap>
+                        <CharMapFont k="0"/>
+                        <CharMapScale k="1"/>
+                    </CharMap>
+                    <Common>
+                        <BreakAuto k="0"/>
+                        <BreakWithoutSpace k="0"/>
+                        <LineHeight k="0"/>
+                        <LineSpacing k="0"/>
+                        <AdditionalKerning k="0"/>
+                        <Shadow k="0"/>
+                        <ShadowColor r="0" g="0" b="0" a="255"/>
+                        <ShadowOffser x="2" y="-2"/>
+                        <ShadowBlurRadius k="0"/>
+                    </Common>
+                </TextData>
+            </Label>
+            <BaseLabel/>
+            <Control>
+                <Name k="label_des"/>
+                <Expand k="0"/>
+                <Visible k="1"/>
+                <GrayTouch k="0"/>
+                <ClipSelf k="0"/>
+                <ClipChild k="0"/>
+                <Lock k="0"/>
+                <TemplateID k="-1"/>
+                <TemplateVer k="-1"/>
+                <TouchableMode k="0"/>
+                <ModelAlignment k="1"/>
+                <SizeCalculate k="0"/>
+                <RenderLayer k="0"/>
+                <CreateRenderLayer k="0"/>
+                <PosX k="75"/>
+                <PosY k="12"/>
+                <Width k="265"/>
+                <Height k="32"/>
+                <ActionAnchorX k="0.5"/>
+                <ActionAnchorY k="0.5"/>
+            </Control>
+        </ControlData>
+        <ControlData Type="Image">
+            <Image>
+                <TextureName k=""/>
+                <ResScale k="0.8"/>
+            </Image>
+            <SingleModel>
+                <ModelInfo Type="FrameInfo" File="73253113" Name="common_xing2">
+                    <Pos x="0" y="0"/>
+                    <Flip hor="0" ver="0"/>
+                </ModelInfo>
+            </SingleModel>
+            <Control>
+                <Name k="img_star"/>
+                <Expand k="0"/>
+                <Visible k="1"/>
+                <GrayTouch k="0"/>
+                <ClipSelf k="0"/>
+                <ClipChild k="0"/>
+                <Lock k="0"/>
+                <TemplateID k="-1"/>
+                <TemplateVer k="-1"/>
+                <TouchableMode k="0"/>
+                <ModelAlignment k="1"/>
+                <SizeCalculate k="1"/>
+                <RenderLayer k="0"/>
+                <CreateRenderLayer k="0"/>
+                <PosX k="27"/>
+                <PosY k="7"/>
+                <Width k="64"/>
+                <Height k="64"/>
+                <ActionAnchorX k="0.5"/>
+                <ActionAnchorY k="0.5"/>
+            </Control>
+        </ControlData>
+    </TemplateData>
+</TemplateUI>

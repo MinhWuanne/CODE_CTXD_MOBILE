@@ -1,0 +1,1 @@
+{"apiClass":["com.bianfeng.ymnsdk.opensdk.OpensdkInterface","com.bianfeng.sharesdk.ShareSdkInterface","com.bianfeng.ymnsdk.getui.GetuiInterface","com.bianfeng.cs.CSInterface","com.bianfeng.trackingio.TrackingIOInterface"],"wxHandler":["com.bianfeng.open.account.support.OpenWXEntryActivity","com.bianfeng.sharesdk.SharesdkWxCallback"]}

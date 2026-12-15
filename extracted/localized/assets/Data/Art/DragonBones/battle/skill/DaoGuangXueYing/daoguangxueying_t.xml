@@ -1,0 +1,104 @@
+<TextureAtlas name="daoguangxueying" imagePath="daoguangxueying_t.png">
+ <SubTexture name="dilie" x="0" y="1519" width="225" height="130"/>
+ <SubTexture name="assets/daoguangjianying.daoguang/001.png" x="1237" y="1196" width="232" height="166"/>
+ <SubTexture name="assets/daoguangjianying.daoguang/002.png" x="1236" y="1364" width="227" height="160"/>
+ <SubTexture name="assets/daoguangjianying.daoguang/003.png" x="1270" y="1739" width="124" height="146"/>
+ <SubTexture name="assets/dao guang xie ying png.ju qi/001.png" x="1589" y="314" width="179" height="316"/>
+ <SubTexture name="assets/dao guang xie ying png.ju qi/002.png" x="1776" y="0" width="208" height="323"/>
+ <SubTexture name="assets/dao guang xie ying png.ju qi/003.png" x="1770" y="325" width="197" height="307"/>
+ <SubTexture name="assets/dao guang xie ying png.ju qi/005.png" x="721" y="314" width="171" height="268"/>
+ <SubTexture name="assets/dao guang xie ying png.ju qi/006.png" x="1169" y="314" width="159" height="257"/>
+ <SubTexture name="assets/dao guang xie ying png.ju qi/007.png" x="1154" y="798" width="137" height="242"/>
+ <SubTexture name="assets/daoguangjianying.baodian/001.png" x="628" y="1231" width="177" height="134"/>
+ <SubTexture name="assets/daoguangjianying.baodian/002.png" x="628" y="1367" width="177" height="130"/>
+ <SubTexture name="assets/daoguangjianying.baodian/003.png" x="371" y="1644" width="170" height="129"/>
+ <SubTexture name="assets/daoguangjianying.baodian/004.png" x="1458" y="1552" width="172" height="129"/>
+ <SubTexture name="assets/daoguangjianying.baodian/005.png" x="0" y="1651" width="167" height="125"/>
+ <SubTexture name="assets/daoguangjianying.baodian/006.png" x="653" y="1856" width="106" height="127"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.2.1/001.png" x="1029" y="1251" width="205" height="176"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.2.1/002.png" x="1293" y="1003" width="251" height="191"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.2.1/003.png" x="0" y="612" width="267" height="200"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.2.1/004.png" x="0" y="1009" width="249" height="189"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.2.1/006.png" x="434" y="627" width="261" height="194"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.2.1/008.png" x="1738" y="850" width="251" height="192"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.1.2/001.png" x="1969" y="325" width="74" height="140"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.1.2/002.png" x="1961" y="653" width="78" height="136"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.1.2/003.png" x="1969" y="467" width="68" height="121"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.1.2/004.png" x="1986" y="0" width="46" height="80"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.2.2/001.png" x="399" y="1200" width="227" height="169"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.2.2/002.png" x="1471" y="1225" width="215" height="166"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.2.2/003.png" x="1894" y="1744" width="143" height="121"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.2.2/004.png" x="0" y="1778" width="144" height="108"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.2.2/006.png" x="1396" y="1836" width="133" height="109"/>
+ <SubTexture name="assets/dao guang xie ying png.di lie dao guang zong.2.2/008.png" x="284" y="1775" width="142" height="115"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.1/001.png" x="0" y="1365" width="225" height="152"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.1/002.png" x="1293" y="803" width="254" height="198"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.1/003.png" x="888" y="614" width="264" height="195"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.1/004.png" x="406" y="1014" width="249" height="184"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.1/005.png" x="434" y="823" width="254" height="189"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.1/006.png" x="888" y="811" width="257" height="193"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.1/007.png" x="0" y="814" width="255" height="193"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.1/008.png" x="855" y="1006" width="252" height="188"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.2/001.png" x="822" y="1196" width="205" height="203"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.2/002.png" x="657" y="1033" width="163" height="196"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.2/003.png" x="1016" y="1669" width="128" height="153"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.2/004.png" x="1146" y="1739" width="122" height="152"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.2/005.png" x="543" y="1661" width="127" height="157"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.2/006.png" x="1452" y="1683" width="129" height="151"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.2/007.png" x="1897" y="1580" width="136" height="162"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.2/008.png" x="594" y="1499" width="143" height="160"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.2.2/009.png" x="227" y="1380" width="144" height="160"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.4.2/001.png" x="1583" y="1770" width="120" height="139"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.4.2/002.png" x="428" y="1775" width="104" height="136"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.4.2/003.png" x="1986" y="82" width="42" height="58"/>
+ <SubTexture name="assets/dao guang xie ying png.zhen fa/001.png" x="972" y="1824" width="163" height="81"/>
+ <SubTexture name="assets/dao guang xie ying png.zhen fa/002.png" x="672" y="1763" width="182" height="91"/>
+ <SubTexture name="assets/dao guang xie ying png.zhen fa/003.png" x="1224" y="1638" width="226" height="99"/>
+ <SubTexture name="assets/dao guang xie ying png.zhen fa/004.png" x="1632" y="1580" width="263" height="116"/>
+ <SubTexture name="assets/dao guang xie ying png.zhen fa/005.png" x="739" y="1555" width="275" height="115"/>
+ <SubTexture name="assets/dao guang xie ying png.zhen fa/006.png" x="1231" y="1526" width="225" height="110"/>
+ <SubTexture name="assets/dao guang xie ying png.zhen fa/007.png" x="373" y="1537" width="217" height="105"/>
+ <SubTexture name="assets/dao guang xie ying png.zhen fa/008.png" x="1016" y="1573" width="206" height="94"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.5.1/001.png" x="672" y="1672" width="281" height="89"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.5.1/002.png" x="1694" y="1152" width="331" height="110"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.5.1/003.png" x="1680" y="1477" width="321" height="101"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.5.1/004.png" x="1688" y="1369" width="329" height="106"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.5.1/005.png" x="1706" y="1044" width="336" height="106"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.5.1/006.png" x="1688" y="1264" width="336" height="103"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.5.1/008.png" x="1583" y="1698" width="220" height="70"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.7.1/001.png" x="257" y="838" width="147" height="215"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.7.1/002.png" x="721" y="584" width="165" height="227"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.7.1/003.png" x="697" y="813" width="156" height="218"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.7.1/004.png" x="1169" y="573" width="159" height="223"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.7.1/005.png" x="269" y="612" width="163" height="224"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.7.1/006.png" x="1574" y="632" width="162" height="220"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.7.1/008.png" x="169" y="1703" width="113" height="165"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.4.1/001.png" x="1805" y="1698" width="87" height="114"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.4.1/002.png" x="534" y="1820" width="117" height="132"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.4.1/003.png" x="227" y="1542" width="142" height="159"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.4.1/004.png" x="251" y="1055" width="146" height="161"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.4.1/005.png" x="1546" y="1062" width="146" height="161"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.4.1/006.png" x="236" y="1218" width="145" height="160"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.7.2/001.png" x="1549" y="854" width="155" height="206"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.7.2/002.png" x="1109" y="1042" width="126" height="207"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.7.2/003.png" x="1801" y="1814" width="91" height="65"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.1.2/001.png" x="856" y="1763" width="114" height="147"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.1.2/002.png" x="1705" y="1770" width="94" height="139"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.5.2/001.png" x="0" y="1200" width="234" height="163"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.5.2/002.png" x="1465" y="1393" width="213" height="157"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.5.2/003.png" x="1969" y="590" width="68" height="61"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.6.2/001.png" x="383" y="1371" width="209" height="164"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.6.2/002.png" x="807" y="1401" width="208" height="152"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.di lie dao guang zong.6.2/003.png" x="761" y="1856" width="91" height="65"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.da bao dian/001.png" x="0" y="314" width="438" height="296"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.da bao dian/002.png" x="451" y="0" width="447" height="312"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.da bao dian/003.png" x="900" y="0" width="445" height="312"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.da bao dian/004.png" x="0" y="0" width="449" height="312"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.da bao dian/005.png" x="1347" y="0" width="427" height="312"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.da bao dian/007.png" x="440" y="314" width="279" height="311"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.da bao dian/009.png" x="894" y="314" width="273" height="298"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.da bao dian/011.png" x="1330" y="314" width="257" height="258"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.da bao dian/013.png" x="1330" y="574" width="242" height="227"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.da bao dian/015.png" x="1738" y="634" width="221" height="214"/>
+ <SubTexture name="assets/dao guang xie ying png.5fang xiang.da bao dian/017.png" x="1017" y="1429" width="212" height="142"/>
+</TextureAtlas>

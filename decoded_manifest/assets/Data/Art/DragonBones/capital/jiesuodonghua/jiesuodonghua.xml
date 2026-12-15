@@ -1,0 +1,72 @@
+<dragonBones name="jiesuodonghua" frameRate="30" version="2.3">
+ <armature name="jiesuodonghua">
+  <bone name="Layer 2">
+   <transform x="-40" y="-39" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="Layer 3">
+   <transform x="-40" y="-39" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="Layer 2" parent="Layer 2" z="0">
+    <display name="shape 152" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-14.2" pY="-11"/>
+    </display>
+    <display name="shape 153" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-10.55" pY="-8.85"/>
+    </display>
+    <display name="shape 154" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-15.65" pY="-10.15"/>
+    </display>
+    <display name="shape 156" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-15.6" pY="-10.15"/>
+    </display>
+    <display name="shape 159" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-19.5" pY="-15"/>
+    </display>
+   </slot>
+   <slot name="Layer 3" parent="Layer 3" z="1">
+    <display name="shape 157" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-53.65" pY="-4.15"/>
+    </display>
+    <display name="shape 158" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="-57.6" pY="0.25"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="jiesuodonghua" fadeInTime="0" duration="24" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="Layer 2" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="-40" y="-39" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-40" y="-39" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="2">
+     <transform x="-40" y="-39" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-40" y="-39" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="1">
+     <transform x="-40" y="-39" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="3">
+     <transform x="-40" y="-39" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="12">
+     <transform x="-40" y="-39" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="Layer 3" scale="1" offset="0">
+    <frame duration="9" displayIndex="-1"/>
+    <frame z="1" duration="1">
+     <transform x="-40" y="-39" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="1" duration="1">
+     <transform x="-40" y="-39" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="13" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

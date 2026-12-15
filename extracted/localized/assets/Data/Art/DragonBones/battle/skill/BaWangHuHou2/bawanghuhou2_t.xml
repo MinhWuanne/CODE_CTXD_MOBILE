@@ -1,0 +1,37 @@
+<TextureAtlas name="sunce" imagePath="bawanghuhou2_t.png">
+ <SubTexture name="0_00000.png" x="1350" y="212" width="448" height="210"/>
+ <SubTexture name="0_00002.png" x="0" y="424" width="448" height="210"/>
+ <SubTexture name="0_00004.png" x="0" y="0" width="448" height="210"/>
+ <SubTexture name="0_00006.png" x="450" y="212" width="448" height="210"/>
+ <SubTexture name="0_00008.png" x="900" y="0" width="448" height="210"/>
+ <SubTexture name="0_00010.png" x="450" y="424" width="448" height="210"/>
+ <SubTexture name="0_00012.png" x="900" y="212" width="448" height="210"/>
+ <SubTexture name="0_00014.png 复制" x="1350" y="0" width="448" height="210"/>
+ <SubTexture name="0_00016.png 复制" x="450" y="0" width="448" height="210"/>
+ <SubTexture name="0_00018.png 复制" x="0" y="212" width="448" height="210"/>
+ <SubTexture name="0_00014.png" x="1235" y="706" width="245" height="280"/>
+ <SubTexture name="0_00016.png" x="900" y="424" width="245" height="280"/>
+ <SubTexture name="0_00018.png" x="0" y="918" width="245" height="280"/>
+ <SubTexture name="0_00020.png" x="0" y="636" width="245" height="280"/>
+ <SubTexture name="0_00022.png" x="247" y="636" width="245" height="280"/>
+ <SubTexture name="0_00024.png" x="0" y="1200" width="245" height="280"/>
+ <SubTexture name="0_00026.png" x="1235" y="988" width="245" height="280"/>
+ <SubTexture name="0_00028.png" x="1729" y="846" width="245" height="280"/>
+ <SubTexture name="0_00030.png" x="494" y="1200" width="245" height="280"/>
+ <SubTexture name="0_00032.png" x="1800" y="0" width="245" height="280"/>
+ <SubTexture name="0_00034.png" x="741" y="706" width="245" height="280"/>
+ <SubTexture name="0_00036.png" x="1482" y="1128" width="245" height="280"/>
+ <SubTexture name="0_00038.png" x="988" y="988" width="245" height="280"/>
+ <SubTexture name="0_00040.png" x="741" y="988" width="245" height="280"/>
+ <SubTexture name="0_00042.png" x="247" y="1200" width="245" height="280"/>
+ <SubTexture name="0_00044.png" x="1641" y="564" width="245" height="280"/>
+ <SubTexture name="0_00046.png" x="247" y="918" width="245" height="280"/>
+ <SubTexture name="0_00048.png" x="1394" y="424" width="245" height="280"/>
+ <SubTexture name="0_00050.png" x="1147" y="424" width="245" height="280"/>
+ <SubTexture name="0_00052.png" x="494" y="636" width="245" height="280"/>
+ <SubTexture name="0_00054.png" x="494" y="918" width="245" height="280"/>
+ <SubTexture name="0_00056.png" x="1800" y="282" width="245" height="280"/>
+ <SubTexture name="0_00058.png" x="1729" y="1128" width="245" height="280"/>
+ <SubTexture name="0_00060.png" x="1482" y="846" width="245" height="280"/>
+ <SubTexture name="0_00062.png" x="988" y="706" width="245" height="280"/>
+</TextureAtlas>

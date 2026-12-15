@@ -1,0 +1,85 @@
+<TextureAtlas name="wanlangpojun" imagePath="wanlangpojun_t.png">
+ <SubTexture name="assets/wan jun po lang PNG.gong ji/001.png" x="1806" y="567" width="180" height="215"/>
+ <SubTexture name="assets/wan jun po lang PNG.gong ji/002.png" x="439" y="556" width="324" height="203"/>
+ <SubTexture name="assets/wan jun po lang PNG.jiao xia yan/001.png" x="246" y="1656" width="208" height="131"/>
+ <SubTexture name="assets/wan jun po lang PNG.jiao xia yan/003.png" x="934" y="1566" width="228" height="138"/>
+ <SubTexture name="assets/wan jun po lang PNG.jiao xia yan/005.png" x="692" y="1552" width="240" height="127"/>
+ <SubTexture name="assets/wan jun po lang PNG.jiao xia yan/007.png" x="0" y="1526" width="244" height="136"/>
+ <SubTexture name="assets/wan jun po lang PNG.jiao xia yan/009.png" x="254" y="1366" width="259" height="143"/>
+ <SubTexture name="assets/wan jun po lang PNG.jiao xia yan/011.png" x="0" y="737" width="348" height="161"/>
+ <SubTexture name="assets/wan jun po lang PNG.jiao xia yan/013.png" x="1299" y="725" width="353" height="161"/>
+ <SubTexture name="assets/wan jun po lang PNG.jiao xia yan/015.png" x="1299" y="562" width="362" height="161"/>
+ <SubTexture name="assets/wan jun po lang PNG.jiao xia yan/017.png" x="0" y="574" width="362" height="161"/>
+ <SubTexture name="assets/wan jun po lang PNG.jiao xia yan/019.png" x="615" y="1909" width="218" height="38"/>
+ <SubTexture name="assets/wan jun po lang PNG.ju qi/001.png" x="910" y="740" width="286" height="194"/>
+ <SubTexture name="assets/wan jun po lang PNG.ju qi/002.png" x="1250" y="1544" width="215" height="162"/>
+ <SubTexture name="assets/wan jun po lang PNG.ju qi/003.png" x="1638" y="1096" width="132" height="119"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/001.png" x="246" y="1511" width="244" height="143"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/002.png" x="1623" y="1486" width="244" height="147"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/003.png" x="0" y="1374" width="244" height="150"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/004.png" x="306" y="1184" width="244" height="180"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/005.png" x="1801" y="784" width="244" height="219"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/006.png" x="350" y="761" width="244" height="220"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/007.png" x="1198" y="888" width="244" height="217"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/008.png" x="1126" y="1107" width="244" height="189"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/009.png" x="880" y="1088" width="244" height="196"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/010.png" x="1777" y="1005" width="244" height="198"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/011.png" x="306" y="983" width="244" height="199"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/012.png" x="1811" y="367" width="222" height="198"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/013.png" x="1444" y="888" width="196" height="182"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/014.png" x="1444" y="1072" width="192" height="184"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/015.png" x="1867" y="0" width="171" height="180"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/016.png" x="1867" y="182" width="161" height="183"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/017.png" x="1654" y="745" width="145" height="168"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/018.png" x="1663" y="562" width="141" height="181"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/019.png" x="765" y="556" width="143" height="189"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/021.png" x="736" y="923" width="142" height="164"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/022.png" x="736" y="1089" width="138" height="163"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/024.png" x="692" y="1254" width="138" height="161"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/025.png" x="552" y="1103" width="138" height="161"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/027.png" x="596" y="937" width="138" height="164"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/028.png" x="765" y="747" width="138" height="174"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/030.png" x="596" y="761" width="138" height="174"/>
+ <SubTexture name="assets/wan jun po lang PNG.tie lian/032.png" x="1642" y="915" width="133" height="179"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/001.png" x="1291" y="299" width="122" height="63"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/002.png" x="515" y="1366" width="158" height="126"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/003.png" x="1355" y="1415" width="266" height="127"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/004.png" x="0" y="1055" width="304" height="147"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/005.png" x="1659" y="1635" width="187" height="170"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/006.png" x="675" y="1437" width="288" height="113"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/007.png" x="1772" y="1205" width="264" height="155"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/008.png" x="832" y="1286" width="263" height="149"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/009.png" x="0" y="900" width="304" height="153"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/010.png" x="492" y="1552" width="198" height="171"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/011.png" x="965" y="1447" width="283" height="117"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/012.png" x="0" y="1204" width="252" height="168"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/013.png" x="1097" y="1298" width="256" height="147"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/014.png" x="880" y="936" width="305" height="150"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/015.png" x="1467" y="1635" width="190" height="169"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/016.png" x="1638" y="1362" width="280" height="122"/>
+ <SubTexture name="assets/wan jun po lang PNG.liu xing zhuan/017.png" x="1372" y="1258" width="264" height="155"/>
+ <SubTexture name="assets/wan jun po lang PNG.shui/001.png" x="489" y="285" width="453" height="269"/>
+ <SubTexture name="assets/wan jun po lang PNG.shui/002.png" x="0" y="0" width="487" height="287"/>
+ <SubTexture name="assets/wan jun po lang PNG.shui/003.png" x="489" y="0" width="480" height="283"/>
+ <SubTexture name="assets/wan jun po lang PNG.shui/004.png" x="0" y="289" width="437" height="283"/>
+ <SubTexture name="assets/wan jun po lang PNG.shui/005.png" x="971" y="0" width="444" height="297"/>
+ <SubTexture name="assets/wan jun po lang PNG.shui/006.png" x="1417" y="0" width="448" height="287"/>
+ <SubTexture name="assets/wan jun po lang PNG.shui/007.png" x="1417" y="289" width="392" height="271"/>
+ <SubTexture name="assets/wan jun po lang PNG.shui/008.png" x="944" y="299" width="345" height="254"/>
+ <SubTexture name="assets/wan jun po lang PNG.shui/009.png" x="944" y="555" width="353" height="183"/>
+ <SubTexture name="assets/wan jun po lang PNG.zhen fa/001.png" x="1307" y="1806" width="203" height="112"/>
+ <SubTexture name="assets/wan jun po lang PNG.zhen fa/003.png" x="0" y="1778" width="203" height="112"/>
+ <SubTexture name="assets/wan jun po lang PNG.zhen fa/005.png" x="0" y="1892" width="203" height="112"/>
+ <SubTexture name="assets/wan jun po lang PNG.zhen fa/007.png" x="0" y="1664" width="203" height="112"/>
+ <SubTexture name="assets/wan jun po lang PNG.zhen fa/009.png" x="1071" y="1822" width="203" height="112"/>
+ <SubTexture name="assets/wan jun po lang PNG.zhen fa/011.png" x="410" y="1839" width="203" height="112"/>
+ <SubTexture name="assets/wan jun po lang PNG.zhen fa/013.png" x="692" y="1681" width="203" height="112"/>
+ <SubTexture name="assets/wan jun po lang PNG.zhen fa/015.png" x="456" y="1725" width="203" height="112"/>
+ <SubTexture name="assets/wan jun po lang PNG.zhen fa/017.png" x="897" y="1706" width="203" height="112"/>
+ <SubTexture name="assets/wan jun po lang PNG.zhen fa/019.png" x="661" y="1795" width="203" height="112"/>
+ <SubTexture name="assets/wan jun po lang PNG.zhen fa/021.png" x="866" y="1820" width="203" height="112"/>
+ <SubTexture name="assets/wan jun po lang PNG.zhen fa/023.png" x="1512" y="1807" width="203" height="112"/>
+ <SubTexture name="assets/wan jun po lang PNG.zhen fa/025.png" x="1102" y="1708" width="203" height="112"/>
+ <SubTexture name="assets/wan jun po lang PNG.zhen fa/027.png" x="205" y="1789" width="203" height="112"/>
+ <SubTexture name="assets/wan jun po lang PNG.zhen fa/029.png" x="1717" y="1807" width="203" height="112"/>
+</TextureAtlas>

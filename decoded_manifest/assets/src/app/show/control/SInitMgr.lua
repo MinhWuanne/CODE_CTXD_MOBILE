@@ -1,0 +1,20 @@
+require "src.app.show.config.ShowCfg"
+require "src.app.show.pool.SCardPool"
+require "src.app.show.pool.SSpritePool"
+
+require "src.app.show.model.SUnitModel"
+require "src.app.show.model.SArmyModel"
+require "src.app.show.model.SSpriteModel"
+
+require "src.app.show.control.SFogMgr"
+require "src.app.show.control.SMapMgr"
+require "src.app.show.control.SArmyMgr"
+require "src.app.show.control.SCityMgr"
+require "src.app.show.control.SMenuMgr"
+require "src.app.show.control.SHandMgr"
+require "src.app.show.control.STeachMgr"
+require "src.app.show.control.SCrossMgr"
+require "src.app.show.control.SCardMgr"
+require "src.app.show.control.SSpriteMgr"
+require "src.app.show.control.SWldMgr"
+

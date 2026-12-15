@@ -1,0 +1,13 @@
+<TextureAtlas name="chaojixingyun" imagePath="chaojixingyun_t.png">
+ <SubTexture name="assets/chaojixingyun/001.png" x="0" y="901" width="167" height="186"/>
+ <SubTexture name="assets/chaojixingyun/003.png" x="0" y="650" width="224" height="249"/>
+ <SubTexture name="assets/chaojixingyun/005.png" x="0" y="338" width="284" height="310"/>
+ <SubTexture name="assets/chaojixingyun/007.png" x="582" y="0" width="297" height="330"/>
+ <SubTexture name="assets/chaojixingyun/009.png" x="0" y="0" width="300" height="336"/>
+ <SubTexture name="assets/chaojixingyun/011.png" x="302" y="0" width="278" height="350"/>
+ <SubTexture name="assets/chaojixingyun/013.png" x="582" y="332" width="284" height="315"/>
+ <SubTexture name="assets/chaojixingyun/015.png" x="169" y="941" width="290" height="281"/>
+ <SubTexture name="assets/chaojixingyun/017.png" x="226" y="652" width="296" height="287"/>
+ <SubTexture name="assets/chaojixingyun/019.png" x="566" y="649" width="303" height="291"/>
+ <SubTexture name="assets/chaojixingyun/021.png" x="286" y="352" width="278" height="298"/>
+</TextureAtlas>

@@ -1,0 +1,20 @@
+<TextureAtlas name="toushiche" imagePath="toushiche_t.png">
+ <SubTexture name="assets/toushiche/001.png" x="1810" y="685" width="219" height="314"/>
+ <SubTexture name="assets/toushiche/002.png" x="0" y="0" width="381" height="415"/>
+ <SubTexture name="assets/toushiche/004.png" x="383" y="0" width="379" height="388"/>
+ <SubTexture name="assets/toushiche/006.png" x="764" y="0" width="389" height="372"/>
+ <SubTexture name="assets/toushiche/008.png" x="1155" y="0" width="381" height="352"/>
+ <SubTexture name="assets/toushiche/010.png" x="1155" y="354" width="366" height="303"/>
+ <SubTexture name="assets/toushiche/012.png" x="764" y="374" width="368" height="292"/>
+ <SubTexture name="assets/toushiche/014.png" x="676" y="962" width="302" height="292"/>
+ <SubTexture name="assets/toushiche/016.png" x="1064" y="957" width="315" height="292"/>
+ <SubTexture name="assets/toushiche/018.png" x="0" y="720" width="327" height="295"/>
+ <SubTexture name="assets/toushiche/020.png" x="1523" y="355" width="336" height="328"/>
+ <SubTexture name="assets/toushiche/022.png" x="1538" y="0" width="336" height="353"/>
+ <SubTexture name="assets/toushiche/024.png" x="1472" y="685" width="336" height="292"/>
+ <SubTexture name="assets/toushiche/026.png" x="726" y="668" width="336" height="292"/>
+ <SubTexture name="assets/toushiche/028.png" x="338" y="697" width="336" height="292"/>
+ <SubTexture name="assets/toushiche/030.png" x="1134" y="659" width="336" height="296"/>
+ <SubTexture name="assets/toushiche/032.png" x="0" y="417" width="336" height="301"/>
+ <SubTexture name="assets/toushiche/034.png" x="383" y="390" width="341" height="305"/>
+</TextureAtlas>

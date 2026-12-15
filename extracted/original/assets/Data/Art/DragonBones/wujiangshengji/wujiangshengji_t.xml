@@ -1,0 +1,28 @@
+<TextureAtlas name="wujiangshengji" imagePath="wujiangshengji_t.png">
+ <SubTexture name="assets/di/001.png" x="243" y="369" width="167" height="68"/>
+ <SubTexture name="assets/di/002.png" x="1095" y="752" width="264" height="106"/>
+ <SubTexture name="assets/di/003.png" x="825" y="625" width="286" height="108"/>
+ <SubTexture name="assets/di/004.png" x="1113" y="640" width="282" height="110"/>
+ <SubTexture name="assets/di/005.png" x="1397" y="698" width="283" height="108"/>
+ <SubTexture name="assets/di/006.png" x="1682" y="698" width="273" height="103"/>
+ <SubTexture name="assets/di/007.png" x="825" y="735" width="268" height="102"/>
+ <SubTexture name="assets/di/008.png" x="1682" y="803" width="260" height="100"/>
+ <SubTexture name="assets/di/009.png" x="1361" y="808" width="248" height="96"/>
+ <SubTexture name="assets/di/010.png" x="1073" y="860" width="242" height="91"/>
+ <SubTexture name="assets/di/011.png" x="825" y="839" width="246" height="87"/>
+ <SubTexture name="assets/xian/001.png" x="0" y="657" width="240" height="146"/>
+ <SubTexture name="assets/xian/002.png" x="412" y="370" width="276" height="250"/>
+ <SubTexture name="assets/xian/003.png" x="832" y="366" width="313" height="257"/>
+ <SubTexture name="assets/xian/004.png" x="1216" y="339" width="350" height="299"/>
+ <SubTexture name="assets/xian/005.png" x="1216" y="0" width="387" height="337"/>
+ <SubTexture name="assets/xian/006.png" x="0" y="0" width="425" height="367"/>
+ <SubTexture name="assets/xian/007.png" x="427" y="0" width="403" height="368"/>
+ <SubTexture name="assets/xian/008.png" x="832" y="0" width="382" height="364"/>
+ <SubTexture name="assets/xian/009.png" x="1605" y="0" width="342" height="361"/>
+ <SubTexture name="assets/xian/010.png" x="1568" y="363" width="314" height="333"/>
+ <SubTexture name="assets/xian/011.png" x="0" y="369" width="241" height="286"/>
+ <SubTexture name="assets/xian/012.png" x="437" y="622" width="200" height="261"/>
+ <SubTexture name="assets/xian/013.png" x="243" y="622" width="192" height="281"/>
+ <SubTexture name="assets/xian/014.png" x="639" y="622" width="184" height="141"/>
+ <SubTexture name="assets/xian/015.png" x="639" y="765" width="184" height="97"/>
+</TextureAtlas>

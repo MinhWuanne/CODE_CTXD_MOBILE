@@ -1,0 +1,76 @@
+.class public final synthetic Landroidx/media3/common/SimpleBasePlayer$$ExternalSyntheticLambda56;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Lcom/google/common/base/Supplier;
+
+
+# annotations
+.annotation runtime Lcom/android/tools/r8/annotations/LambdaMethod;
+    holder = "Landroidx/media3/common/SimpleBasePlayer;"
+    method = "lambda$seekTo$10"
+    proto = "(ZLandroidx/media3/common/SimpleBasePlayer$State;IJ)Landroidx/media3/common/SimpleBasePlayer$State;"
+.end annotation
+
+.annotation build Lcom/android/tools/r8/annotations/SynthesizedClassV2;
+    apiLevel = -0x2
+    kind = 0x1c
+    versionHash = "3b119036505a817327d30bbe4a430e8676906c2ab0a3363856806bcd3b289007"
+.end annotation
+
+
+# instance fields
+.field public final synthetic f$0:Landroidx/media3/common/SimpleBasePlayer;
+
+.field public final synthetic f$1:Z
+
+.field public final synthetic f$2:Landroidx/media3/common/SimpleBasePlayer$State;
+
+.field public final synthetic f$3:I
+
+.field public final synthetic f$4:J
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroidx/media3/common/SimpleBasePlayer;ZLandroidx/media3/common/SimpleBasePlayer$State;IJ)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Landroidx/media3/common/SimpleBasePlayer$$ExternalSyntheticLambda56;->f$0:Landroidx/media3/common/SimpleBasePlayer;
+
+    iput-boolean p2, p0, Landroidx/media3/common/SimpleBasePlayer$$ExternalSyntheticLambda56;->f$1:Z
+
+    iput-object p3, p0, Landroidx/media3/common/SimpleBasePlayer$$ExternalSyntheticLambda56;->f$2:Landroidx/media3/common/SimpleBasePlayer$State;
+
+    iput p4, p0, Landroidx/media3/common/SimpleBasePlayer$$ExternalSyntheticLambda56;->f$3:I
+
+    iput-wide p5, p0, Landroidx/media3/common/SimpleBasePlayer$$ExternalSyntheticLambda56;->f$4:J
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get()Ljava/lang/Object;
+    .locals 6
+
+    .line 0
+    iget-object v0, p0, Landroidx/media3/common/SimpleBasePlayer$$ExternalSyntheticLambda56;->f$0:Landroidx/media3/common/SimpleBasePlayer;
+
+    iget-boolean v1, p0, Landroidx/media3/common/SimpleBasePlayer$$ExternalSyntheticLambda56;->f$1:Z
+
+    iget-object v2, p0, Landroidx/media3/common/SimpleBasePlayer$$ExternalSyntheticLambda56;->f$2:Landroidx/media3/common/SimpleBasePlayer$State;
+
+    iget v3, p0, Landroidx/media3/common/SimpleBasePlayer$$ExternalSyntheticLambda56;->f$3:I
+
+    iget-wide v4, p0, Landroidx/media3/common/SimpleBasePlayer$$ExternalSyntheticLambda56;->f$4:J
+
+    invoke-virtual/range {v0 .. v5}, Landroidx/media3/common/SimpleBasePlayer;->lambda$seekTo$10$androidx-media3-common-SimpleBasePlayer(ZLandroidx/media3/common/SimpleBasePlayer$State;IJ)Landroidx/media3/common/SimpleBasePlayer$State;
+
+    move-result-object v0
+
+    return-object v0
+.end method

@@ -1,0 +1,17 @@
+<TextureAtlas name="zhansha" imagePath="zhansha_t.png">
+ <SubTexture name="assets/png/003.png" x="1373" y="550" width="150" height="167"/>
+ <SubTexture name="assets/png/004.png" x="294" y="469" width="214" height="238"/>
+ <SubTexture name="assets/png/005.png" x="841" y="461" width="214" height="238"/>
+ <SubTexture name="assets/png/011.png" x="0" y="0" width="543" height="467"/>
+ <SubTexture name="assets/png/013.png" x="545" y="0" width="530" height="459"/>
+ <SubTexture name="assets/png/015.png" x="1691" y="271" width="294" height="278"/>
+ <SubTexture name="assets/png/017.png" x="1077" y="0" width="304" height="283"/>
+ <SubTexture name="assets/png/019.png" x="1383" y="0" width="306" height="280"/>
+ <SubTexture name="assets/png/021.png" x="1691" y="0" width="307" height="269"/>
+ <SubTexture name="assets/png/023.png" x="0" y="469" width="292" height="266"/>
+ <SubTexture name="assets/png/025.png" x="545" y="461" width="294" height="266"/>
+ <SubTexture name="assets/png/027.png" x="1077" y="285" width="294" height="266"/>
+ <SubTexture name="assets/png/029.png" x="1383" y="282" width="294" height="266"/>
+ <SubTexture name="assets/png/031.png" x="1525" y="550" width="87" height="187"/>
+ <SubTexture name="assets/png/033.png" x="1614" y="550" width="66" height="191"/>
+</TextureAtlas>

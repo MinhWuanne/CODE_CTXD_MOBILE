@@ -1,0 +1,37 @@
+<TextureAtlas name="wanfumodi" imagePath="wanfumodi_t.png">
+ <SubTexture name="assets/shifa/001.png" x="1357" y="1650" width="308" height="180"/>
+ <SubTexture name="assets/shifa/003.png" x="1048" y="1395" width="307" height="272"/>
+ <SubTexture name="assets/shifa/007.png" x="0" y="881" width="345" height="283"/>
+ <SubTexture name="assets/shifa/009.png" x="1155" y="844" width="346" height="283"/>
+ <SubTexture name="assets/shifa/013.png" x="1503" y="1114" width="337" height="278"/>
+ <SubTexture name="assets/shifa/015.png" x="771" y="1081" width="340" height="278"/>
+ <SubTexture name="assets/shifa/019.png" x="1722" y="0" width="322" height="268"/>
+ <SubTexture name="assets/shifa/021.png" x="1713" y="560" width="327" height="264"/>
+ <SubTexture name="assets/shifa/025.png" x="0" y="1166" width="339" height="257"/>
+ <SubTexture name="assets/shifa/027.png" x="1464" y="1394" width="350" height="254"/>
+ <SubTexture name="assets/shifa/031.png" x="341" y="1344" width="354" height="258"/>
+ <SubTexture name="assets/shifa/033.png" x="347" y="1082" width="356" height="260"/>
+ <SubTexture name="assets/shifa/037.png" x="697" y="1361" width="349" height="262"/>
+ <SubTexture name="补间 1" x="1113" y="1129" width="349" height="264"/>
+ <SubTexture name="assets/skill1daoguang/001.png" x="1816" y="1396" width="206" height="124"/>
+ <SubTexture name="assets/skill1daoguang/003.png" x="0" y="1425" width="311" height="252"/>
+ <SubTexture name="assets/skill1daoguang/005.png" x="771" y="830" width="382" height="249"/>
+ <SubTexture name="assets/skill1daoguang/007.png" x="373" y="815" width="396" height="265"/>
+ <SubTexture name="assets/skill1daoguang/009.png" x="397" y="536" width="405" height="277"/>
+ <SubTexture name="assets/skill1daoguang/011.png" x="1222" y="579" width="408" height="263"/>
+ <SubTexture name="assets/skill1daoguang/015.png" x="804" y="571" width="416" height="257"/>
+ <SubTexture name="assets/skill1daoguang/017.png" x="1282" y="312" width="429" height="265"/>
+ <SubTexture name="assets/skill1daoguang/019.png" x="439" y="270" width="432" height="264"/>
+ <SubTexture name="assets/skill1daoguang/021.png" x="0" y="0" width="437" height="273"/>
+ <SubTexture name="assets/skill1daoguang/023.png" x="882" y="0" width="440" height="267"/>
+ <SubTexture name="assets/skill1daoguang/025.png" x="439" y="0" width="441" height="268"/>
+ <SubTexture name="assets/skill5daoguang/028.png" x="882" y="269" width="398" height="300"/>
+ <SubTexture name="assets/skill5daoguang/029.png" x="1324" y="0" width="396" height="310"/>
+ <SubTexture name="assets/skill5daoguang/031.png" x="0" y="275" width="395" height="301"/>
+ <SubTexture name="assets/skill5daoguang/033.png" x="0" y="578" width="371" height="301"/>
+ <SubTexture name="assets/skill5daoguang/035.png" x="1632" y="826" width="358" height="286"/>
+ <SubTexture name="assets/skill5daoguang/037.png" x="1722" y="270" width="299" height="288"/>
+ <SubTexture name="assets/skill5daoguang/039.png" x="313" y="1604" width="258" height="288"/>
+ <SubTexture name="assets/skill5daoguang/041.png" x="573" y="1625" width="257" height="284"/>
+ <SubTexture name="assets/skill5daoguang/043.png" x="1842" y="1114" width="150" height="280"/>
+</TextureAtlas>

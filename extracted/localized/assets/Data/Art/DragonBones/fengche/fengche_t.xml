@@ -1,0 +1,12 @@
+<TextureAtlas name="fengche" imagePath="fengche_t.png">
+ <SubTexture name="gergse" x="274" y="0" width="395" height="243"/>
+ <SubTexture name="bg/7" x="0" y="0" width="272" height="388"/>
+ <SubTexture name="fawe" x="671" y="0" width="187" height="186"/>
+ <SubTexture name="gsrgser" x="671" y="188" width="176" height="144"/>
+ <SubTexture name="qian4" x="943" y="129" width="43" height="73"/>
+ <SubTexture name="qian3" x="956" y="0" width="39" height="127"/>
+ <SubTexture name="xianzhua" x="860" y="123" width="81" height="93"/>
+ <SubTexture name="zhuanzhuan2" x="988" y="129" width="27" height="36"/>
+ <SubTexture name="xiansucai" x="860" y="0" width="94" height="121"/>
+ <SubTexture name="faefwe" x="943" y="204" width="35" height="39"/>
+</TextureAtlas>

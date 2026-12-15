@@ -1,0 +1,62 @@
+<dragonBones name="cloud" frameRate="30" version="2.3">
+ <armature name="cloud2">
+  <bone name="图层 1">
+   <transform x="0.95" y="4.7" skX="0" skY="0" scX="0.867203" scY="0.867203"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="fawefwefwe" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="223.7" pY="59.4"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="cloud2" fadeInTime="0" duration="380" scale="1" loop="0" autoTween="1" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="19">
+     <transform x="0.95" y="4.7" skX="0" skY="0" scX="0.867203" scY="0.867203" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="212">
+     <transform x="-6.5" y="4.25" skX="0" skY="0" scX="0.867203" scY="0.867203" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="22">
+     <transform x="-89.85" y="-1" skX="0" skY="0" scX="0.867203" scY="0.867203" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="127">
+     <transform x="-98.5" y="-1.55" skX="0" skY="0" scX="0.867203" scY="0.867203" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+ <armature name="cloud1">
+  <bone name="图层 2">
+   <transform x="0.95" y="4.7" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 2" parent="图层 2" z="0">
+    <display name="yun" type="image">
+     <transform x="-147" y="-50.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="cloud1" fadeInTime="0" duration="380" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 2" scale="1" offset="0">
+    <frame z="0" tweenEasing="0" duration="21">
+     <transform x="0.95" y="4.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="341">
+     <transform x="-20.9" y="4.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="17">
+     <transform x="-375.45" y="4.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="1">
+     <transform x="-393.15" y="4.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+     <colorTransform aO="0" rO="0" gO="0" bO="0" aM="0" rM="100" gM="100" bM="100"/>
+    </frame>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

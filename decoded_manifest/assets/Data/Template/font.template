@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+
+
+<!--通用-->
+<Text ID="new_common_wujiang" tip="武将特性" font="10031" size="0" r="254" g="253" b="253" a="255" outline="2" olr="0" olg="0" olb="0" ola="178"/>
+<Text ID="new_biaoti" tip="标题" font="10021" size="60" r="1" g="188" b="247" a="255"/>
+<Text ID="new_biaoti_2" tip="弹窗标题" font="10021" size="40" r="1" g="188" b="247" a="255"/>
+<Text ID="new_biaoti_4" tip="世界任务" font="10021" size="0" r="1" g="188" b="247" a="255"/>
+<Text ID="new_biaoti_3" tip="界面标题（抽卡等）" font="10021" size="0" r="255" g="255" b="254" a="255" outline="2" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_duihua" tip="对话角色名文字" font="10021" size="36" r="254" g="254" b="254" a="255"/>
+<Text ID="new_yeqian1" tip="页签" font="10021" size="32" r="161" g="158" b="158" a="255"/>
+<Text ID="new_yeqian2" tip="页签（选中）" font="10021" size="32" r="254" g="254" b="254" a="255"/>
+<Text ID="new_btn_zhucheng" tip="主按钮" font="10021" size="26" r="255" g="255" b="254" a="255" outline="2" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_btn_zhucheng2" tip="主按钮灰色" font="10021" size="26" r="149" g="147" b="147" a="255" outline="2" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_zhanyi_title" tip="战役标题（隶变 白色黑色描边）" font="10021" size="0" r="255" g="255" b="255" a="255" outline="2" olr="0" olg="0" olb="0" ola="86"/>
+<Text ID="new_zhanyi_title2" tip="红色描边隶变字体" font="10021" size="0" r="251" g="24" b="7" a="255" outline="2" olr="0" olg="0" olb="0" ola="86"/>
+<Text ID="new_zhanyi_title3" tip="战役标题（隶变 灰色黑色描边）" font="10021" size="0" r="255" g="255" b="255" a="255" outline="2" olr="0" olg="0" olb="0" ola="86"/>
+<Text ID="new_common_black" tip="黑色文字" font="10031" size="0" r="1" g="1" b="1" a="255"/>
+<Text ID="new_biwu1" tip="比武说明（黄色文字）" font="10031" size="0" r="205" g="191" b="125" a="255"/>
+<Text ID="new_biwu2" tip="报名流程文字（红）" font="10031" size="0" r="205" g="135" b="125" a="255"/>
+<Text ID="new_biwu3" tip="对战（灰）" font="10031" size="0" r="77" g="71" b="70" a="255"/>
+<Text ID="new_common" tip="系统文字" font="10031" size="0" r="254" g="253" b="253" a="255"/>
+<Text ID="new_common2" tip="二级系统文字" font="10031" size="0" r="161" g="158" b="158" a="255"/>
+<Text ID="new_common_18" tip="系统文字" font="10031" size="18" r="254" g="253" b="253" a="255"/>
+<Text ID="new_common2_18" tip="二级系统文字" font="10031" size="18" r="161" g="158" b="158" a="255"/>
+<Text ID="new_common_24" tip="系统文字" font="10031" size="24" r="254" g="253" b="253" a="255"/>
+<Text ID="new_common2_24" tip="二级系统文字" font="10031" size="24" r="161" g="158" b="158" a="255"/>
+<Text ID="new_zhanli" tip="战力，钱" font="10031" size="0" r="254" g="213" b="17" a="255" outline="2" olr="8" olg="8" olb="8" ola="153"/>
+<Text ID="new_zhanli2" tip="战力" font="10031" size="0" r="254" g="213" b="17" a="255"/>
+<Text ID="new_guojia" tip="王朝国家（隶）" font="10031" size="0" r="254" g="213" b="17" a="255"/>
+<Text ID="new_ts7" tip="分享弹窗，蓝色取消文字" font="10031" size="0" r="5" g="117" b="242" a="255"/>
+<Text ID="new_ts1" tip="普通提示文字" font="10031" size="0" r="0" g="154" b="221" a="255"/>
+<Text ID="new_ts2" tip="特殊提示文字（积极的）" font="10031" size="0" r="126" g="221" b="45" a="255"/>
+<Text ID="new_ts3" tip="特殊提示文字（强调、警示）" font="10031" size="0" r="220" g="125" b="0" a="255"/>
+<Text ID="new_ts4" tip="倒计时等" font="10031" size="0" r="255" g="6" b="0" a="255"/>
+<Text ID="new_ts5" tip="主城建筑未达成" font="10031" size="0" r="162" g="0" b="0" a="255"/>
+<Text ID="new_ts6" tip="祭祀提示文字" font="10031" size="0" r="220" g="125" b="0" a="255" outline="2" olr="0" olg="0" olb="0" ola="102"/>
+<Text ID="new_number" tip="进度及icon数字" font="10031" size="20" r="255" g="255" b="254" a="255" outline="2" olr="0" olg="0" olb="0" ola="102"/>
+<Text ID="new_number2" tip="进度及icon数字（未达成）" font="10031" size="20" r="221" g="62" b="45" a="255" outline="2" olr="0" olg="0" olb="0" ola="102"/>
+<Text ID="new_number3" tip="缩小进度条" font="10031" size="0" r="255" g="255" b="254" a="255" outline="2" olr="0" olg="0" olb="0" ola="102"/>
+<Text ID="new_number4" tip="icon数字（红）" font="10031" size="20" r="254" g="14" b="2" a="255" outline="2" olr="0" olg="0" olb="0" ola="102"/>
+<Text ID="new_xitong_1" tip="日常，国家" font="10031" size="0" r="105" g="234" b="42" a="255"/>
+<Text ID="new_xitong_2" tip="功勋，玩家" font="10031" size="0" r="43" g="228" b="255" a="255"/>
+<Text ID="new_xitong_3" tip="主线，系统" font="10031" size="0" r="255" g="241" b="0" a="255"/>
+<Text ID="new_talk" tip="聊天普通文字" font="10031" size="0" r="237" g="202" b="160" a="255"/>
+<Text ID="new_talk2" tip="聊天普通文字" font="10031" size="0" r="237" g="202" b="160" a="255" outline="1" olr="0" olg="0" olb="0" ola="178"/>
+<Text ID="new_talk_yipin" tip="一品" font="10031" size="0" r="43" g="228" b="255" a="255"/>
+<Text ID="new_talk_country" tip="国家" font="10031" size="0" r="113" g="255" b="43" a="255"/>
+<Text ID="new_talk_system" tip="系统" font="10031" size="0" r="255" g="241" b="0" a="255"/>
+<Text ID="new_touxiang_caozuo" tip="操作（幻影出击等）" font="10031" size="0" r="254" g="253" b="253" a="255" outline="2" olr="8" olg="8" olb="8" ola="153"/>
+<Text ID="new_touxiang_caozuo2" tip="操作（灰色）" font="10031" size="0" r="161" g="158" b="158" a="255" outline="2" olr="8" olg="8" olb="8" ola="153"/>
+<Text ID="new_touxiang_tishi" tip="操作提示（绿色）" font="10031" size="0" r="126" g="221" b="45" a="255" outline="2" olr="8" olg="8" olb="8" ola="153"/>
+<Text ID="new_jiaobiao" tip="角标旗帜" font="10021" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="255"/>
+<Text ID="new_zhandou_1" tip="属性减少" font="10031" size="0" r="255" g="73" b="43" a="255" outline="2" olr="0" olg="0" olb="0" ola="178"/>
+<Text ID="new_zhandou_2" tip="属性增加" font="10031" size="0" r="113" g="255" b="43" a="255" outline="2" olr="0" olg="0" olb="0" ola="178"/>
+<Text ID="new_zhandou_3" tip="小技能" font="10031" size="0" r="255" g="241" b="0" a="255" outline="2" olr="0" olg="0" olb="0" ola="178"/>
+<Text ID="new_zhandou_4" tip="战斗状态（混乱眩晕等）" font="10031" size="0" r="43" g="228" b="255" a="255" outline="2" olr="0" olg="0" olb="0" ola="178"/>
+<Text ID="new_chengchi_caozuo1" tip="世界城池操作（蓝色）" font="10031" size="0" r="43" g="228" b="255" a="255" outline="2" olr="0" olg="0" olb="0" ola="153"/>
+<Text ID="new_chengchi_caozuo2" tip="世界城池操作（红色）" font="10031" size="0" r="221" g="62" b="45" a="255" outline="2" olr="0" olg="0" olb="0" ola="153"/>
+<Text ID="new_chengchi_caozuo3" tip="世界城池操作（灰色）" font="10031" size="0" r="161" g="158" b="158" a="255" outline="2" olr="0" olg="0" olb="0" ola="153"/>
+<Text ID="new_chengchi_caozuo4" tip="世界城池操作（橙色）" font="10031" size="0" r="220" g="125" b="0" a="255" outline="2" olr="0" olg="0" olb="0" ola="153"/>
+<Text ID="new_shengji_weidadao" tip="我要升级未达成" font="10031" size="0" r="221" g="62" b="45" a="255" outline="2" olr="0" olg="0" olb="0" ola="153"/>
+<Text ID="new_liansha" tip="连杀数" font="10031" size="0" r="221" g="62" b="45" a="255" outline="2" olr="0" olg="0" olb="0" ola="153"/>
+<Text ID="new_chouka" tip="抽卡" font="10031" size="0" r="255" g="241" b="0" a="255"/>
+<Text ID="new_biaoti_4" tip="科技树标题" font="10021" size="0" r="1" g="188" b="247" a="255"/>
+<Text ID="new_biaoqian" tip="登陆标签" font="10021" size="0" r="255" g="255" b="254" a="255" outline="2" olr="0" olg="0" olb="0" ola="128"/>
+<Text ID="new_time" tip="战役倒计时" font="10031" size="80" r="255" g="255" b="255" a="255"/>
+<Text ID="new_guojia" tip="国家选项" font="10021" size="0" r="244" g="131" b="42" a="255" outline="1" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_jiaobiao_new" tip="新服" font="10031" size="18" r="220" g="125" b="0" a="255" outline="2" olr="0" olg="0" olb="0" ola="204"/>
+<Text ID="new_duilie" tip="战斗准备，队列" font="10031" size="24" r="44" g="39" b="0" a="255"/>
+<Text ID="new_xuanshang" tip="悬赏令（深色文字，牛皮纸底板）" font="10031" size="0" r="26" g="21" b="14" a="255"/>
+<Text ID="new_gaoshi" tip="悬赏令告示（深红色文字，牛皮纸底板）" font="10021" size="0" r="146" g="32" b="19" a="255"/>
+<Text ID="new_gaoshi2" tip="答题（深红色文字，牛皮纸底板）" font="10031" size="0" r="146" g="32" b="19" a="255"/>
+<Text ID="new_huodong_yueka1" tip="月卡（蓝色）" font="10031" size="0" r="181" g="238" b="252" a="255"/>
+<Text ID="new_huodong_yueka2" tip="月卡（黄色）" font="10031" size="0" r="252" g="236" b="181" a="255"/>
+<Text ID="new_huodong_yueka2_shuoming" tip="月卡说明" font="10031" size="0" r="255" g="241" b="0" a="255"/>
+<Text ID="new_huangcheng_tequan" tip="特权开启图标（蓝色隶变带描边）" font="10021" size="0" r="1" g="188" b="247" a="255" outline="2" olr="8" olg="8" olb="8" ola="153"/>
+<Text ID="new_jiaji" tip="世界操作夹击" font="10021" size="0" r="244" g="189" b="52" a="255"/>
+<Text ID="new_baowei" tip="世界操作包围" font="10021" size="0" r="244" g="66" b="52" a="255"/>
+<Text ID="new_guli" tip="未获得上榜奖励" font="10021" size="0" r="216" g="211" b="194" a="255" outline="1" olr="8" olg="8" olb="8" ola="153"/>
+<Text ID="new_daojishi" tip="战斗准备倒计时（隶变）" font="10021" size="0" r="248" g="5" b="5" a="255" outline="2" olr="0" olg="0" olb="0" ola="180" sdx="0" sdy="-4" sdr="0" sdg="0" sdb="0" sda="94"/>
+<Text ID="new_title_gua1" tip="卦台山（隶变蓝色）" font="10021" size="0" r="1" g="188" b="247" a="255" outline="2" olr="0" olg="0" olb="0" ola="153"/>
+<Text ID="new_title_gua2" tip="卦台山（隶变橙色）" font="10021" size="0" r="220" g="125" b="0" a="255" outline="2" olr="0" olg="0" olb="0" ola="153"/>
+<Text ID="new_qilinge" tip="英雄帖标题（隶变白色描边）" font="10021" size="0" r="255" g="255" b="255" a="255" outline="2" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_qilinge_title" tip="红色隶变加粗" font="10021" size="0" r="184" g="52" b="24" a="255" outline="1" olr="226" olg="48" olb="11" ola="127"/>
+<Text ID="new_tuzhang1" tip="图章（绿色）" font="10031" size="0" r="120" g="227" b="0" a="255" outline="2" olr="0" olg="0" olb="0" ola="165"/>
+<Text ID="new_tuzhang2" tip="图章（红色）" font="10031" size="0" r="236" g="0" b="0" a="255" outline="2" olr="0" olg="0" olb="0" ola="165"/>
+<Text ID="new_tuzhang3" tip="图章（灰色）" font="10031" size="0" r="115" g="115" b="115" a="255" outline="2" olr="0" olg="0" olb="0" ola="165"/>
+<Text ID="new_tuzhang4" tip="图章（黄色）" font="10031" size="0" r="234" g="198" b="0" a="255" outline="2" olr="0" olg="0" olb="0" ola="165"/>
+<Text ID="new_next" tip="下一城" font="10021" size="0" r="243" g="212" b="1" a="255" outline="2" olr="54" olg="34" olb="0" ola="255"/>
+<Text ID="new_lucky" tip="祭祀幸运" font="10021" size="0" r="255" g="255" b="255" a="255"/>
+<Text ID="new_luanshi" tip="乱世卷轴浅棕色文字" font="10031" size="0" r="105" g="63" b="35" a="255"/>
+<Text ID="new_kuafu_juanzhou" tip="绿色隶变带描边" font="10021" size="0" r="1" g="188" b="247" a="255" outline="2" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_bagua" tip="八卦" font="10021" size="0" r="114" g="114" b="115" a="255"/>
+<Text ID="new_tubiao" tip="地图标志（白色隶变）" font="10021" size="0" r="254" g="254" b="254" a="255"/>
+<Text ID="new_buzhen" tip="布阵 武将位置（白字蓝色描边）" font="10031" size="0" r="255" g="255" b="255" a="255" outline="2" olr="1" olg="188" olb="247" ola="150"/>
+
+<!--特殊-->
+<Text ID="new_special1" tip="恭喜获得等弹窗奖励文字" font="10021" size="0" r="255" g="255" b="255" a="255" outline="2" olr="0" olg="0" olb="0" ola="180" sdx="0" sdy="-4" sdr="0" sdg="0" sdb="0" sda="94" image="Data/Font/wenzi_jianbian_tanchuang.jpg"/>
+<Text ID="new_special_zj" tip="剧情章节" font="10031" size="0" r="255" g="255" b="255" a="255" outline="2" olr="0" olg="0" olb="0" ola="180" sdx="0" sdy="-4" sdr="0" sdg="0" sdb="0" sda="94" image="Data/Font/wenzi_jianbian_tanchuang.jpg"/>
+<Text ID="new_special_number" tip="战斗比分" font="10031" size="0" r="255" g="255" b="255" a="255" outline="2" olr="0" olg="0" olb="0" ola="180" sdx="0" sdy="-4" sdr="0" sdg="0" sdb="0" sda="94" image="Data/Font/wenzi_jianbian_tanchuang.jpg"/>
+<Text ID="new_shijie_specil" tip="对战" font="10021" size="60" r="255" g="255" b="255" a="255" outline="2" olr="0" olg="0" olb="0" ola="180" sdx="0" sdy="-4" sdr="0" sdg="0" sdb="0" sda="94" image="Data/Font/wenzi_jianbian_tanchuang.jpg"/>
+<Text ID="new_special2" tip="获得弹出文字" font="10032" size="0" r="255" g="255" b="255" a="255" outline="2" olr="145" olg="80" olb="14" ola="153" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_huodetanchu.jpg"/>
+<Text ID="new_special_tanchuang" tip="弹窗特殊文字" font="10032" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_huodetanchu.jpg"/>
+<Text ID="new_special4" tip="失败" font="10032" size="30" r="255" g="255" b="255" a="255" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_shibai.jpg"/>
+<Text ID="new_special3" tip="战力提升文字" font="10031" size="30" r="255" g="255" b="255" a="255" outline="1" olr="126" olg="15" olb="19" ola="255" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_zhanli.jpg"/>
+<Text ID="new_special_paihangxiajiang" tip="排行榜排名下降" font="10031" size="0" r="255" g="255" b="255" a="255" outline="1" olr="126" olg="15" olb="19" ola="255" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_zhanli.jpg"/>
+<Text ID="new_special_green" tip="获得弹出文字（绿色）" font="10032" size="30" r="255" g="255" b="255" a="255" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_lvse.jpg"/>
+<Text ID="new_btn" tip="按钮文字" font="10031" size="24" r="255" g="255" b="255" a="255" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="255"/>
+<Text ID="new_choukaming" tip="抽卡副名" font="10021" size="36" r="255" g="220" b="53" a="255" sdx="0" sdy="-4" sdr="157" sdg="81" sdb="25" sda="255"/>
+<Text ID="new_qiandao" tip="累计签到" font="10021" size="33" r="255" g="255" b="255" a="255" outline="2" olr="79" olg="9" olb="12" ola="153" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_huodetanchu.jpg"/>
+<Text ID="new_jinglian" tip="装备精炼文字" font="10032" size="0" r="255" g="255" b="255" a="255" outline="2" olr="0" olg="0" olb="0" ola="180" image="Data/Font/wenzi_jianbian_jinglian.jpg"/>
+<Text ID="new_jinglian2" tip="饰品x阶" font="10032" size="0" r="255" g="255" b="255" a="255" outline="2" olr="0" olg="0" olb="0" ola="180" image="Data/Font/wenzi_jianbian_jinglian.jpg"/>
+<Text ID="new_special_hd" tip="活动字体" font="10032" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_huodetanchu.jpg"/>
+<Text ID="new_special_hd2" tip="活动字体（蓝色）" font="10032" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_huodong_hd.jpg"/>
+<Text ID="new_special_liansha" tip="攻城战连杀" font="10021" size="0" r="255" g="255" b="255" a="255" outline="3" olr="0" olg="0" olb="0" ola="255" image="Data/Font/wenzi_jianbian_liansha.jpg"/>
+<Text ID="new_special_hd_tongyong" tip="通用活动字体1" font="10031" size="0" r="255" g="255" b="255" a="255" outline="2" olr="145" olg="80" olb="14" ola="153" image="Data/Font/wenzi_jianbian_huodong_shuoming.jpg"/>
+<Text ID="new_special_hd_tongyong_li" tip="通用活动字体（隶）" font="10021" size="0" r="255" g="255" b="255" a="255" outline="2" olr="145" olg="80" olb="14" ola="153" image="Data/Font/wenzi_jianbian_huodong_shuoming.jpg"/>
+<Text ID="new_guojia_dengji" tip="国家升级提示" font="10032" size="0" r="255" g="255" b="255" a="255" outline="2" olr="0" olg="0" olb="0" ola="180" image="Data/Font/wenzi_jianbian_jinglian.jpg"/>
+<Text ID="new_special_gonggao" tip="公告标题" font="10021" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_huodetanchu.jpg"/>
+<Text ID="new_special_gongchengzhan" tip="攻城战" font="10021" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_huodetanchu.jpg"/>
+<Text ID="new_huodongyeqian" tip="活动页签" font="10031" size="0" r="255" g="255" b="255" a="255" outline="2" olr="58" olg="58" olb="58" ola="178" sdx="0" sdy="-4" sdr="0" sdg="0" sdb="0" sda="94" image="Data/Font/wenzi_jianbian_huodong_yeqian.jpg"/>
+<Text ID="new_special_vip" tip="VIP小标题" font="10032" size="0" r="255" g="255" b="255" a="255" outline="2" olr="145" olg="80" olb="14" ola="153" image="Data/Font/wenzi_jianbian_huodetanchu.jpg"/>
+<Text ID="new_special_jingcai" tip="跨服竞猜" font="10022" size="0" r="255" g="255" b="255" a="255" outline="2" olr="0" olg="0" olb="0" ola="180"/>
+<Text ID="new_shandian_lv" tip="闪电战 守" font="10021" size="0" r="255" g="255" b="255" a="255" outline="2" olr="5" olg="54" olb="0" ola="255" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_shou.jpg"/>
+<Text ID="new_shandian_hong" tip="闪电战 攻" font="10021" size="0" r="255" g="255" b="255" a="255" outline="2" olr="91" olg="0" olb="0" ola="255" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_gong.jpg"/>
+<Text ID="new_special_sheng" tip="国家任务 胜" font="10032" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="0" sdr="0" sdg="0" sdb="0" sda="50" image="Data/Font/wenzi_jianbian_huodetanchu.jpg"/>
+<Text ID="new_special_fu" tip="国家任务 负" font="10032" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="0" sdr="0" sdg="0" sdb="0" sda="50" image="Data/Font/wenzi_jianbian_fu.jpg"/>
+<Text ID="new_special_weizhi" tip="国家任务 未知" font="10032" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="0" sdr="0" sdg="0" sdb="0" sda="50" image="Data/Font/wenzi_jianbian_wen.jpg"/>
+<Text ID="new_special_zongshanghai" tip="战斗总伤害" font="10021" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="0" sdr="63" sdg="1" sdb="1" sda="153" image="Data/Font/wenzi_jianbian_zhandou_zongshanghai.jpg"/>
+<Text ID="new_special_baoji" tip="战斗暴击" font="10021" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="0" sdr="34" sdg="13" sdb="0" sda="153" image="Data/Font/wenzi_jianbian_zhandou_baoji.jpg"/>
+<Text ID="new_special_jisi" tip="祭祀" font="10032" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="0" sdr="35" sdg="33" sdb="43" sda="178" image="Data/Font/wenzi_jianbian_jisi.jpg"/>
+<Text ID="new_special_hongjiang" tip="红将" font="10031" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="0" sdr="0" sdg="0" sdb="0" sda="255" image="Data/Font/wenzi_jianbian_hongjiang.jpg"/>
+<Text ID="wenzi_zhandou1" tip="强攻" font="10031" size="0" r="255" g="255" b="255" a="255" outline="2" olr="71" olg="20" olb="0" ola="255" sdx="0" sdy="0" sdr="0" sdg="0" sdb="0" sda="255" image="Data/Font/wenzi_jianbian_zhandou1.jpg"/>
+<Text ID="wenzi_zhandou2" tip="攻击（绿）" font="10031" size="0" r="255" g="255" b="255" a="255" outline="2" olr="3" olg="71" olb="0" ola="255" sdx="0" sdy="0" sdr="0" sdg="0" sdb="0" sda="255" image="Data/Font/wenzi_jianbian_zhandou2.jpg"/>
+<Text ID="wenzi_zhandou3" tip="防御" font="10031" size="0" r="255" g="255" b="255" a="255" outline="2" olr="0" olg="13" olb="71" ola="255" sdx="0" sdy="0" sdr="0" sdg="0" sdb="0" sda="255" image="Data/Font/wenzi_jianbian_zhandou3.jpg"/>
+<Text ID="wenzi_zhandou4" tip="连击" font="10031" size="0" r="255" g="255" b="255" a="255" outline="2" olr="64" olg="42" olb="5" ola="255" sdx="0" sdy="0" sdr="0" sdg="0" sdb="0" sda="255" image="Data/Font/wenzi_jianbian_zhandou4.jpg"/>
+<Text ID="new_special_chenghao1" tip="擂台冠军" font="10032" size="0" r="255" g="255" b="255" a="255" outline="2" olr="104" olg="48" olb="2" ola="180" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_huodong_shuoming.jpg"/>
+<Text ID="new_special_chenghao2" tip="擂台四强" font="10032" size="0" r="255" g="255" b="255" a="255" outline="2" olr="104" olg="48" olb="2" ola="180" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_leitai_siqiang.jpg"/>
+<Text ID="new_special_chenghao3" tip="擂台亚军" font="10032" size="0" r="255" g="255" b="255" a="255" outline="2" olr="104" olg="48" olb="2" ola="180" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_huodong_hd.jpg"/>
+<Text ID="new_special_jinjiang" tip="卡牌金将" font="10031" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="0" sdr="0" sdg="0" sdb="0" sda="50" image="Data/Font/wenzi_jianbian_jinjiang.jpg"/>
+<Text ID="new_special_hui" tip="灰色" font="10021" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="-3" sdr="0" sdg="0" sdb="0" sda="240" image="Data/Font/wenzi_jianbian_shibai.jpg"/>
+<Text ID="new_special_jin" tip="金色" font="10021" size="0" r="255" g="255" b="255" a="255" outline="2" olr="0" olg="0" olb="0" ola="180" image="Data/Font/wenzi_jianbian_jinglian.jpg"/>
+<Text ID="new_special_bai" tip="白色" font="10021" size="0" r="255" g="255" b="255" a="255" sdx="0" sdy="0" sdr="0" sdg="0" sdb="0" sda="50" image="Data/Font/wenzi_jianbian_fu.jpg"/>
+
+
+<!--祭祀-->
+<Text ID="new_jisi_orange1" tip="祭祀框文字橙选中" font="10021" size="44" r="255" g="190" b="10" a="255"/>
+<Text ID="new_jisi_orange2" tip="祭祀框文字橙未选中" font="10021" size="44" r="180" g="130" b="60" a="255"/>
+<Text ID="new_jisi_green1" tip="祭祀框文字绿选中" font="10021" size="44" r="120" g="240" b="30" a="255"/>
+<Text ID="new_jisi_green2" tip="祭祀框文字绿未选中" font="10021" size="44" r="130" g="170" b="90" a="255"/>
+<Text ID="new_jisi_purple1" tip="祭祀框文字紫选中" font="10021" size="44" r="220" g="80" b="255" a="255"/>
+<Text ID="new_jisi_purple2" tip="祭祀框文字紫未选中" font="10021" size="44" r="130" g="100" b="130" a="255"/>
+<Text ID="new_jisi_blue1" tip="祭祀框文字蓝选中" font="10021" size="44" r="60" g="190" b="255" a="255"/>
+<Text ID="new_jisi_blue2" tip="祭祀框文字蓝未选中" font="10021" size="44" r="80" g="155" b="170" a="255"/>
+<Text ID="new_jisi_red1" tip="祭祀框文字红选中" font="10021" size="44" r="255" g="20" b="10" a="255"/>
+<Text ID="new_jisi_red2" tip="祭祀框文字红未选中" font="10021" size="44" r="180" g="77" b="60" a="255"/>
+<Text ID="new_jisi_lanlv1" tip="祭祀框文字蓝绿选中" font="10021" size="44" r="60" g="255" b="221" a="255"/>
+<Text ID="new_jisi_lanlv2" tip="祭祀框文字蓝绿未选中" font="10021" size="44" r="80" g="170" b="148" a="255"/>
+
+<!--国家-->
+<Text ID="new_renwu_guojia" tip="国家任务" font="10021" size="0" r="255" g="255" b="255" a="255" outline="2" olr="79" olg="9" olb="12" ola="153"/>
+<Text ID="new_wei" tip="魏国" font="10031" size="0" r="45" g="103" b="228" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_wu" tip="吴国" font="10031" size="0" r="41" g="227" b="55" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_shu" tip="蜀国" font="10031" size="0" r="217" g="38" b="9" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_man" tip="蛮族" font="10031" size="0" r="131" g="76" b="193" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_qun" tip="群雄" font="10031" size="0" r="156" g="211" b="238" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_huangjin" tip="黄巾军" font="10031" size="0" r="225" g="174" b="48" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_han" tip="汉" font="10031" size="0" r="225" g="174" b="48" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_zheng" tip="远征军" font="10031" size="0" r="225" g="174" b="48" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_wei2" tip="魏国2" font="10021" size="0" r="45" g="103" b="228" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_wu2" tip="吴国2" font="10021" size="0" r="41" g="227" b="55" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_shu2" tip="蜀国2" font="10021" size="0" r="217" g="38" b="9" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_man2" tip="蛮族2" font="10021" size="0" r="131" g="76" b="193" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_qun2" tip="群雄2" font="10021" size="0" r="156" g="211" b="238" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_huangjin2" tip="黄巾军2" font="10021" size="0" r="225" g="174" b="48" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_han2" tip="汉2" font="10021" size="0" r="225" g="174" b="48" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_zheng2" tip="远征军2" font="10021" size="0" r="225" g="174" b="48" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_renwu_guojia" tip="国家任务" font="10021" size="0" r="255" g="255" b="255" a="255" outline="2" olr="79" olg="9" olb="12" ola="153"/>
+<Text ID="new_wei3" tip="魏国(描边)" font="10031" size="0" r="45" g="103" b="228" a="255" outline="2" olr="8" olg="8" olb="8" ola="153"/>
+<Text ID="new_wu3" tip="吴国(描边)" font="10031" size="0" r="41" g="227" b="55" a="255" outline="2" olr="8" olg="8" olb="8" ola="153"/>
+<Text ID="new_shu3" tip="蜀国(描边)" font="10031" size="0" r="217" g="38" b="9" a="255" outline="2" olr="8" olg="8" olb="8" ola="153"/>
+<Text ID="new_man3" tip="蛮族(描边)" font="10031" size="0" r="131" g="76" b="193" a="255" outline="2" olr="8" olg="8" olb="8" ola="153"/>
+<Text ID="new_qun3" tip="群雄(描边)" font="10031" size="0" r="156" g="211" b="238" a="255" outline="2" olr="8" olg="8" olb="8" ola="153"/>
+<Text ID="new_huangjin3" tip="黄巾军(描边)" font="10031" size="0" r="225" g="174" b="48" a="255" outline="2" olr="8" olg="8" olb="8" ola="153"/>
+<Text ID="new_han3" tip="汉(描边)" font="10031" size="0" r="225" g="174" b="48" a="255" outline="2" olr="8" olg="8" olb="8" ola="153"/>
+<Text ID="new_zheng3" tip="远征军(描边)" font="10031" size="0" r="225" g="174" b="48" a="255" outline="2" olr="8" olg="8" olb="8" ola="153"/>
+<Text ID="new_wei4" tip="魏国2(描边)" font="10021" size="0" r="45" g="103" b="228" a="255" outline="2" olr="0" olg="0" olb="0" ola="180"/>
+<Text ID="new_wu4" tip="吴国2(描边)" font="10021" size="0" r="41" g="227" b="55" a="255" outline="2" olr="0" olg="0" olb="0" ola="180"/>
+<Text ID="new_shu4" tip="蜀国2(描边)" font="10021" size="0" r="217" g="38" b="9" a="255" outline="2" olr="0" olg="0" olb="0" ola="180"/>
+<Text ID="new_man4" tip="蛮族2(描边)" font="10021" size="0" r="131" g="76" b="193" a="255" outline="2" olr="0" olg="0" olb="0" ola="180"/>
+<Text ID="new_qun4" tip="群雄2(描边)" font="10021" size="0" r="156" g="211" b="238" a="255" outline="2" olr="0" olg="0" olb="0" ola="180"/>
+<Text ID="new_huangjin4" tip="黄巾军2(描边)" font="10021" size="0" r="225" g="174" b="48" a="255" outline="2" olr="0" olg="0" olb="0" ola="180"/>
+<Text ID="new_zheng4" tip="远征军2(描边)" font="10021" size="0" r="225" g="174" b="48" a="255" outline="2" olr="0" olg="0" olb="0" ola="180"/>
+
+<!--品质-->
+<Text ID="new_chenghao_1" tip="称号（绿）" font="10031" size="0" r="146" g="255" b="73" a="255" outline="2" olr="0" olg="63" olb="39" ola="204"/>
+<Text ID="new_chenghao_2" tip="称号（蓝）" font="10031" size="0" r="118" g="240" b="255" a="255" outline="2" olr="2" olg="34" olb="104" ola="204"/>
+<Text ID="new_chenghao_3" tip="称号（紫）" font="10031" size="0" r="121" g="255" b="255" a="255" outline="2" olr="57" olg="2" olb="104" ola="204"/>
+<Text ID="new_chenghao_4" tip="称号（橙）" font="10031" size="0" r="255" g="222" b="91" a="255" outline="2" olr="104" olg="48" olb="2" ola="204"/>
+<Text ID="new_chenghao_5" tip="称号（红）" font="10031" size="0" r="255" g="141" b="141" a="255" outline="2" olr="104" olg="2" olb="2" ola="204"/>
+<Text ID="new_white" tip="白色品质" font="10022" size="0" r="202" g="205" b="205" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_green" tip="绿色品质" font="10022" size="0" r="83" g="177" b="1" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_blue" tip="蓝色品质" font="10022" size="0" r="0" g="154" b="221" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_purple" tip="紫色品质" font="10022" size="0" r="255" g="68" b="227" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_orange" tip="橙色品质" font="10022" size="0" r="243" g="141" b="10" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_red" tip="红色品质" font="10022" size="0" r="243" g="29" b="7" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_golden" tip="金色品质" font="10022" size="0" r="253" g="230" b="72" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_platinum" tip="暗金品质" font="10022" size="0" r="212" g="135" b="0" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_shenjiang" tip="绿魔品质" font="10022" size="0" r="3" g="247" b="210" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_navy" tip="兵力宝石蓝色" font="10022" size="0" r="45" g="137" b="119" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_pink" tip="暴击宝石红色" font="10022" size="0" r="255" g="116" b="214" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_cyan" tip="暴击宝石红色" font="10022" size="0" r="163" g="227" b="48" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_reduceD" tip="免伤宝石" font="10022" size="0" r="255" g="224" b="59" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_att" tip="攻击%宝石" font="10022" size="0" r="190" g="158" b="230" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_white2" tip="白色品质（描边）" font="10022" size="0" r="202" g="205" b="205" a="255" outline="1" olr="0" olg="0" olb="0" ola="178"/>
+<Text ID="new_green2" tip="绿色品质（描边）" font="10022" size="0" r="83" g="177" b="1" a="255" outline="1" olr="0" olg="0" olb="0" ola="178"/>
+<Text ID="new_blue2" tip="蓝色品质（描边）" font="10022" size="0" r="0" g="154" b="221" a="255" outline="1" olr="0" olg="0" olb="0" ola="178"/>
+<Text ID="new_purple2" tip="紫色品质（描边）" font="10022" size="0" r="255" g="68" b="227" a="255" outline="1" olr="0" olg="0" olb="0" ola="178"/>
+<Text ID="new_orange2" tip="橙色品质（描边）" font="10022" size="0" r="243" g="141" b="10" a="255" outline="1" olr="0" olg="0" olb="0" ola="178"/>
+<Text ID="new_red2" tip="红色品质（描边）" font="10022" size="0" r="243" g="29" b="7" a="255" outline="1" olr="0" olg="0" olb="0" ola="178"/>
+<Text ID="new_golden2" tip="金色品质（描边）" font="10022" size="0" r="253" g="230" b="72" a="255" outline="1" olr="0" olg="0" olb="0" ola="178"/>
+<Text ID="new_platinum2" tip="暗金品质（描边）" font="10022" size="0" r="212" g="135" b="0" a="255" outline="1" olr="0" olg="0" olb="0" ola="178"/>
+<Text ID="new_shenjiang2" tip="绿魔品质（描边）" font="10022" size="0" r="3" g="247" b="210" a="255" outline="1" olr="0" olg="0" olb="0" ola="178"/>
+<Text ID="new_navy2" tip="兵力宝石蓝色" font="10022" size="0" r="45" g="137" b="119" a="255" outline="1" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_pink2" tip="暴击宝石红色" font="10022" size="0" r="255" g="116" b="214" a="255" outline="1" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_cyan2" tip="暴击宝石红色" font="10022" size="0" r="163" g="227" b="48" a="255" outline="1" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_reduceD2" tip="免伤宝石" font="10022" size="0" r="255" g="224" b="59" a="255" outline="1" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_att2" tip="攻击%宝石" font="10022" size="0" r="190" g="158" b="230" a="255" outline="1" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_white_zhandou" tip="白色品质（隶，描边）" font="10021" size="0" r="202" g="205" b="205" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_green_zhandou" tip="绿色品质（隶，描边）" font="10021" size="0" r="83" g="177" b="1" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_blue_zhandou" tip="蓝色品质（隶，描边）" font="10021" size="0" r="0" g="154" b="221" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_purple_zhandou" tip="紫色品质（隶，描边）" font="10021" size="0" r="255" g="68" b="227" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_orange_zhandou" tip="橙色品质（隶，描边）" font="10021" size="0" r="243" g="141" b="10" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_red_zhandou" tip="红色品质（隶，描边）" font="10021" size="0" r="243" g="29" b="7" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_golden_zhandou" tip="金色品质（隶，描边）" font="10021" size="0" r="253" g="230" b="72" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_platinum_zhandou" tip="暗金品质（隶，描边）" font="10021" size="0" r="212" g="135" b="0" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_shenjiang_zhandou" tip="绿魔品质（隶，描边）" font="10021" size="0" r="3" g="247" b="210" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+
+<!--战斗数字-->
+<Text ID="new_zhandou_xishou" tip="吸收" font="10031" size="0" r="27" g="182" b="75" a="255" outline="2" olr="8" olg="56" olb="23" ola="178"/>
+<Text ID="new_zhandou_shanghai" tip="附加伤害" font="10031" size="0" r="176" g="69" b="211" a="255" outline="2" olr="29" olg="7" olb="36" ola="178"/>
+<Text ID="new_zhandou_mianshang" tip="免伤" font="10031" size="0" r="44" g="173" b="192" a="255" outline="2" olr="7" olg="38" olb="42" ola="178"/>
+<Text ID="new_zhandou_shuxing1" tip="属性增加" font="10031" size="0" r="155" g="254" b="107" a="255" outline="2" olr="21" olg="50" olb="7" ola="178"/>
+<Text ID="new_zhandou_shuxing2" tip="属性减少" font="10031" size="0" r="253" g="123" b="102" a="255" outline="2" olr="51" olg="14" olb="8" ola="178"/>
+
+<!--金戈铁马-->
+<Text ID="new_jingetiema_mbcc" tip="目标城池 蓝色" font="10031" size="24" r="1" g="188" b="247" a="255"/>
+<Text ID="new_jingetiema_jgtm" tip="金戈铁马 蓝色" font="10021" size="40" r="1" g="188" b="247" a="255"/>
+<Text ID="new_jingetiema_numbai" tip="数字 白色" font="10022" size="24" r="254" g="253" b="253" a="255"/>
+<Text ID="new_jingetiema_numhuibai" tip="数字 灰白色" font="10022" size="24" r="161" g="158" b="158" a="255"/>
+<Text ID="new_jingetiema_numhong" tip="数字 红色" font="10022" size="24" r="255" g="6" b="0" a="255"/>
+<Text ID="new_jingetiema_numhuang" tip="黄色" font="10022" size="24" r="220" g="125" b="0" a="255"/>
+<Text ID="new_jingetiema_zhandould" tip="黄色（隶，描边）" font="10021" size="0" r="237" g="178" b="59" a="255" outline="0" olr="0" olg="0" olb="0" ola="255"/>
+<Text ID="new_jingetiema_shibai" tip="失败（灰色）" font="10031" size="0" r="97" g="97" b="97" a="255" outline="2" olr="0" olg="0" olb="0" ola="165"/>
+
+
+
+
+

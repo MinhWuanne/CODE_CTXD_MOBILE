@@ -1,0 +1,20 @@
+<TextureAtlas name="yanhua" imagePath="yanhua_t.png">
+ <SubTexture name="assets/hua/002.png" x="491" y="788" width="186" height="189"/>
+ <SubTexture name="assets/hua/003.png" x="729" y="0" width="276" height="279"/>
+ <SubTexture name="assets/hua/004.png" x="0" y="0" width="363" height="366"/>
+ <SubTexture name="assets/hua/005.png" x="365" y="0" width="362" height="367"/>
+ <SubTexture name="assets/hua/006.png" x="0" y="801" width="179" height="188"/>
+ <SubTexture name="assets/hua/007.png" x="506" y="584" width="196" height="202"/>
+ <SubTexture name="assets/hua/008.png" x="506" y="369" width="211" height="213"/>
+ <SubTexture name="assets/hua/009.png" x="248" y="798" width="223" height="222"/>
+ <SubTexture name="assets/hua/010.png" x="719" y="497" width="233" height="228"/>
+ <SubTexture name="assets/hua/011.png" x="248" y="586" width="241" height="210"/>
+ <SubTexture name="assets/hua/012.png" x="0" y="586" width="246" height="213"/>
+ <SubTexture name="assets/hua/013.png" x="254" y="369" width="250" height="215"/>
+ <SubTexture name="assets/hua/014.png" x="0" y="368" width="252" height="216"/>
+ <SubTexture name="assets/hua/015.png" x="729" y="281" width="254" height="214"/>
+ <SubTexture name="assets/hua/016.png" x="704" y="727" width="255" height="191"/>
+ <SubTexture name="assets/hua/017.png" x="679" y="920" width="255" height="158"/>
+ <SubTexture name="assets/hua/018.png" x="0" y="1022" width="256" height="149"/>
+ <SubTexture name="assets/hua/019.png" x="473" y="979" width="170" height="92"/>
+</TextureAtlas>

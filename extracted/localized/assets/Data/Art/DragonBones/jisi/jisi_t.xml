@@ -1,0 +1,15 @@
+<TextureAtlas name="jisi" imagePath="jisi_t.png">
+ <SubTexture name="assets/baozha/001.png" x="410" y="1346" width="422" height="394"/>
+ <SubTexture name="assets/baozha/003.png" x="0" y="948" width="408" height="429"/>
+ <SubTexture name="assets/baozha/005.png" x="1381" y="922" width="442" height="462"/>
+ <SubTexture name="assets/baozha/007.png" x="0" y="474" width="454" height="472"/>
+ <SubTexture name="assets/baozha/009.png" x="456" y="486" width="452" height="464"/>
+ <SubTexture name="assets/baozha/011.png" x="1396" y="0" width="455" height="474"/>
+ <SubTexture name="assets/baozha/013.png" x="467" y="0" width="452" height="484"/>
+ <SubTexture name="assets/baozha/015.png" x="921" y="462" width="458" height="470"/>
+ <SubTexture name="assets/baozha/017.png" x="0" y="0" width="465" height="472"/>
+ <SubTexture name="assets/baozha/019.png" x="921" y="0" width="473" height="460"/>
+ <SubTexture name="assets/baozha/021.png" x="1381" y="476" width="478" height="444"/>
+ <SubTexture name="assets/baozha/023.png" x="910" y="934" width="467" height="427"/>
+ <SubTexture name="assets/baozha/025.png" x="410" y="952" width="426" height="392"/>
+</TextureAtlas>

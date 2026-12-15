@@ -1,0 +1,7 @@
+<TextureAtlas name="line" imagePath="line_t.png">
+ <SubTexture name="line_00019.png 复制 3" x="652" y="752" width="650" height="750"/>
+ <SubTexture name="line_00020.png 复制 3" x="1304" y="0" width="650" height="750"/>
+ <SubTexture name="line_00021.png 复制 2" x="0" y="752" width="650" height="750"/>
+ <SubTexture name="line_00022.png 复制 2" x="652" y="0" width="650" height="750"/>
+ <SubTexture name="line_00023.png 复制 2" x="0" y="0" width="650" height="750"/>
+</TextureAtlas>

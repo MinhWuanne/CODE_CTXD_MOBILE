@@ -1,0 +1,5 @@
+<TextureAtlas name="xushujianfla" imagePath="xushujianfla_t.png">
+ <SubTexture name="jian_00000.png" x="39" y="0" width="33" height="130"/>
+ <SubTexture name="chense.png" x="0" y="0" width="37" height="130"/>
+ <SubTexture name="zise.png" x="74" y="0" width="33" height="130"/>
+</TextureAtlas>

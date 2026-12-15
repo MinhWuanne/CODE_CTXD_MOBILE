@@ -1,0 +1,781 @@
+<dragonBones name="huojianhongji1" frameRate="30" version="2.3">
+ <armature name="export/bao_fa1">
+  <bone name="图层 2">
+   <transform x="5.07" y="-31.88" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015"/>
+  </bone>
+  <bone name="图层 3">
+   <transform x="6.05" y="-40.66" skX="-63.72" skY="-63.72" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 5">
+   <transform x="32.92" y="-28.14" skX="-57.74" skY="-57.73" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 6">
+   <transform x="34.58" y="-24.86" skX="-62.69" skY="-62.68" scX="0.999985" scY="1"/>
+  </bone>
+  <bone name="图层 7">
+   <transform x="34.91" y="-48.56" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015"/>
+  </bone>
+  <bone name="图层 1">
+   <transform x="-37.05" y="3.58" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 2" parent="图层 2" z="0">
+    <display name="assets/jian/001.png" type="image">
+     <transform x="-64.03" y="-15.92" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/003.png" type="image">
+     <transform x="-197.27" y="-19.17" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/005.png" type="image">
+     <transform x="-308.42" y="-21.12" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/007.png" type="image">
+     <transform x="-324.35" y="-22.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/009.png" type="image">
+     <transform x="-324.03" y="-23.72" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/011.png" type="image">
+     <transform x="-322.07" y="-23.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/013.png" type="image">
+     <transform x="-323.7" y="-23.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/015.png" type="image">
+     <transform x="-322.07" y="-24.37" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/017.png" type="image">
+     <transform x="-324.03" y="-24.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/019.png" type="image">
+     <transform x="-316.23" y="-21.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/021.png" type="image">
+     <transform x="-315.25" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/023.png" type="image">
+     <transform x="-318.17" y="-21.77" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/025.png" type="image">
+     <transform x="-311.67" y="-21.77" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/027.png" type="image">
+     <transform x="-311.67" y="-22.42" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/029.png" type="image">
+     <transform x="-311.67" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/031.png" type="image">
+     <transform x="-309.4" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/033.png" type="image">
+     <transform x="-304.53" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/035.png" type="image">
+     <transform x="-299.98" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/037.png" type="image">
+     <transform x="-298.67" y="-20.48" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+   <slot name="图层 3" parent="图层 3" z="1">
+    <display name="assets/jian/001.png" type="image">
+     <transform x="-64.03" y="-15.92" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/003.png" type="image">
+     <transform x="-197.27" y="-19.17" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/005.png" type="image">
+     <transform x="-308.42" y="-21.12" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/007.png" type="image">
+     <transform x="-324.35" y="-22.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/009.png" type="image">
+     <transform x="-324.03" y="-23.72" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/011.png" type="image">
+     <transform x="-322.07" y="-23.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/013.png" type="image">
+     <transform x="-323.7" y="-23.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/015.png" type="image">
+     <transform x="-322.07" y="-24.37" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/017.png" type="image">
+     <transform x="-324.03" y="-24.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/019.png" type="image">
+     <transform x="-316.23" y="-21.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/021.png" type="image">
+     <transform x="-315.25" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/023.png" type="image">
+     <transform x="-318.17" y="-21.77" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/025.png" type="image">
+     <transform x="-311.67" y="-21.77" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/027.png" type="image">
+     <transform x="-311.67" y="-22.42" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/029.png" type="image">
+     <transform x="-311.67" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/031.png" type="image">
+     <transform x="-309.4" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/033.png" type="image">
+     <transform x="-304.53" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/035.png" type="image">
+     <transform x="-299.98" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/037.png" type="image">
+     <transform x="-298.67" y="-20.48" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+   <slot name="图层 5" parent="图层 5" z="2">
+    <display name="assets/jian/001.png" type="image">
+     <transform x="-64.03" y="-15.92" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/003.png" type="image">
+     <transform x="-197.27" y="-19.17" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/005.png" type="image">
+     <transform x="-308.42" y="-21.12" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/007.png" type="image">
+     <transform x="-324.35" y="-22.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/009.png" type="image">
+     <transform x="-324.03" y="-23.72" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/011.png" type="image">
+     <transform x="-322.07" y="-23.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/013.png" type="image">
+     <transform x="-323.7" y="-23.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/015.png" type="image">
+     <transform x="-322.07" y="-24.37" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/017.png" type="image">
+     <transform x="-324.03" y="-24.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/019.png" type="image">
+     <transform x="-316.23" y="-21.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/021.png" type="image">
+     <transform x="-315.25" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/023.png" type="image">
+     <transform x="-318.17" y="-21.77" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/025.png" type="image">
+     <transform x="-311.67" y="-21.77" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/027.png" type="image">
+     <transform x="-311.67" y="-22.42" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/029.png" type="image">
+     <transform x="-311.67" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/031.png" type="image">
+     <transform x="-309.4" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/033.png" type="image">
+     <transform x="-304.53" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/035.png" type="image">
+     <transform x="-299.98" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/037.png" type="image">
+     <transform x="-298.67" y="-20.48" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+   <slot name="图层 6" parent="图层 6" z="3">
+    <display name="assets/jian/001.png" type="image">
+     <transform x="-64.03" y="-15.92" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/003.png" type="image">
+     <transform x="-197.27" y="-19.17" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/005.png" type="image">
+     <transform x="-308.42" y="-21.12" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/007.png" type="image">
+     <transform x="-324.35" y="-22.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/009.png" type="image">
+     <transform x="-324.03" y="-23.72" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/011.png" type="image">
+     <transform x="-322.07" y="-23.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/013.png" type="image">
+     <transform x="-323.7" y="-23.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/015.png" type="image">
+     <transform x="-322.07" y="-24.37" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/017.png" type="image">
+     <transform x="-324.03" y="-24.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/019.png" type="image">
+     <transform x="-316.23" y="-21.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/021.png" type="image">
+     <transform x="-315.25" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/023.png" type="image">
+     <transform x="-318.17" y="-21.77" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/025.png" type="image">
+     <transform x="-311.67" y="-21.77" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/027.png" type="image">
+     <transform x="-311.67" y="-22.42" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/029.png" type="image">
+     <transform x="-311.67" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/031.png" type="image">
+     <transform x="-309.4" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/033.png" type="image">
+     <transform x="-304.53" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/035.png" type="image">
+     <transform x="-299.98" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/037.png" type="image">
+     <transform x="-298.67" y="-20.48" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+   <slot name="图层 7" parent="图层 7" z="4">
+    <display name="assets/jian/001.png" type="image">
+     <transform x="-64.03" y="-15.92" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/003.png" type="image">
+     <transform x="-197.27" y="-19.17" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/005.png" type="image">
+     <transform x="-308.42" y="-21.12" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/007.png" type="image">
+     <transform x="-324.35" y="-22.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/009.png" type="image">
+     <transform x="-324.03" y="-23.72" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/011.png" type="image">
+     <transform x="-322.07" y="-23.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/013.png" type="image">
+     <transform x="-323.7" y="-23.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/015.png" type="image">
+     <transform x="-322.07" y="-24.37" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/017.png" type="image">
+     <transform x="-324.03" y="-24.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/019.png" type="image">
+     <transform x="-316.23" y="-21.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/021.png" type="image">
+     <transform x="-315.25" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/023.png" type="image">
+     <transform x="-318.17" y="-21.77" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/025.png" type="image">
+     <transform x="-311.67" y="-21.77" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/027.png" type="image">
+     <transform x="-311.67" y="-22.42" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/029.png" type="image">
+     <transform x="-311.67" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/031.png" type="image">
+     <transform x="-309.4" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/033.png" type="image">
+     <transform x="-304.53" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/035.png" type="image">
+     <transform x="-299.98" y="-20.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/jian/037.png" type="image">
+     <transform x="-298.67" y="-20.48" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+   <slot name="图层 1" parent="图层 1" z="5">
+    <display name="assets/bao_fa1/005.png" type="image">
+     <transform x="-61.75" y="-53.62" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/008.png" type="image">
+     <transform x="-151.45" y="-82.22" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/011.png" type="image">
+     <transform x="-175.17" y="-175.17" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/014.png" type="image">
+     <transform x="-176.8" y="-176.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/017.png" type="image">
+     <transform x="-176.47" y="-176.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/020.png" type="image">
+     <transform x="-193.7" y="-177.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/023.png" type="image">
+     <transform x="-183.3" y="-176.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/026.png" type="image">
+     <transform x="-176.47" y="-176.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/029.png" type="image">
+     <transform x="-177.12" y="-177.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/032.png" type="image">
+     <transform x="-176.8" y="-176.8" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/035.png" type="image">
+     <transform x="-176.47" y="-176.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/038.png" type="image">
+     <transform x="-177.12" y="-177.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/041.png" type="image">
+     <transform x="-179.4" y="-182.97" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/043.png" type="image">
+     <transform x="-179.07" y="-182.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/046.png" type="image">
+     <transform x="-178.75" y="-182.32" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/049.png" type="image">
+     <transform x="-178.42" y="-182" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/052.png" type="image">
+     <transform x="-177.77" y="-181.35" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/055.png" type="image">
+     <transform x="-177.45" y="-180.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/057.png" type="image">
+     <transform x="-176.8" y="-178.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/059.png" type="image">
+     <transform x="-176.15" y="-177.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/061.png" type="image">
+     <transform x="-175.17" y="-175.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/063.png" type="image">
+     <transform x="-173.22" y="-172.9" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/065.png" type="image">
+     <transform x="-169.32" y="-169.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/067.png" type="image">
+     <transform x="-162.5" y="-162.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/bao_fa1/069.png" type="image">
+     <transform x="-140.08" y="-139.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="bao_fa1" fadeInTime="0" duration="62" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 2" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="0" duration="2">
+     <transform x="5.07" y="-31.88" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="66.17" y="-146.61" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="117.94" y="-244.98" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="125.39" y="-259.8" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="125.29" y="-260.23" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="125.19" y="-258.05" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="2">
+     <transform x="125.94" y="-259.48" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="2">
+     <transform x="126.04" y="-257.6" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="2">
+     <transform x="127.86" y="-258.86" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="2">
+     <transform x="121.06" y="-254.38" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="10" duration="2">
+     <transform x="119.8" y="-254.7" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="11" duration="2">
+     <transform x="121.42" y="-257.11" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="12" duration="2">
+     <transform x="118.98" y="-251.06" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="13" duration="2">
+     <transform x="119.28" y="-251.65" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="14" duration="2">
+     <transform x="118.14" y="-252.98" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="15" duration="2">
+     <transform x="117.39" y="-251.55" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="16" duration="2">
+     <transform x="119.96" y="-256.46" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="17" duration="2">
+     <transform x="121.49" y="-259.35" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="18" duration="2">
+     <transform x="121.45" y="-258.6" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="1" duration="2">
+     <transform x="6.05" y="-40.66" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="1" duration="2">
+     <transform x="64.16" y="-156.94" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="2" duration="2">
+     <transform x="113.39" y="-256.55" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="3" duration="2">
+     <transform x="120.41" y="-271.57" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="4" duration="2">
+     <transform x="120.28" y="-272.03" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="5" duration="2">
+     <transform x="120.28" y="-269.85" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="6" duration="2">
+     <transform x="121" y="-271.31" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="7" duration="2">
+     <transform x="121.16" y="-269.42" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="8" duration="2">
+     <transform x="122.92" y="-270.73" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="9" duration="2">
+     <transform x="116.25" y="-266.08" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="10" duration="2">
+     <transform x="114.95" y="-266.34" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="11" duration="2">
+     <transform x="116.51" y="-268.81" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="12" duration="2">
+     <transform x="114.27" y="-262.7" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="13" duration="2">
+     <transform x="114.53" y="-263.25" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="14" duration="2">
+     <transform x="113.39" y="-264.58" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="15" duration="2">
+     <transform x="112.65" y="-263.12" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="16" duration="2">
+     <transform x="115.08" y="-268.06" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="17" duration="2">
+     <transform x="116.55" y="-271.02" skX="-63.72" skY="-63.72" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" displayIndex="18" duration="2">
+     <transform x="133.97" y="-267.35" skX="-62.24" skY="-62.24" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 5" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="2" duration="2">
+     <transform x="32.92" y="-28.14" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="1" duration="2">
+     <transform x="102.9" y="-137.67" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="2" duration="2">
+     <transform x="162.21" y="-231.69" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="3" duration="2">
+     <transform x="170.76" y="-245.86" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="4" duration="2">
+     <transform x="170.72" y="-246.32" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="5" duration="2">
+     <transform x="170.46" y="-244.14" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="6" duration="2">
+     <transform x="171.34" y="-245.54" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="7" duration="2">
+     <transform x="171.28" y="-243.62" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="8" duration="2">
+     <transform x="173.19" y="-244.76" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="9" duration="2">
+     <transform x="166.04" y="-240.79" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="10" duration="2">
+     <transform x="164.78" y="-241.25" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="11" duration="2">
+     <transform x="166.6" y="-243.49" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="12" duration="2">
+     <transform x="163.7" y="-237.7" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="13" duration="2">
+     <transform x="164.09" y="-238.22" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="14" duration="2">
+     <transform x="163.02" y="-239.69" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="15" duration="2">
+     <transform x="162.14" y="-238.29" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="16" duration="2">
+     <transform x="165.1" y="-242.94" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="17" duration="2">
+     <transform x="166.82" y="-245.73" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="18" duration="2">
+     <transform x="166.73" y="-244.95" skX="-57.74" skY="-57.73" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 6" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="3" duration="2">
+     <transform x="34.58" y="-24.86" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="1" duration="2">
+     <transform x="94.74" y="-140.08" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="2" duration="2">
+     <transform x="145.83" y="-238.78" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="3" duration="2">
+     <transform x="153.11" y="-253.66" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="4" duration="2">
+     <transform x="152.95" y="-254.08" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="5" duration="2">
+     <transform x="152.95" y="-251.97" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="6" duration="2">
+     <transform x="153.69" y="-253.4" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="7" duration="2">
+     <transform x="153.82" y="-251.52" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="8" duration="2">
+     <transform x="155.58" y="-252.82" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="9" duration="2">
+     <transform x="148.79" y="-248.2" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="10" duration="2">
+     <transform x="147.55" y="-248.56" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="11" duration="2">
+     <transform x="149.14" y="-251" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="12" duration="2">
+     <transform x="146.77" y="-244.92" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="13" duration="2">
+     <transform x="147.1" y="-245.47" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="14" duration="2">
+     <transform x="145.93" y="-246.84" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="15" duration="2">
+     <transform x="145.18" y="-245.37" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="16" duration="2">
+     <transform x="147.68" y="-250.25" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="17" duration="2">
+     <transform x="149.24" y="-253.17" skX="-62.69" skY="-62.68" scX="0.999985" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="18" duration="2">
+     <transform x="166.56" y="-249.18" skX="-61.2" skY="-61.2" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 7" scale="1" offset="0">
+    <frame duration="23" displayIndex="-1"/>
+    <frame z="4" duration="2">
+     <transform x="34.91" y="-48.56" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="1" duration="2">
+     <transform x="101.89" y="-159.93" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="2" duration="2">
+     <transform x="158.8" y="-255.42" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="3" duration="2">
+     <transform x="166.92" y="-269.85" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="4" duration="2">
+     <transform x="166.82" y="-270.27" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="5" duration="2">
+     <transform x="166.69" y="-268.16" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="6" duration="2">
+     <transform x="167.54" y="-269.52" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="7" duration="2">
+     <transform x="167.54" y="-267.64" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="8" duration="2">
+     <transform x="169.36" y="-268.84" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="9" duration="2">
+     <transform x="162.31" y="-264.65" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="10" duration="2">
+     <transform x="161.1" y="-265.07" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="11" duration="2">
+     <transform x="162.83" y="-267.41" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="12" duration="2">
+     <transform x="160.1" y="-261.49" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="13" duration="2">
+     <transform x="160.42" y="-262.05" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="14" duration="2">
+     <transform x="159.35" y="-263.48" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="15" duration="2">
+     <transform x="158.54" y="-262.02" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="16" duration="2">
+     <transform x="161.33" y="-266.76" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="17" duration="2">
+     <transform x="163.05" y="-269.59" skX="-59.25" skY="-59.25" scX="0.999985" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" displayIndex="18" duration="2">
+     <transform x="180.15" y="-264.58" skX="-57.76" skY="-57.76" scX="1" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="5" duration="2">
+     <transform x="-37.05" y="3.58" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="1" duration="2">
+     <transform x="-7.8" y="34.13" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="2" duration="2">
+     <transform x="-6.17" y="24.38" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="3" duration="2">
+     <transform x="-5.85" y="24.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="4" duration="2">
+     <transform x="-6.17" y="24.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="5" duration="2">
+     <transform x="-22.75" y="24.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="6" duration="2">
+     <transform x="-12.35" y="24.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="7" duration="2">
+     <transform x="-6.17" y="24.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="8" duration="2">
+     <transform x="-6.17" y="24.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="9" duration="2">
+     <transform x="-5.85" y="24.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="10" duration="2">
+     <transform x="-6.17" y="24.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="11" duration="2">
+     <transform x="-6.17" y="24.7" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="12" duration="1">
+     <transform x="-5.85" y="13.33" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="13" duration="2">
+     <transform x="-5.52" y="13" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="14" duration="2">
+     <transform x="-5.2" y="12.68" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="15" duration="2">
+     <transform x="-4.87" y="12.35" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="16" duration="2">
+     <transform x="-4.23" y="12.35" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="17" duration="2">
+     <transform x="-3.9" y="12.35" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="18" duration="2">
+     <transform x="-3.25" y="12.35" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="19" duration="2">
+     <transform x="-2.6" y="12.35" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="20" duration="2">
+     <transform x="-1.62" y="12.35" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="21" duration="2">
+     <transform x="-0.98" y="12.35" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="22" duration="2">
+     <transform x="-0.98" y="12.35" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="23" duration="2">
+     <transform x="-1.3" y="12.35" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="24" duration="2">
+     <transform x="-0.98" y="12.35" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="13" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

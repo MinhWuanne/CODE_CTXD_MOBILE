@@ -1,0 +1,18 @@
+<TextureAtlas name="gongjilijiacheng" imagePath="gongjilijiacheng_t.png">
+ <SubTexture name="assets/buff/003.png" x="1696" y="0" width="343" height="319"/>
+ <SubTexture name="assets/buff/005.png" x="1679" y="321" width="364" height="315"/>
+ <SubTexture name="assets/buff/007.png" x="0" y="384" width="421" height="312"/>
+ <SubTexture name="assets/buff/009.png" x="1252" y="0" width="442" height="318"/>
+ <SubTexture name="assets/buff/011.png" x="0" y="0" width="432" height="382"/>
+ <SubTexture name="assets/buff/013.png" x="868" y="0" width="382" height="400"/>
+ <SubTexture name="assets/buff/015.png" x="434" y="355" width="389" height="353"/>
+ <SubTexture name="assets/buff/017.png" x="434" y="0" width="432" height="353"/>
+ <SubTexture name="assets/buff/019.png" x="1252" y="320" width="425" height="322"/>
+ <SubTexture name="assets/buff/021.png" x="825" y="402" width="416" height="268"/>
+ <SubTexture name="assets/buff/023.png" x="1243" y="644" width="368" height="262"/>
+ <SubTexture name="assets/buff/025.png" x="1679" y="638" width="313" height="244"/>
+ <SubTexture name="assets/buff/027.png" x="539" y="710" width="254" height="237"/>
+ <SubTexture name="assets/buff/029.png" x="825" y="672" width="268" height="248"/>
+ <SubTexture name="assets/buff/031.png" x="0" y="698" width="268" height="246"/>
+ <SubTexture name="assets/buff/033.png" x="270" y="710" width="267" height="245"/>
+</TextureAtlas>

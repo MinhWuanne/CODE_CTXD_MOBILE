@@ -1,0 +1,20 @@
+<TextureAtlas name="dubatianxia" imagePath="dubatianxia_t.png">
+ <SubTexture name="assets/ci1/001.png" x="0" y="341" width="211" height="199"/>
+ <SubTexture name="assets/ci1/002.png" x="365" y="500" width="229" height="145"/>
+ <SubTexture name="assets/ci1/004.png" x="659" y="344" width="218" height="157"/>
+ <SubTexture name="assets/ci1/006.png" x="436" y="344" width="221" height="154"/>
+ <SubTexture name="assets/ci1/008.png" x="213" y="341" width="221" height="157"/>
+ <SubTexture name="assets/ci1/010.png" x="1407" y="598" width="169" height="115"/>
+ <SubTexture name="assets/ci1/012.png" x="1578" y="598" width="166" height="84"/>
+ <SubTexture name="assets/PNG.bao_dian/002.png" x="0" y="542" width="140" height="147"/>
+ <SubTexture name="assets/PNG.bao_dian/003.png" x="818" y="503" width="139" height="168"/>
+ <SubTexture name="assets/PNG.bao_dian/005.png" x="213" y="500" width="150" height="190"/>
+ <SubTexture name="assets/独霸天下_周泰_输出PNG.ci2/001.png" x="980" y="320" width="425" height="315"/>
+ <SubTexture name="assets/独霸天下_周泰_输出PNG.ci2/002.png" x="1470" y="0" width="476" height="308"/>
+ <SubTexture name="assets/独霸天下_周泰_输出PNG.ci2/004.png" x="496" y="0" width="482" height="342"/>
+ <SubTexture name="assets/独霸天下_周泰_输出PNG.ci2/006.png" x="0" y="0" width="494" height="339"/>
+ <SubTexture name="assets/独霸天下_周泰_输出PNG.ci2/008.png" x="980" y="0" width="488" height="318"/>
+ <SubTexture name="assets/独霸天下_周泰_输出PNG.ci2/010.png" x="1470" y="310" width="465" height="286"/>
+ <SubTexture name="assets/独霸天下_周泰_输出PNG.ci2/012.png" x="596" y="503" width="220" height="110"/>
+ <SubTexture name="assets/独霸天下_周泰_输出PNG.ci2/014.png" x="1746" y="598" width="159" height="90"/>
+</TextureAtlas>

@@ -1,0 +1,83 @@
+<dragonBones name="VS" frameRate="33" version="2.3">
+ <armature name="sfweafew">
+  <bone name="图层 7">
+   <transform x="-3.15" y="31.65" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 5">
+   <transform x="-2.4" y="9.9" skX="0" skY="0" scX="1.359863" scY="1.359863"/>
+  </bone>
+  <bone name="图层 4">
+   <transform x="6.5" y="-6.95" skX="0" skY="0" scX="1.261536" scY="1.324402"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 7" parent="图层 7" z="0">
+    <display name="qwr000009.png" type="image">
+     <transform x="-320" y="-240" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="qwr000012.png" type="image">
+     <transform x="-320" y="-240" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="qwr000014.png" type="image">
+     <transform x="-320" y="-240" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="qwr000016.png" type="image">
+     <transform x="-320" y="-240" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="qwr000018.png" type="image">
+     <transform x="-320" y="-240" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="qwr000020.png" type="image">
+     <transform x="-320" y="-240" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+   <slot name="图层 5" parent="图层 5" z="1">
+    <display name="1.png 复制 4" type="image">
+     <transform x="-119" y="-121" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+   <slot name="图层 4" parent="图层 4" z="2" blendMode="add">
+    <display name="fwe" type="image">
+     <transform x="0" y="0" skX="0" skY="0" scX="1" scY="1" pX="256" pY="485.65"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="VStexiao" fadeInTime="0.3" duration="12" scale="1" loop="1" autoTween="1" tweenEasing="NaN">
+   <timeline name="图层 7" scale="1" offset="0">
+    <frame z="0" duration="2">
+     <transform x="-3.15" y="31.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="2">
+     <transform x="-3.15" y="31.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="2">
+     <transform x="-3.15" y="31.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="2">
+     <transform x="-3.15" y="31.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="2">
+     <transform x="-3.15" y="31.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="2">
+     <transform x="-3.15" y="31.65" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 5" scale="1" offset="0">
+    <frame duration="1" displayIndex="-1"/>
+    <frame z="1" duration="1">
+     <transform x="-2.4" y="9.9" skX="0" skY="0" scX="1.359863" scY="1.359863" pX="0" pY="0"/>
+    </frame>
+    <frame duration="10" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 4" scale="1" offset="0">
+    <frame z="2" tweenEasing="0" duration="2">
+     <transform x="6.5" y="-6.95" skX="0" skY="0" scX="1.261536" scY="1.324402" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" duration="1">
+     <transform x="6.5" y="-6.95" skX="0" skY="0" scX="0.677536" scY="0.711304" pX="0" pY="0"/>
+    </frame>
+    <frame duration="9" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

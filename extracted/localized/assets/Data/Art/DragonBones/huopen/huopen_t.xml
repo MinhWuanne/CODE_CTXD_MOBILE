@@ -1,0 +1,17 @@
+<TextureAtlas name="huopen" imagePath="huopen_t.png">
+ <SubTexture name="assets/huopen/001.png" x="818" y="325" width="120" height="161"/>
+ <SubTexture name="assets/huopen/003.png" x="139" y="0" width="139" height="166"/>
+ <SubTexture name="assets/huopen/005.png" x="825" y="164" width="135" height="161"/>
+ <SubTexture name="assets/huopen/007.png" x="0" y="0" width="139" height="169"/>
+ <SubTexture name="assets/huopen/009.png" x="551" y="163" width="134" height="164"/>
+ <SubTexture name="assets/huopen/011.png" x="825" y="0" width="134" height="164"/>
+ <SubTexture name="assets/huopen/013.png" x="0" y="169" width="128" height="164"/>
+ <SubTexture name="assets/huopen/015.png" x="278" y="165" width="134" height="161"/>
+ <SubTexture name="assets/huopen/017.png" x="417" y="0" width="134" height="169"/>
+ <SubTexture name="assets/huopen/019.png" x="278" y="0" width="139" height="165"/>
+ <SubTexture name="assets/huopen/021.png" x="412" y="169" width="128" height="160"/>
+ <SubTexture name="assets/huopen/023.png" x="689" y="0" width="136" height="165"/>
+ <SubTexture name="assets/huopen/025.png" x="551" y="0" width="138" height="163"/>
+ <SubTexture name="assets/huopen/027.png" x="685" y="165" width="133" height="161"/>
+ <SubTexture name="assets/huopen/029.png" x="139" y="166" width="133" height="161"/>
+</TextureAtlas>

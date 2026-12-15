@@ -1,0 +1,27 @@
+<TextureAtlas name="XingRiJianLao_shifa" imagePath="XingRiJianLao_shifa_t.png">
+ <SubTexture name="shifa00001.png" x="0" y="1332" width="480" height="220"/>
+ <SubTexture name="shifa00003.png" x="1446" y="888" width="480" height="220"/>
+ <SubTexture name="shifa00005.png" x="0" y="0" width="480" height="220"/>
+ <SubTexture name="shifa00007.png" x="1446" y="444" width="480" height="220"/>
+ <SubTexture name="shifa00009.png" x="1446" y="0" width="480" height="220"/>
+ <SubTexture name="shifa00011.png" x="0" y="888" width="480" height="220"/>
+ <SubTexture name="shifa00013.png" x="0" y="1110" width="480" height="220"/>
+ <SubTexture name="shifa00015.png" x="482" y="0" width="480" height="220"/>
+ <SubTexture name="shifa00017.png" x="964" y="666" width="480" height="220"/>
+ <SubTexture name="shifa00019.png" x="964" y="888" width="480" height="220"/>
+ <SubTexture name="shifa00021.png" x="964" y="1110" width="480" height="220"/>
+ <SubTexture name="shifa00023.png" x="964" y="222" width="480" height="220"/>
+ <SubTexture name="shifa00025.png" x="482" y="888" width="480" height="220"/>
+ <SubTexture name="shifa00027.png" x="0" y="222" width="480" height="220"/>
+ <SubTexture name="shifa00029.png" x="0" y="666" width="480" height="220"/>
+ <SubTexture name="shifa00031.png" x="482" y="222" width="480" height="220"/>
+ <SubTexture name="shifa00033.png" x="1446" y="666" width="480" height="220"/>
+ <SubTexture name="shifa00035.png" x="964" y="444" width="480" height="220"/>
+ <SubTexture name="shifa00037.png" x="482" y="1110" width="480" height="220"/>
+ <SubTexture name="shifa00039.png" x="482" y="666" width="480" height="220"/>
+ <SubTexture name="shifa00041.png" x="964" y="0" width="480" height="220"/>
+ <SubTexture name="shifa00043.png" x="1446" y="222" width="480" height="220"/>
+ <SubTexture name="shifa00045.png" x="482" y="444" width="480" height="220"/>
+ <SubTexture name="shifa00047.png" x="1446" y="1110" width="480" height="220"/>
+ <SubTexture name="shifa00049.png" x="0" y="444" width="480" height="220"/>
+</TextureAtlas>

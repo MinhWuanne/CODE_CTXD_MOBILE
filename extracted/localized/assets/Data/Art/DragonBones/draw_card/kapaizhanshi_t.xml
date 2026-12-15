@@ -1,0 +1,29 @@
+<TextureAtlas name="kapaizhanshi" imagePath="kapaizhanshi_t.png">
+ <SubTexture name="assets/sfire/005.png" x="558" y="0" width="160" height="118"/>
+ <SubTexture name="assets/sfire/007.png" x="374" y="0" width="182" height="130"/>
+ <SubTexture name="assets/sfire/009.png" x="720" y="0" width="150" height="120"/>
+ <SubTexture name="assets/sfire/011.png" x="508" y="232" width="145" height="102"/>
+ <SubTexture name="assets/sfire/013.png" x="189" y="183" width="143" height="108"/>
+ <SubTexture name="assets/sfire/015.png" x="872" y="0" width="144" height="114"/>
+ <SubTexture name="assets/sfire/017.png" x="558" y="120" width="145" height="110"/>
+ <SubTexture name="assets/sfire/019.png" x="872" y="116" width="144" height="112"/>
+ <SubTexture name="assets/sfire/021.png" x="705" y="122" width="141" height="114"/>
+ <SubTexture name="assets/sfire/023.png" x="0" y="189" width="139" height="112"/>
+ <SubTexture name="assets/sfire/025.png" x="655" y="238" width="134" height="108"/>
+ <SubTexture name="assets/sfire/027.png" x="334" y="256" width="130" height="105"/>
+ <SubTexture name="assets/sfire/029.png" x="0" y="303" width="130" height="92"/>
+ <SubTexture name="assets/sfire/031.png" x="466" y="336" width="118" height="92"/>
+ <SubTexture name="assets/sfire/033.png" x="786" y="354" width="111" height="90"/>
+ <SubTexture name="assets/sfire/035.png" x="899" y="354" width="109" height="88"/>
+ <SubTexture name="assets/sfire/037.png" x="0" y="397" width="100" height="81"/>
+ <SubTexture name="assets/star/001.png" x="0" y="0" width="187" height="187"/>
+ <SubTexture name="assets/star/003.png" x="189" y="0" width="183" height="181"/>
+ <SubTexture name="assets/star/005.png" x="848" y="230" width="129" height="122"/>
+ <SubTexture name="assets/star/007.png" x="374" y="132" width="132" height="122"/>
+ <SubTexture name="assets/star/009.png" x="141" y="293" width="121" height="112"/>
+ <SubTexture name="assets/star/011.png" x="686" y="348" width="98" height="107"/>
+ <SubTexture name="assets/star/013.png" x="586" y="348" width="98" height="108"/>
+ <SubTexture name="assets/star/015.png" x="330" y="363" width="82" height="106"/>
+ <SubTexture name="assets/star/017.png" x="264" y="293" width="64" height="97"/>
+ <SubTexture name="assets/star/019.png" x="508" y="132" width="45" height="96"/>
+</TextureAtlas>

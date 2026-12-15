@@ -1,0 +1,22 @@
+<TextureAtlas name="xuanzhuanci" imagePath="xuanzhuanci_t.png">
+ <SubTexture name="assets/xuanzhuanci/001.png" x="483" y="1493" width="404" height="182"/>
+ <SubTexture name="assets/xuanzhuanci/003.png" x="550" y="1049" width="625" height="294"/>
+ <SubTexture name="assets/xuanzhuanci/005.png" x="1288" y="336" width="658" height="312"/>
+ <SubTexture name="assets/xuanzhuanci/007.png" x="1269" y="650" width="639" height="323"/>
+ <SubTexture name="assets/xuanzhuanci/009.png" x="1288" y="0" width="660" height="334"/>
+ <SubTexture name="assets/xuanzhuanci/011.png" x="637" y="0" width="649" height="346"/>
+ <SubTexture name="assets/xuanzhuanci/013.png" x="0" y="0" width="635" height="372"/>
+ <SubTexture name="assets/xuanzhuanci/015.png" x="1228" y="975" width="623" height="329"/>
+ <SubTexture name="assets/xuanzhuanci/017.png" x="637" y="348" width="630" height="340"/>
+ <SubTexture name="assets/xuanzhuanci/019.png" x="0" y="374" width="619" height="348"/>
+ <SubTexture name="assets/xuanzhuanci/021.png" x="621" y="690" width="605" height="357"/>
+ <SubTexture name="assets/xuanzhuanci/023.png" x="0" y="724" width="583" height="284"/>
+ <SubTexture name="assets/xuanzhuanci/025.png" x="0" y="1010" width="548" height="255"/>
+ <SubTexture name="assets/xuanzhuanci/027.png" x="1177" y="1306" width="553" height="166"/>
+ <SubTexture name="assets/xuanzhuanci/029.png" x="0" y="1267" width="539" height="154"/>
+ <SubTexture name="assets/xuanzhuanci/031.png" x="541" y="1345" width="526" height="146"/>
+ <SubTexture name="assets/xuanzhuanci/033.png" x="0" y="1423" width="481" height="138"/>
+ <SubTexture name="assets/xuanzhuanci/035.png" x="1069" y="1474" width="469" height="138"/>
+ <SubTexture name="assets/xuanzhuanci/037.png" x="1540" y="1474" width="465" height="134"/>
+ <SubTexture name="assets/xuanzhuanci/039.png" x="0" y="1563" width="437" height="115"/>
+</TextureAtlas>

@@ -1,0 +1,22 @@
+<TextureAtlas name="ziyuan" imagePath="ziyuan_t.png">
+ <SubTexture name="assets/ziyuan/001.png" x="0" y="323" width="308" height="315"/>
+ <SubTexture name="assets/ziyuan/002.png" x="948" y="0" width="312" height="319"/>
+ <SubTexture name="assets/ziyuan/003.png" x="0" y="0" width="314" height="321"/>
+ <SubTexture name="assets/ziyuan/004.png" x="316" y="0" width="314" height="320"/>
+ <SubTexture name="assets/ziyuan/005.png" x="1576" y="0" width="311" height="319"/>
+ <SubTexture name="assets/ziyuan/006.png" x="945" y="321" width="310" height="318"/>
+ <SubTexture name="assets/ziyuan/007.png" x="1575" y="321" width="310" height="317"/>
+ <SubTexture name="assets/ziyuan/008.png" x="1257" y="639" width="308" height="315"/>
+ <SubTexture name="assets/ziyuan/009.png" x="310" y="640" width="306" height="314"/>
+ <SubTexture name="assets/ziyuan/010.png" x="938" y="641" width="305" height="313"/>
+ <SubTexture name="assets/ziyuan/011.png" x="618" y="955" width="302" height="311"/>
+ <SubTexture name="assets/ziyuan/012.png" x="0" y="955" width="305" height="311"/>
+ <SubTexture name="assets/ziyuan/013.png" x="1567" y="640" width="305" height="313"/>
+ <SubTexture name="assets/ziyuan/014.png" x="0" y="640" width="308" height="313"/>
+ <SubTexture name="assets/ziyuan/015.png" x="628" y="638" width="308" height="315"/>
+ <SubTexture name="assets/ziyuan/016.png" x="316" y="322" width="310" height="316"/>
+ <SubTexture name="assets/ziyuan/017.png" x="632" y="319" width="311" height="317"/>
+ <SubTexture name="assets/ziyuan/018.png" x="1262" y="0" width="312" height="318"/>
+ <SubTexture name="assets/ziyuan/019.png" x="632" y="0" width="314" height="317"/>
+ <SubTexture name="assets/ziyuan/020.png" x="1262" y="320" width="311" height="317"/>
+</TextureAtlas>

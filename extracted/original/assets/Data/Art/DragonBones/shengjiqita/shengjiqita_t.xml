@@ -1,0 +1,44 @@
+<TextureAtlas name="shengjiqita" imagePath="shengjiqita_t.png">
+ <SubTexture name="kaiqi_00004.png" x="0" y="647" width="161" height="161"/>
+ <SubTexture name="kaiqi_00006.png" x="617" y="526" width="161" height="161"/>
+ <SubTexture name="kaiqi_00007.png" x="163" y="484" width="161" height="161"/>
+ <SubTexture name="kaiqi_00008.png" x="163" y="647" width="161" height="161"/>
+ <SubTexture name="kaiqi_00009.png" x="799" y="489" width="161" height="161"/>
+ <SubTexture name="kaiqi_00011.png" x="848" y="0" width="161" height="161"/>
+ <SubTexture name="kaiqi_00012.png" x="326" y="484" width="161" height="161"/>
+ <SubTexture name="kaiqi_00014.png" x="848" y="163" width="161" height="161"/>
+ <SubTexture name="kaiqi_00016.png" x="0" y="484" width="161" height="161"/>
+ <SubTexture name="kaiqi_00018.png" x="848" y="326" width="161" height="161"/>
+ <SubTexture name="kaiqi_00020.png" x="636" y="363" width="161" height="161"/>
+ <SubTexture name="kaiqi_00022.png" x="326" y="647" width="161" height="161"/>
+ <SubTexture name="eye_1_00000.png" x="212" y="121" width="210" height="119"/>
+ <SubTexture name="eye_1_00001.png" x="212" y="363" width="210" height="119"/>
+ <SubTexture name="eye_1_00002.png" x="0" y="363" width="210" height="119"/>
+ <SubTexture name="eye_1_00003.png" x="212" y="0" width="210" height="119"/>
+ <SubTexture name="eye_1_00004.png" x="636" y="0" width="210" height="119"/>
+ <SubTexture name="eye_1_00005.png" x="424" y="121" width="210" height="119"/>
+ <SubTexture name="eye_1_00006.png" x="424" y="0" width="210" height="119"/>
+ <SubTexture name="eye_1_00007.png" x="636" y="121" width="210" height="119"/>
+ <SubTexture name="eye_1_00008.png" x="0" y="121" width="210" height="119"/>
+ <SubTexture name="eye_1_00009.png" x="0" y="242" width="210" height="119"/>
+ <SubTexture name="eye_1_00010.png" x="424" y="242" width="210" height="119"/>
+ <SubTexture name="eye_1_00011.png" x="0" y="0" width="210" height="119"/>
+ <SubTexture name="eye_1_00012.png" x="212" y="242" width="210" height="119"/>
+ <SubTexture name="eye_1_00013.png" x="424" y="363" width="210" height="119"/>
+ <SubTexture name="eye_1_00014.png" x="636" y="242" width="210" height="119"/>
+ <SubTexture name="eye_00000.png 复制 2" x="489" y="698" width="126" height="105"/>
+ <SubTexture name="eye_00002.png 复制 2" x="745" y="866" width="126" height="105"/>
+ <SubTexture name="eye_00004.png 复制 2" x="780" y="652" width="126" height="105"/>
+ <SubTexture name="eye_00006.png 复制 2" x="745" y="759" width="126" height="105"/>
+ <SubTexture name="eye_00008.png 复制 2" x="489" y="484" width="126" height="105"/>
+ <SubTexture name="eye_00010.png 复制" x="617" y="796" width="126" height="105"/>
+ <SubTexture name="eye_00012.png" x="873" y="759" width="126" height="105"/>
+ <SubTexture name="eye_00014.png" x="489" y="805" width="126" height="105"/>
+ <SubTexture name="eye_00016.png" x="489" y="591" width="126" height="105"/>
+ <SubTexture name="eye_00018.png" x="128" y="810" width="126" height="105"/>
+ <SubTexture name="eye_00020.png" x="873" y="866" width="126" height="105"/>
+ <SubTexture name="eye_00022.png" x="0" y="810" width="126" height="105"/>
+ <SubTexture name="eye_00024.png" x="617" y="903" width="126" height="105"/>
+ <SubTexture name="eye_00026.png" x="617" y="689" width="126" height="105"/>
+ <SubTexture name="eye_00028.png" x="256" y="810" width="126" height="105"/>
+</TextureAtlas>

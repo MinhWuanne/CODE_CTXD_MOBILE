@@ -1,0 +1,35 @@
+<TextureAtlas name="huangtianzhennu" imagePath="huangtianzhennu_t.png">
+ <SubTexture name="assets/buff2/001.png" x="1865" y="1701" width="164" height="163"/>
+ <SubTexture name="assets/buff2/004.png" x="1867" y="1210" width="164" height="164"/>
+ <SubTexture name="assets/buff2/007.png" x="1865" y="1538" width="164" height="163"/>
+ <SubTexture name="assets/buff2/010.png" x="977" y="1511" width="164" height="164"/>
+ <SubTexture name="assets/buff2/013.png" x="977" y="1675" width="164" height="163"/>
+ <SubTexture name="assets/buff2/016.png" x="1867" y="1374" width="164" height="164"/>
+ <SubTexture name="assets/shi_fa/002.png" x="0" y="1216" width="350" height="291"/>
+ <SubTexture name="assets/shi_fa/004.png" x="0" y="893" width="350" height="323"/>
+ <SubTexture name="assets/shi_fa/005.png" x="350" y="1059" width="349" height="324"/>
+ <SubTexture name="assets/shi_fa/007.png" x="698" y="1511" width="279" height="262"/>
+ <SubTexture name="assets/shi_fa/009.png" x="1676" y="880" width="350" height="330"/>
+ <SubTexture name="assets/shi_fa/011.png" x="0" y="1507" width="280" height="287"/>
+ <SubTexture name="assets/shi_fa/013.png" x="1141" y="1517" width="278" height="242"/>
+ <SubTexture name="assets/shi_fa/015.png" x="350" y="1383" width="348" height="274"/>
+ <SubTexture name="assets/shi_fa/017.png" x="280" y="1657" width="219" height="230"/>
+ <SubTexture name="assets/shi_fa/019.png" x="1522" y="1210" width="345" height="326"/>
+ <SubTexture name="assets/shi_fa/021.png" x="1172" y="882" width="350" height="329"/>
+ <SubTexture name="assets/shi_fa/023.png" x="699" y="1233" width="349" height="278"/>
+ <SubTexture name="assets/shi_fa/025.png" x="1145" y="1211" width="348" height="306"/>
+ <SubTexture name="assets/shi_fa/028.png" x="845" y="533" width="327" height="400"/>
+ <SubTexture name="assets/shi_fa/030.png" x="1694" y="0" width="324" height="441"/>
+ <SubTexture name="assets/shi_fa/032.png" x="1694" y="441" width="318" height="439"/>
+ <SubTexture name="assets/shi_fa/034.png" x="845" y="933" width="300" height="300"/>
+ <SubTexture name="assets/shi_fa/036.png" x="1419" y="1536" width="215" height="241"/>
+ <SubTexture name="assets/shou_ji/002.png" x="425" y="0" width="425" height="530"/>
+ <SubTexture name="assets/shou_ji/003.png" x="0" y="0" width="425" height="532"/>
+ <SubTexture name="assets/shou_ji/005.png" x="850" y="0" width="422" height="533"/>
+ <SubTexture name="assets/shou_ji/007.png" x="1272" y="0" width="422" height="532"/>
+ <SubTexture name="assets/shou_ji/009.png" x="425" y="530" width="420" height="529"/>
+ <SubTexture name="assets/shou_ji/011.png" x="0" y="532" width="416" height="361"/>
+ <SubTexture name="assets/shou_ji/013.png" x="1272" y="532" width="404" height="350"/>
+ <SubTexture name="assets/shou_ji/015.png" x="1634" y="1536" width="231" height="218"/>
+ <SubTexture name="assets/shou_ji/018.png" x="499" y="1657" width="191" height="166"/>
+</TextureAtlas>

@@ -1,0 +1,33 @@
+<TextureAtlas name="fenghuangtianyi" imagePath="fenghuangtianyi_t.png">
+ <SubTexture name="assets/conjure_shifa/001.png" x="1518" y="636" width="147" height="165"/>
+ <SubTexture name="assets/conjure_shifa/003.png" x="1523" y="457" width="147" height="179"/>
+ <SubTexture name="assets/conjure_shifa/005.png" x="0" y="643" width="180" height="176"/>
+ <SubTexture name="assets/conjure_shifa/007.png" x="810" y="629" width="194" height="178"/>
+ <SubTexture name="assets/conjure_shifa/009.png" x="1004" y="650" width="175" height="178"/>
+ <SubTexture name="assets/conjure_shifa/011.png" x="1960" y="0" width="83" height="145"/>
+ <SubTexture name="0_029.png" x="350" y="0" width="350" height="280"/>
+ <SubTexture name="0_031.png" x="1050" y="0" width="350" height="280"/>
+ <SubTexture name="0_033.png" x="700" y="0" width="350" height="280"/>
+ <SubTexture name="0_035.png" x="0" y="0" width="350" height="280"/>
+ <SubTexture name="fawe" x="1680" y="229" width="280" height="224"/>
+ <SubTexture name="assets/shouji_15pFs/001.png" x="811" y="280" width="233" height="199"/>
+ <SubTexture name="assets/shouji_15pFs/002.png" x="1680" y="0" width="280" height="229"/>
+ <SubTexture name="assets/shouji_15pFs/003.png" x="1400" y="0" width="280" height="231"/>
+ <SubTexture name="assets/shouji_15pFs/004.png" x="1400" y="231" width="276" height="226"/>
+ <SubTexture name="assets/shouji_15pFs/005.png" x="576" y="280" width="235" height="207"/>
+ <SubTexture name="assets/shouji_15pFs/006.png" x="341" y="280" width="235" height="216"/>
+ <SubTexture name="assets/shouji_15pFs/007.png" x="0" y="280" width="235" height="217"/>
+ <SubTexture name="assets/shouji_15pFs/008.png" x="1044" y="280" width="235" height="190"/>
+ <SubTexture name="assets/shouji_15pFs/009.png" x="1044" y="470" width="235" height="180"/>
+ <SubTexture name="assets/shouji_15pFs/010.png" x="811" y="479" width="233" height="150"/>
+ <SubTexture name="wfaeae" x="0" y="497" width="232" height="146"/>
+ <SubTexture name="assets/fenghuang_15Ppfs/002.png" x="1906" y="630" width="133" height="106"/>
+ <SubTexture name="assets/fenghuang_15Ppfs/003.png" x="477" y="658" width="166" height="129"/>
+ <SubTexture name="assets/fenghuang_15Ppfs/004.png" x="1279" y="632" width="239" height="161"/>
+ <SubTexture name="assets/fenghuang_15Ppfs/005.png" x="235" y="496" width="242" height="172"/>
+ <SubTexture name="assets/fenghuang_15Ppfs/006.png" x="1676" y="453" width="245" height="177"/>
+ <SubTexture name="assets/fenghuang_15Ppfs/007.png" x="1279" y="457" width="244" height="175"/>
+ <SubTexture name="assets/fenghuang_15Ppfs/008.png" x="1670" y="630" width="236" height="175"/>
+ <SubTexture name="assets/fenghuang_15Ppfs/009.png" x="576" y="487" width="234" height="171"/>
+ <SubTexture name="assets/fenghuang_15Ppfs/010.png" x="235" y="280" width="106" height="115"/>
+</TextureAtlas>

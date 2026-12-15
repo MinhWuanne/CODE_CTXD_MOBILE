@@ -1,0 +1,17 @@
+<TextureAtlas name="kuafubiwu" imagePath="kuafubiwu_t.png">
+ <SubTexture name="assets/导出/001.png" x="229" y="698" width="226" height="231"/>
+ <SubTexture name="assets/导出/003.png" x="457" y="700" width="224" height="229"/>
+ <SubTexture name="assets/导出/005.png" x="0" y="697" width="227" height="230"/>
+ <SubTexture name="assets/导出/007.png" x="709" y="0" width="231" height="234"/>
+ <SubTexture name="assets/导出/009.png" x="237" y="0" width="234" height="231"/>
+ <SubTexture name="assets/导出/011.png" x="237" y="233" width="234" height="230"/>
+ <SubTexture name="assets/导出/013.png" x="0" y="233" width="235" height="229"/>
+ <SubTexture name="assets/导出/015.png" x="704" y="236" width="231" height="229"/>
+ <SubTexture name="assets/导出/017.png" x="460" y="467" width="227" height="231"/>
+ <SubTexture name="assets/导出/019.png" x="689" y="467" width="227" height="231"/>
+ <SubTexture name="assets/导出/021.png" x="0" y="464" width="228" height="231"/>
+ <SubTexture name="assets/导出/023.png" x="473" y="233" width="229" height="232"/>
+ <SubTexture name="assets/导出/025.png" x="473" y="0" width="234" height="231"/>
+ <SubTexture name="assets/导出/027.png" x="0" y="0" width="235" height="231"/>
+ <SubTexture name="assets/导出/029.png" x="230" y="465" width="228" height="231"/>
+</TextureAtlas>

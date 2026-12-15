@@ -1,0 +1,16 @@
+<TextureAtlas name="shuidun" imagePath="shuidun_t.png">
+ <SubTexture name="assets/shuidun/001.png" x="246" y="204" width="250" height="195"/>
+ <SubTexture name="assets/shuidun/003.png" x="256" y="0" width="249" height="202"/>
+ <SubTexture name="assets/shuidun/005.png" x="246" y="401" width="243" height="202"/>
+ <SubTexture name="assets/shuidun/007.png" x="485" y="608" width="239" height="202"/>
+ <SubTexture name="assets/shuidun/009.png" x="491" y="404" width="242" height="202"/>
+ <SubTexture name="assets/shuidun/011.png" x="735" y="407" width="241" height="202"/>
+ <SubTexture name="assets/shuidun/013.png" x="755" y="204" width="244" height="201"/>
+ <SubTexture name="assets/shuidun/015.png" x="507" y="0" width="251" height="199"/>
+ <SubTexture name="assets/shuidun/017.png" x="0" y="0" width="254" height="202"/>
+ <SubTexture name="assets/shuidun/019.png" x="760" y="0" width="247" height="202"/>
+ <SubTexture name="assets/shuidun/021.png" x="243" y="605" width="240" height="202"/>
+ <SubTexture name="assets/shuidun/023.png" x="0" y="204" width="244" height="202"/>
+ <SubTexture name="assets/shuidun/025.png" x="0" y="408" width="241" height="202"/>
+ <SubTexture name="assets/shuidun/027.png" x="507" y="201" width="246" height="201"/>
+</TextureAtlas>

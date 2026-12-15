@@ -1,0 +1,20 @@
+<TextureAtlas name="guojiarenwu" imagePath="guojiarenwu_t.png">
+ <SubTexture name="tu_00000.png" x="0" y="0" width="895" height="351"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_0" x="834" y="353" width="53" height="36"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_2" x="740" y="576" width="233" height="85"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_6" x="330" y="481" width="68" height="62"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_10" x="897" y="316" width="79" height="99"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_15" x="0" y="353" width="414" height="127"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_19" x="740" y="447" width="87" height="44"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_23" x="897" y="210" width="75" height="105"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_27" x="0" y="481" width="329" height="121"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_31" x="415" y="353" width="418" height="92"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_35" x="415" y="447" width="324" height="140"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_39" x="834" y="416" width="94" height="78"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_41" x="740" y="495" width="266" height="80"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_43" x="929" y="416" width="84" height="73"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_45" x="0" y="603" width="103" height="56"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_47" x="330" y="588" width="325" height="80"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_49" x="897" y="0" width="116" height="109"/>
+ <SubTexture name="__dbTextures/shandian/图层 1_51" x="897" y="110" width="111" height="99"/>
+</TextureAtlas>

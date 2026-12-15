@@ -1,0 +1,33 @@
+<TextureAtlas name="lose" imagePath="lose_t.png">
+ <SubTexture name="guang_lose_00000.png" x="0" y="0" width="637" height="268"/>
+ <SubTexture name="assets/qizhi-shibai001/001.png" x="1357" y="436" width="145" height="175"/>
+ <SubTexture name="assets/qizhi-shibai001/003.png" x="342" y="445" width="145" height="174"/>
+ <SubTexture name="assets/qizhi-shibai001/005.png" x="487" y="445" width="145" height="174"/>
+ <SubTexture name="assets/qizhi-shibai001/007.png" x="1647" y="436" width="145" height="174"/>
+ <SubTexture name="assets/qizhi-shibai001/009.png" x="197" y="445" width="145" height="174"/>
+ <SubTexture name="assets/qizhi-shibai001/011.png" x="1792" y="436" width="145" height="174"/>
+ <SubTexture name="assets/qizhi-shibai001/013.png" x="1502" y="436" width="145" height="175"/>
+ <SubTexture name="assets/qizhi-shibai001/015.png" x="1212" y="436" width="145" height="175"/>
+ <SubTexture name="assets/qizhi-shibai001/017.png" x="777" y="436" width="145" height="176"/>
+ <SubTexture name="assets/qizhi-shibai001/019.png" x="922" y="436" width="145" height="176"/>
+ <SubTexture name="assets/qizhi-shibai001/021.png" x="197" y="268" width="145" height="177"/>
+ <SubTexture name="assets/qizhi-shibai001/023.png" x="487" y="268" width="145" height="177"/>
+ <SubTexture name="assets/qizhi-shibai001/025.png" x="342" y="268" width="145" height="177"/>
+ <SubTexture name="assets/qizhi-shibai001/027.png" x="632" y="436" width="145" height="176"/>
+ <SubTexture name="assets/qizhi-shibai001/029.png" x="1067" y="436" width="145" height="176"/>
+ <SubTexture name="assets/qizhi-shibai002/001.png" x="1831" y="0" width="198" height="218"/>
+ <SubTexture name="assets/qizhi-shibai002/003.png" x="637" y="218" width="198" height="218"/>
+ <SubTexture name="assets/qizhi-shibai002/005.png" x="1624" y="218" width="197" height="218"/>
+ <SubTexture name="assets/qizhi-shibai002/007.png" x="1427" y="218" width="197" height="218"/>
+ <SubTexture name="assets/qizhi-shibai002/009.png" x="1230" y="218" width="197" height="218"/>
+ <SubTexture name="assets/qizhi-shibai002/011.png" x="0" y="268" width="197" height="218"/>
+ <SubTexture name="assets/qizhi-shibai002/013.png" x="1821" y="218" width="197" height="218"/>
+ <SubTexture name="assets/qizhi-shibai002/015.png" x="1033" y="218" width="197" height="218"/>
+ <SubTexture name="assets/qizhi-shibai002/017.png" x="835" y="218" width="198" height="218"/>
+ <SubTexture name="assets/qizhi-shibai002/019.png" x="1433" y="0" width="199" height="218"/>
+ <SubTexture name="assets/qizhi-shibai002/021.png" x="637" y="0" width="199" height="218"/>
+ <SubTexture name="assets/qizhi-shibai002/023.png" x="1035" y="0" width="199" height="218"/>
+ <SubTexture name="assets/qizhi-shibai002/025.png" x="836" y="0" width="199" height="218"/>
+ <SubTexture name="assets/qizhi-shibai002/027.png" x="1632" y="0" width="199" height="218"/>
+ <SubTexture name="assets/qizhi-shibai002/029.png" x="1234" y="0" width="199" height="218"/>
+</TextureAtlas>

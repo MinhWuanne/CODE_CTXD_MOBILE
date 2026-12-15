@@ -1,0 +1,13 @@
+<TextureAtlas name="huifunuqi" imagePath="huifunuqi_t.png">
+ <SubTexture name="assets/huifunuqi/002.png" x="1115" y="371" width="305" height="239"/>
+ <SubTexture name="assets/huifunuqi/004.png" x="767" y="0" width="415" height="301"/>
+ <SubTexture name="assets/huifunuqi/006.png" x="0" y="0" width="415" height="351"/>
+ <SubTexture name="assets/huifunuqi/008.png" x="417" y="0" width="348" height="390"/>
+ <SubTexture name="assets/huifunuqi/010.png" x="767" y="303" width="346" height="346"/>
+ <SubTexture name="assets/huifunuqi/012.png" x="1522" y="0" width="334" height="363"/>
+ <SubTexture name="assets/huifunuqi/014.png" x="1184" y="0" width="336" height="369"/>
+ <SubTexture name="assets/huifunuqi/016.png" x="0" y="353" width="307" height="347"/>
+ <SubTexture name="assets/huifunuqi/018.png" x="1522" y="365" width="292" height="295"/>
+ <SubTexture name="assets/huifunuqi/020.png" x="309" y="392" width="280" height="171"/>
+ <SubTexture name="assets/huifunuqi/022.png" x="1858" y="0" width="159" height="89"/>
+</TextureAtlas>

@@ -1,0 +1,27 @@
+<TextureAtlas name="huolongjiangshi" imagePath="huolongjiangshi_t.png">
+ <SubTexture name="dilie_0005.png" x="586" y="1068" width="584" height="355"/>
+ <SubTexture name="afwef]" x="0" y="798" width="584" height="355"/>
+ <SubTexture name="assets/shouji/001.png" x="616" y="432" width="670" height="306"/>
+ <SubTexture name="assets/shouji/002.png" x="1371" y="838" width="671" height="268"/>
+ <SubTexture name="assets/shouji/003.png" x="1207" y="1680" width="408" height="280"/>
+ <SubTexture name="assets/shouji/004.png" x="0" y="1451" width="442" height="290"/>
+ <SubTexture name="assets/shouji/005.png" x="0" y="1155" width="477" height="294"/>
+ <SubTexture name="assets/shouji/006.png" x="1358" y="1108" width="496" height="294"/>
+ <SubTexture name="assets/shouji/007.png" x="479" y="1425" width="487" height="273"/>
+ <SubTexture name="assets/shouji/008.png" x="1345" y="1404" width="490" height="274"/>
+ <SubTexture name="assets/shouji/009.png" x="1376" y="413" width="581" height="423"/>
+ <SubTexture name="assets/shouji/010.png" x="702" y="0" width="672" height="430"/>
+ <SubTexture name="assets/shouji/011.png" x="0" y="0" width="700" height="423"/>
+ <SubTexture name="assets/shouji/012.png" x="1376" y="0" width="641" height="411"/>
+ <SubTexture name="assets/shouji/013.png" x="0" y="425" width="614" height="371"/>
+ <SubTexture name="assets/shouji/014.png" x="616" y="740" width="642" height="326"/>
+ <SubTexture name="assets/shifa/001.png" x="675" y="1700" width="263" height="203"/>
+ <SubTexture name="assets/shifa/002.png" x="1837" y="1404" width="202" height="167"/>
+ <SubTexture name="assets/shifa/003.png" x="1837" y="1573" width="205" height="134"/>
+ <SubTexture name="assets/shifa/004.png" x="1172" y="1277" width="171" height="131"/>
+ <SubTexture name="assets/shifa/005.png" x="444" y="1700" width="229" height="301"/>
+ <SubTexture name="assets/shifa/006.png" x="968" y="1425" width="237" height="306"/>
+ <SubTexture name="assets/shifa/007.png" x="1856" y="1108" width="172" height="291"/>
+ <SubTexture name="assets/shifa/008.png" x="1260" y="740" width="109" height="280"/>
+ <SubTexture name="assets/shifa/009.png" x="1260" y="1022" width="96" height="253"/>
+</TextureAtlas>

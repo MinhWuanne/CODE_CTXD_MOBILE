@@ -1,0 +1,16 @@
+<TextureAtlas name="hechengtexiao" imagePath="hechengtexiao_t.png">
+ <SubTexture name="assets/hechengtexiao/002.png" x="0" y="1218" width="366" height="364"/>
+ <SubTexture name="assets/hechengtexiao/004.png" x="0" y="406" width="427" height="404"/>
+ <SubTexture name="assets/hechengtexiao/006.png" x="0" y="0" width="432" height="404"/>
+ <SubTexture name="assets/hechengtexiao/008.png" x="429" y="406" width="427" height="404"/>
+ <SubTexture name="assets/hechengtexiao/010.png" x="858" y="406" width="427" height="404"/>
+ <SubTexture name="assets/hechengtexiao/012.png" x="0" y="812" width="427" height="404"/>
+ <SubTexture name="assets/hechengtexiao/014.png" x="1297" y="0" width="428" height="404"/>
+ <SubTexture name="assets/hechengtexiao/016.png" x="1287" y="406" width="427" height="404"/>
+ <SubTexture name="assets/hechengtexiao/018.png" x="429" y="812" width="426" height="404"/>
+ <SubTexture name="assets/hechengtexiao/020.png" x="866" y="0" width="429" height="404"/>
+ <SubTexture name="assets/hechengtexiao/022.png" x="434" y="0" width="430" height="404"/>
+ <SubTexture name="assets/hechengtexiao/024.png" x="857" y="812" width="425" height="404"/>
+ <SubTexture name="assets/hechengtexiao/026.png" x="1284" y="1217" width="406" height="404"/>
+ <SubTexture name="assets/hechengtexiao/028.png" x="1284" y="812" width="408" height="403"/>
+</TextureAtlas>

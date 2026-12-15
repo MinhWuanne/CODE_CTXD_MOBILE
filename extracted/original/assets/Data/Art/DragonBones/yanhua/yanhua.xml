@@ -1,0 +1,124 @@
+<dragonBones name="yanhua" frameRate="30" version="2.3">
+ <armature name="yanhua">
+  <bone name="图层 3">
+   <transform x="-7.05" y="-21.4" skX="0" skY="0" scX="1.346497" scY="1.346497"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 3" parent="图层 3" z="0">
+    <display name="assets/hua/002.png" type="image">
+     <transform x="-93" y="-94.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/003.png" type="image">
+     <transform x="-138" y="-139.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/004.png" type="image">
+     <transform x="-181.5" y="-183" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/005.png" type="image">
+     <transform x="-181" y="-183.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/006.png" type="image">
+     <transform x="-89.5" y="-94" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/007.png" type="image">
+     <transform x="-98" y="-101" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/008.png" type="image">
+     <transform x="-105.5" y="-106.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/009.png" type="image">
+     <transform x="-111.5" y="-111" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/010.png" type="image">
+     <transform x="-116.5" y="-114" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/011.png" type="image">
+     <transform x="-120.5" y="-105" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/012.png" type="image">
+     <transform x="-123" y="-106.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/013.png" type="image">
+     <transform x="-125" y="-107.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/014.png" type="image">
+     <transform x="-126" y="-108" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/015.png" type="image">
+     <transform x="-127" y="-107" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/016.png" type="image">
+     <transform x="-127.5" y="-95.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/017.png" type="image">
+     <transform x="-127.5" y="-79" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/018.png" type="image">
+     <transform x="-128" y="-74.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/hua/019.png" type="image">
+     <transform x="-85" y="-46" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="yanhua" fadeInTime="0" duration="38" scale="1" loop="1" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame z="0" duration="1">
+     <transform x="-7.05" y="-21.4" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="1" duration="1">
+     <transform x="-4.35" y="-29.5" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="2" duration="1">
+     <transform x="-0.95" y="-32.85" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="3" duration="1">
+     <transform x="-5.7" y="12.25" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="4" duration="1">
+     <transform x="-13.1" y="-7.3" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="5" duration="1">
+     <transform x="-12.4" y="-4.55" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="6" duration="1">
+     <transform x="-11.75" y="0.15" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="7" duration="1">
+     <transform x="-10.4" y="3.5" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="8" duration="1">
+     <transform x="-10.4" y="6.2" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="9" duration="1">
+     <transform x="-9.05" y="23.7" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="10" duration="1">
+     <transform x="-8.4" y="25.75" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="11" duration="1">
+     <transform x="-8.35" y="25.75" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="12" duration="1">
+     <transform x="-7" y="26.4" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="13" duration="1">
+     <transform x="-8.35" y="27.75" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="14" duration="1">
+     <transform x="-7.7" y="44.6" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="15" duration="1">
+     <transform x="-7.7" y="65.45" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="16" duration="1">
+     <transform x="-7" y="60.75" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" displayIndex="17" duration="1">
+     <transform x="49.55" y="97.8" skX="0" skY="0" scX="1.346497" scY="1.346497" pX="0" pY="0"/>
+    </frame>
+    <frame duration="20" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

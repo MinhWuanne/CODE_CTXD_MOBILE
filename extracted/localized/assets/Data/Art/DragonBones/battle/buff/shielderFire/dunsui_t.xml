@@ -1,0 +1,16 @@
+<TextureAtlas name="dunsui" imagePath="dunsui_t.png">
+ <SubTexture name="assets/dunsui/005.png" x="1715" y="0" width="324" height="238"/>
+ <SubTexture name="assets/dunsui/007.png" x="864" y="698" width="377" height="292"/>
+ <SubTexture name="assets/dunsui/009.png" x="876" y="0" width="429" height="345"/>
+ <SubTexture name="assets/dunsui/011.png" x="440" y="0" width="434" height="362"/>
+ <SubTexture name="assets/dunsui/013.png" x="0" y="0" width="438" height="373"/>
+ <SubTexture name="assets/dunsui/015.png" x="1307" y="0" width="406" height="361"/>
+ <SubTexture name="assets/dunsui/017.png" x="876" y="347" width="415" height="349"/>
+ <SubTexture name="assets/dunsui/019.png" x="1293" y="363" width="425" height="334"/>
+ <SubTexture name="assets/dunsui/021.png" x="440" y="364" width="429" height="318"/>
+ <SubTexture name="assets/dunsui/023.png" x="0" y="691" width="428" height="316"/>
+ <SubTexture name="assets/dunsui/025.png" x="430" y="1000" width="428" height="314"/>
+ <SubTexture name="assets/dunsui/027.png" x="1243" y="699" width="429" height="314"/>
+ <SubTexture name="assets/dunsui/029.png" x="432" y="684" width="430" height="314"/>
+ <SubTexture name="cfsdc" x="0" y="375" width="430" height="314"/>
+</TextureAtlas>

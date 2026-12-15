@@ -1,0 +1,9 @@
+<TextureAtlas name="jiesuodonghua" imagePath="jiesuodonghua_t.png">
+ <SubTexture name="shape 152" x="57" y="0" width="48" height="55"/>
+ <SubTexture name="shape 153" x="0" y="0" width="56" height="59"/>
+ <SubTexture name="shape 154" x="57" y="56" width="45" height="56"/>
+ <SubTexture name="shape 156" x="0" y="60" width="45" height="56"/>
+ <SubTexture name="shape 159" x="46" y="113" width="37" height="46"/>
+ <SubTexture name="shape 157" x="103" y="56" width="23" height="28"/>
+ <SubTexture name="shape 158" x="106" y="0" width="18" height="36"/>
+</TextureAtlas>

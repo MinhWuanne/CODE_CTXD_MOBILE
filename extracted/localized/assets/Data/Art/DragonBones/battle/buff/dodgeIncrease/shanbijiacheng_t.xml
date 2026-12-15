@@ -1,0 +1,18 @@
+<TextureAtlas name="shanbijiacheng" imagePath="shanbijiacheng_t.png">
+ <SubTexture name="免伤加成_00001.png" x="606" y="504" width="200" height="250"/>
+ <SubTexture name="免伤加成_00003.png" x="404" y="252" width="200" height="250"/>
+ <SubTexture name="免伤加成_00005.png" x="404" y="0" width="200" height="250"/>
+ <SubTexture name="免伤加成_00007.png" x="0" y="756" width="200" height="250"/>
+ <SubTexture name="免伤加成_00009.png" x="202" y="252" width="200" height="250"/>
+ <SubTexture name="免伤加成_00011.png" x="606" y="0" width="200" height="250"/>
+ <SubTexture name="免伤加成_00013.png" x="808" y="252" width="200" height="250"/>
+ <SubTexture name="免伤加成_00015.png" x="202" y="504" width="200" height="250"/>
+ <SubTexture name="免伤加成_00017.png" x="808" y="0" width="200" height="250"/>
+ <SubTexture name="免伤加成_00019.png" x="404" y="504" width="200" height="250"/>
+ <SubTexture name="免伤加成_00021.png" x="0" y="252" width="200" height="250"/>
+ <SubTexture name="免伤加成_00023.png" x="606" y="252" width="200" height="250"/>
+ <SubTexture name="免伤加成_00025.png" x="202" y="0" width="200" height="250"/>
+ <SubTexture name="免伤加成_00027.png" x="0" y="0" width="200" height="250"/>
+ <SubTexture name="免伤加成_00029.png" x="0" y="504" width="200" height="250"/>
+ <SubTexture name="免伤加成_00031.png" x="808" y="504" width="200" height="250"/>
+</TextureAtlas>

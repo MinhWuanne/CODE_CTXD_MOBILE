@@ -1,0 +1,13 @@
+<TextureAtlas name="fanghuanying" imagePath="fanghuanying_t.png">
+ <SubTexture name="assets/png/001.png" x="1302" y="738" width="111" height="427"/>
+ <SubTexture name="assets/png/003.png" x="1088" y="0" width="214" height="746"/>
+ <SubTexture name="assets/png/005.png" x="847" y="0" width="241" height="745"/>
+ <SubTexture name="assets/png/007.png" x="578" y="0" width="269" height="746"/>
+ <SubTexture name="assets/png/009.png" x="300" y="0" width="278" height="745"/>
+ <SubTexture name="assets/png/011.png" x="0" y="0" width="300" height="747"/>
+ <SubTexture name="assets/png/013.png" x="1651" y="0" width="161" height="739"/>
+ <SubTexture name="assets/png/015.png" x="1477" y="0" width="174" height="738"/>
+ <SubTexture name="assets/png/017.png" x="1302" y="0" width="175" height="738"/>
+ <SubTexture name="assets/png/019.png" x="1812" y="729" width="154" height="728"/>
+ <SubTexture name="assets/png/021.png" x="1812" y="0" width="164" height="729"/>
+</TextureAtlas>

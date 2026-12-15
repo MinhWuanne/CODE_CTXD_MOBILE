@@ -1,0 +1,140 @@
+<dragonBones name="jiandonghua" frameRate="30" version="2.3">
+ <armature name="jiandonghua">
+  <bone name="图层 3">
+   <transform x="-0.5" y="9.95" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 1">
+   <transform x="-23.7" y="19.4" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 2">
+   <transform x="22.25" y="18.15" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 4">
+   <transform x="2.6" y="11.7" skX="-60" skY="-60" scX="-0.563614" scY="0.563614"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 3" parent="图层 3" z="0">
+    <display name="btn_miwu_zhandou.png" type="image">
+     <transform x="-56" y="-64" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+   <slot name="图层 1" parent="图层 1" z="1">
+    <display name="jian01" type="image">
+     <transform x="20.7" y="-19.4" skX="0" skY="0" scX="1" scY="1" pX="30.2" pY="29.95"/>
+    </display>
+   </slot>
+   <slot name="图层 2" parent="图层 2" z="2">
+    <display name="jian02" type="image">
+     <transform x="-19.2" y="-18.15" skX="0" skY="0" scX="1" scY="1" pX="31.5" pY="30.5"/>
+    </display>
+   </slot>
+   <slot name="图层 4" parent="图层 4" z="3">
+    <display name="assets/taotietuntian-PNG.baodian1/003.png" type="image">
+     <transform x="-227" y="-227" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/taotietuntian-PNG.baodian1/005.png" type="image">
+     <transform x="-160.5" y="-133.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/taotietuntian-PNG.baodian1/007.png" type="image">
+     <transform x="-158" y="-140" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/taotietuntian-PNG.baodian1/009.png" type="image">
+     <transform x="-153" y="-138" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/taotietuntian-PNG.baodian1/011.png" type="image">
+     <transform x="-135" y="-121.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/taotietuntian-PNG.baodian1/013.png" type="image">
+     <transform x="-138" y="-118" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/taotietuntian-PNG.baodian1/015.png" type="image">
+     <transform x="-137.5" y="-112.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/taotietuntian-PNG.baodian1/017.png" type="image">
+     <transform x="-116" y="-103" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="assets/taotietuntian-PNG.baodian1/019.png" type="image">
+     <transform x="-77" y="-86.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="jiandonghua" fadeInTime="0" duration="29" scale="1" loop="0" autoTween="0" tweenEasing="NaN">
+   <timeline name="图层 3" scale="1" offset="0">
+    <frame z="0" duration="29">
+     <transform x="-0.5" y="9.95" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="1" duration="11">
+     <transform x="-23.7" y="19.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="5">
+     <transform x="-23.7" y="19.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="3">
+     <transform x="-23.7" y="19.4" skX="-68.24" skY="-68.24" scX="1.000015" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="2">
+     <transform x="-23.7" y="19.4" skX="4.98" skY="4.98" scX="1.000015" scY="1.000015" pX="-0.05" pY="-0.05"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="2">
+     <transform x="-23.7" y="19.4" skX="-4.5" skY="-4.5" scX="0.999985" scY="0.999985" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" duration="6">
+     <transform x="-23.7" y="19.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 2" scale="1" offset="0">
+    <frame z="2" duration="11">
+     <transform x="22.25" y="18.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="5">
+     <transform x="22.25" y="18.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="3">
+     <transform x="22.25" y="18.15" skX="68.65" skY="68.65" scX="0.999985" scY="0.999985" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="2">
+     <transform x="22.25" y="18.15" skX="-5.94" skY="-5.94" scX="1" scY="1" pX="0" pY="0.05"/>
+    </frame>
+    <frame z="2" tweenEasing="0" duration="2">
+     <transform x="22.25" y="18.15" skX="3.21" skY="3.21" scX="1.000031" scY="1.000031" pX="0.05" pY="0"/>
+    </frame>
+    <frame z="2" duration="6">
+     <transform x="22.25" y="18.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 4" scale="1" offset="0">
+    <frame duration="19" displayIndex="-1"/>
+    <frame z="3" duration="1">
+     <transform x="2.6" y="11.7" skX="-60" skY="-60" scX="-0.563614" scY="0.563614" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="1" duration="1">
+     <transform x="0.05" y="-27.2" skX="-60" skY="-60" scX="-0.563614" scY="0.563614" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="2" duration="1">
+     <transform x="3.55" y="-28.2" skX="-60" skY="-60" scX="-0.563614" scY="0.563614" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="3" duration="1">
+     <transform x="4.8" y="-24.85" skX="-60" skY="-60" scX="-0.563614" scY="0.563614" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="4" duration="1">
+     <transform x="2.25" y="-15.25" skX="-60" skY="-60" scX="-0.563614" scY="0.563614" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="5" duration="1">
+     <transform x="1.2" y="-18.45" skX="-60" skY="-60" scX="-0.563614" scY="0.563614" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="6" duration="1">
+     <transform x="3.1" y="-18.9" skX="-60" skY="-60" scX="-0.563614" scY="0.563614" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="7" duration="1">
+     <transform x="8.45" y="-31.15" skX="-60" skY="-60" scX="-0.563614" scY="0.563614" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" displayIndex="8" duration="1">
+     <transform x="18.55" y="-48" skX="-60" skY="-60" scX="-0.563614" scY="0.563614" pX="0" pY="0"/>
+    </frame>
+    <frame duration="1" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

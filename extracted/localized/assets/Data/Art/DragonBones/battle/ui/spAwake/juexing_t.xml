@@ -1,0 +1,32 @@
+<TextureAtlas name="juexing1" imagePath="juexing_t.png">
+ <SubTexture name="assets/juexingtouxiang/001.png" x="1288" y="0" width="320" height="387"/>
+ <SubTexture name="assets/juexingtouxiang/002.png" x="1288" y="389" width="320" height="387"/>
+ <SubTexture name="assets/juexingtouxiang/003.png" x="1610" y="0" width="320" height="387"/>
+ <SubTexture name="assets/juexingtouxiang/004.png" x="644" y="392" width="320" height="386"/>
+ <SubTexture name="assets/juexingtouxiang/005.png" x="1610" y="389" width="320" height="386"/>
+ <SubTexture name="assets/juexingtouxiang/006.png" x="966" y="391" width="320" height="386"/>
+ <SubTexture name="assets/juexingtouxiang/007.png" x="966" y="779" width="320" height="382"/>
+ <SubTexture name="assets/juexingtouxiang/008.png" x="1288" y="778" width="320" height="382"/>
+ <SubTexture name="assets/juexingtouxiang/009.png" x="322" y="1540" width="320" height="372"/>
+ <SubTexture name="assets/juexingtouxiang/010.png" x="644" y="1544" width="320" height="370"/>
+ <SubTexture name="assets/juexingtouxiang/011.png" x="0" y="1544" width="320" height="370"/>
+ <SubTexture name="assets/juexingtouxiang/012.png" x="966" y="1542" width="320" height="371"/>
+ <SubTexture name="assets/juexingtouxiang/013.png" x="1610" y="1544" width="320" height="370"/>
+ <SubTexture name="assets/juexingtouxiang/014.png" x="1288" y="1544" width="320" height="370"/>
+ <SubTexture name="assets/juexingtouxiang/015.png" x="322" y="1165" width="320" height="373"/>
+ <SubTexture name="assets/juexingtouxiang/016.png" x="966" y="1163" width="320" height="377"/>
+ <SubTexture name="assets/juexingtouxiang/017.png" x="0" y="1165" width="320" height="377"/>
+ <SubTexture name="assets/juexingtouxiang/018.png" x="644" y="1163" width="320" height="379"/>
+ <SubTexture name="assets/juexingtouxiang/019.png" x="0" y="782" width="320" height="381"/>
+ <SubTexture name="assets/juexingtouxiang/020.png" x="644" y="780" width="320" height="381"/>
+ <SubTexture name="assets/juexingtouxiang/021.png" x="966" y="0" width="320" height="389"/>
+ <SubTexture name="assets/juexingtouxiang/022.png" x="322" y="0" width="320" height="394"/>
+ <SubTexture name="assets/juexingtouxiang/023.png" x="0" y="0" width="320" height="394"/>
+ <SubTexture name="assets/juexingtouxiang/024.png" x="644" y="0" width="320" height="390"/>
+ <SubTexture name="assets/juexingtouxiang/025.png" x="1610" y="1162" width="320" height="380"/>
+ <SubTexture name="assets/juexingtouxiang/026.png" x="1288" y="1162" width="320" height="380"/>
+ <SubTexture name="assets/juexingtouxiang/027.png" x="1610" y="777" width="320" height="383"/>
+ <SubTexture name="assets/juexingtouxiang/028.png" x="322" y="396" width="320" height="384"/>
+ <SubTexture name="assets/juexingtouxiang/029.png" x="0" y="396" width="320" height="384"/>
+ <SubTexture name="assets/juexingtouxiang/030.png" x="322" y="782" width="320" height="381"/>
+</TextureAtlas>

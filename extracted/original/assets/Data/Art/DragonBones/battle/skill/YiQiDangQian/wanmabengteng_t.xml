@@ -1,0 +1,31 @@
+<TextureAtlas name="wanmabengteng" imagePath="wanmabengteng_t.png">
+ <SubTexture name="assets/hit/001.png" x="1816" y="0" width="183" height="182"/>
+ <SubTexture name="assets/hit/002.png" x="615" y="252" width="264" height="243"/>
+ <SubTexture name="assets/hit/003.png" x="272" y="445" width="275" height="227"/>
+ <SubTexture name="assets/hit/004.png" x="1495" y="420" width="278" height="232"/>
+ <SubTexture name="assets/hit/005.png" x="0" y="252" width="272" height="244"/>
+ <SubTexture name="assets/hit/006.png" x="622" y="0" width="270" height="252"/>
+ <SubTexture name="assets/hit/007.png" x="1773" y="463" width="255" height="209"/>
+ <SubTexture name="assets/hit/008.png" x="612" y="495" width="244" height="195"/>
+ <SubTexture name="assets/hit/009.png" x="1442" y="652" width="130" height="95"/>
+ <SubTexture name="assets/hit/010.png" x="1572" y="652" width="83" height="95"/>
+ <SubTexture name="assets/hit/011.png" x="1312" y="630" width="130" height="106"/>
+ <SubTexture name="assets/hit/012.png" x="1655" y="652" width="104" height="51"/>
+ <SubTexture name="fafwe" x="547" y="445" width="65" height="65"/>
+ <SubTexture name="assets/conjure_tuowei/001.png" x="1141" y="630" width="171" height="119"/>
+ <SubTexture name="assets/conjure_tuowei/003.png" x="1816" y="182" width="207" height="152"/>
+ <SubTexture name="assets/conjure_tuowei/005.png" x="0" y="496" width="250" height="183"/>
+ <SubTexture name="assets/conjure_tuowei/007.png" x="856" y="630" width="285" height="211"/>
+ <SubTexture name="assets/conjure_tuowei/009.png" x="307" y="0" width="315" height="235"/>
+ <SubTexture name="assets/conjure_tuowei/011.png" x="0" y="0" width="307" height="252"/>
+ <SubTexture name="assets/conjure_tuowei/013.png" x="1816" y="334" width="200" height="129"/>
+ <SubTexture name="chongfeng_00000.png" x="1200" y="0" width="308" height="210"/>
+ <SubTexture name="chongfeng_00002.png" x="1187" y="420" width="308" height="210"/>
+ <SubTexture name="chongfeng_00004.png" x="892" y="0" width="308" height="210"/>
+ <SubTexture name="chongfeng_00006.png" x="1508" y="0" width="308" height="210"/>
+ <SubTexture name="chongfeng_00008.png" x="1508" y="210" width="308" height="210"/>
+ <SubTexture name="chongfeng_00010.png" x="879" y="420" width="308" height="210"/>
+ <SubTexture name="chongfeng_00012.png" x="892" y="210" width="308" height="210"/>
+ <SubTexture name="chongfeng_00014.png" x="1200" y="210" width="308" height="210"/>
+ <SubTexture name="chongfeng_00016.png" x="307" y="235" width="308" height="210"/>
+</TextureAtlas>

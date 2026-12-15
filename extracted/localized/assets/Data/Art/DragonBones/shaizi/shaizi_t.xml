@@ -1,0 +1,17 @@
+<TextureAtlas name="shaizi" imagePath="shaizi_t.png">
+ <SubTexture name="assets/shaizi/001.png" x="40" y="92" width="45" height="38"/>
+ <SubTexture name="assets/shaizi/002.png" x="0" y="0" width="46" height="42"/>
+ <SubTexture name="assets/shaizi/003.png" x="0" y="44" width="43" height="43"/>
+ <SubTexture name="assets/shaizi/004.png" x="0" y="89" width="38" height="45"/>
+ <SubTexture name="assets/shaizi/005.png" x="140" y="46" width="40" height="45"/>
+ <SubTexture name="assets/shaizi/006.png" x="95" y="0" width="43" height="45"/>
+ <SubTexture name="assets/shaizi/007.png" x="185" y="42" width="44" height="42"/>
+ <SubTexture name="assets/shaizi/008.png" x="88" y="89" width="45" height="38"/>
+ <SubTexture name="assets/shaizi/009.png" x="185" y="0" width="46" height="40"/>
+ <SubTexture name="assets/shaizi/010.png" x="48" y="0" width="45" height="43"/>
+ <SubTexture name="assets/shaizi/011.png" x="182" y="86" width="40" height="44"/>
+ <SubTexture name="assets/shaizi/012.png" x="135" y="93" width="38" height="45"/>
+ <SubTexture name="assets/shaizi/013.png" x="45" y="45" width="41" height="45"/>
+ <SubTexture name="assets/shaizi/014.png" x="140" y="0" width="43" height="44"/>
+ <SubTexture name="assets/shaizi/015.png" x="88" y="47" width="44" height="40"/>
+</TextureAtlas>

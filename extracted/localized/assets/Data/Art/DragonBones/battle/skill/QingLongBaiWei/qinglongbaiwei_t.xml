@@ -1,0 +1,26 @@
+<TextureAtlas name="qinglongbaiwei" imagePath="qinglongbaiwei_t.png">
+ <SubTexture name="assets/daoguang_kaishi/001.png" x="0" y="845" width="256" height="180"/>
+ <SubTexture name="assets/daoguang_kaishi/002.png" x="635" y="269" width="350" height="258"/>
+ <SubTexture name="assets/daoguang_kaishi/003.png" x="985" y="0" width="350" height="269"/>
+ <SubTexture name="assets/daoguang_xunhuan/001.png" x="1685" y="0" width="350" height="261"/>
+ <SubTexture name="assets/daoguang_xunhuan/002.png" x="944" y="527" width="350" height="250"/>
+ <SubTexture name="assets/daoguang_xunhuan/003.png" x="635" y="0" width="350" height="269"/>
+ <SubTexture name="assets/daoguang_xunhuan/004.png" x="1685" y="522" width="350" height="257"/>
+ <SubTexture name="assets/daoguang_xunhuan/005.png" x="594" y="527" width="350" height="253"/>
+ <SubTexture name="assets/daoguang_xunhuan/006.png" x="1335" y="524" width="350" height="255"/>
+ <SubTexture name="assets/daoguang_xunhuan/007.png" x="944" y="777" width="348" height="250"/>
+ <SubTexture name="assets/daoguang_xunhuan/008.png" x="1335" y="0" width="350" height="264"/>
+ <SubTexture name="assets/daoguang_xunhuan/009.png" x="1685" y="261" width="350" height="261"/>
+ <SubTexture name="assets/daoguang_xunhuan/010.png" x="985" y="269" width="350" height="258"/>
+ <SubTexture name="assets/daoguang_xunhuan/011.png" x="1292" y="779" width="339" height="243"/>
+ <SubTexture name="assets/daoguang_xunhuan/012.png" x="1335" y="264" width="350" height="260"/>
+ <SubTexture name="assets/shouji/001.png" x="0" y="0" width="318" height="318"/>
+ <SubTexture name="assets/shouji/002.png" x="318" y="0" width="317" height="317"/>
+ <SubTexture name="assets/shouji/003.png" x="528" y="780" width="237" height="237"/>
+ <SubTexture name="assets/shouji/004.png" x="1631" y="779" width="251" height="249"/>
+ <SubTexture name="assets/shouji/005.png" x="0" y="576" width="259" height="269"/>
+ <SubTexture name="assets/shouji/006.png" x="318" y="317" width="276" height="280"/>
+ <SubTexture name="assets/shouji/007.png" x="0" y="318" width="271" height="258"/>
+ <SubTexture name="assets/shouji/008.png" x="259" y="597" width="269" height="236"/>
+ <SubTexture name="assets/shouji/009.png" x="259" y="833" width="226" height="226"/>
+</TextureAtlas>

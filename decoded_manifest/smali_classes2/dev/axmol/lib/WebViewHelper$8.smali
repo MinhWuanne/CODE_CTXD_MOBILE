@@ -1,0 +1,75 @@
+.class Ldev/axmol/lib/WebViewHelper$8;
+.super Ljava/lang/Object;
+.source "WebViewHelper.java"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Ldev/axmol/lib/WebViewHelper;->setJavascriptInterfaceScheme(ILjava/lang/String;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic val$index:I
+
+.field final synthetic val$scheme:Ljava/lang/String;
+
+
+# direct methods
+.method constructor <init>(ILjava/lang/String;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 203
+    iput p1, p0, Ldev/axmol/lib/WebViewHelper$8;->val$index:I
+
+    iput-object p2, p0, Ldev/axmol/lib/WebViewHelper$8;->val$scheme:Ljava/lang/String;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 2
+
+    .line 206
+    invoke-static {}, Ldev/axmol/lib/WebViewHelper;->-$$Nest$sfgetwebViews()Landroid/util/SparseArray;
+
+    move-result-object v0
+
+    iget v1, p0, Ldev/axmol/lib/WebViewHelper$8;->val$index:I
+
+    invoke-virtual {v0, v1}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ldev/axmol/lib/AxmolWebView;
+
+    .line 207
+    .local v0, "webView":Ldev/axmol/lib/AxmolWebView;
+    if-eqz v0, :cond_0
+
+    .line 208
+    iget-object v1, p0, Ldev/axmol/lib/WebViewHelper$8;->val$scheme:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ldev/axmol/lib/AxmolWebView;->setJavascriptInterfaceScheme(Ljava/lang/String;)V
+
+    .line 210
+    :cond_0
+    return-void
+.end method

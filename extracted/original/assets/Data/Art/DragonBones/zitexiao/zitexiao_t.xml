@@ -1,0 +1,7 @@
+<TextureAtlas name="zitexiao" imagePath="zitexiao_t.png">
+ <SubTexture name="shengpin/sprite 9" x="724" y="0" width="243" height="70"/>
+ <SubTexture name="shengpin/sprite 11" x="724" y="71" width="172" height="43"/>
+ <SubTexture name="shengpin/sprite 15" x="968" y="0" width="33" height="33"/>
+ <SubTexture name="shengpin/di" x="0" y="0" width="722" height="406"/>
+ <SubTexture name="shengpin/di2" x="0" y="408" width="590" height="227"/>
+</TextureAtlas>

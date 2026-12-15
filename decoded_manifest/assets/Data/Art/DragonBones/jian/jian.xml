@@ -1,0 +1,205 @@
+<dragonBones name="战斗" frameRate="30" version="2.3">
+ <armature name="jiandonghua">
+  <bone name="图层 1">
+   <transform x="-23.7" y="19.4" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 2">
+   <transform x="22.25" y="18.15" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 9">
+   <transform x="0" y="1.9" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 13">
+   <transform x="-23.7" y="19.4" skX="4.98" skY="4.98" scX="1.000015" scY="1.000015"/>
+  </bone>
+  <bone name="图层 12">
+   <transform x="22.25" y="18.15" skX="-5.94" skY="-5.94" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 8">
+   <transform x="-21.05" y="-2.85" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <bone name="图层 11">
+   <transform x="16.25" y="-3.85" skX="0" skY="0" scX="1" scY="1"/>
+  </bone>
+  <skin name="default">
+   <slot name="图层 1" parent="图层 1" z="0">
+    <display name="jian01" type="image">
+     <transform x="20.7" y="-19.4" skX="0" skY="0" scX="1" scY="1" pX="39.5" pY="38"/>
+    </display>
+   </slot>
+   <slot name="图层 2" parent="图层 2" z="1">
+    <display name="jian02" type="image">
+     <transform x="-19.2" y="-18.15" skX="0" skY="0" scX="1" scY="1" pX="39.5" pY="38"/>
+    </display>
+   </slot>
+   <slot name="图层 9" parent="图层 9" z="2">
+    <display name="__dbTextures/jiandonghua/图层 9_19" type="image">
+     <transform x="-35.15" y="-26.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/jiandonghua/图层 9_20" type="image">
+     <transform x="-34.2" y="-30.05" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/jiandonghua/图层 9_21" type="image">
+     <transform x="-33.3" y="-32.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+   <slot name="图层 13" parent="图层 13" z="3" blendMode="add">
+    <display name="jian01" type="image">
+     <transform x="20.65" y="-19.45" skX="0" skY="0" scX="1" scY="1" pX="39.5" pY="38"/>
+    </display>
+   </slot>
+   <slot name="图层 12" parent="图层 12" z="4" blendMode="add">
+    <display name="jian02" type="image">
+     <transform x="-19.2" y="-18.1" skX="0" skY="0" scX="1" scY="1" pX="39.5" pY="38"/>
+    </display>
+   </slot>
+   <slot name="图层 8" parent="图层 8" z="5">
+    <display name="__dbTextures/jiandonghua/图层 8_19" type="image">
+     <transform x="-22.55" y="-22.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/jiandonghua/图层 8_20" type="image">
+     <transform x="-25.5" y="-30.95" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/jiandonghua/图层 8_21" type="image">
+     <transform x="-29.55" y="-31.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/jiandonghua/图层 8_22" type="image">
+     <transform x="-27.05" y="-31.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/jiandonghua/图层 8_23" type="image">
+     <transform x="-21.6" y="-17.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+   <slot name="图层 11" parent="图层 11" z="6">
+    <display name="__dbTextures/jiandonghua/图层 11_19" type="image">
+     <transform x="-22.55" y="-25.25" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/jiandonghua/图层 11_20" type="image">
+     <transform x="-25.5" y="-30.95" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/jiandonghua/图层 11_21" type="image">
+     <transform x="-29.55" y="-31.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/jiandonghua/图层 11_22" type="image">
+     <transform x="-27.05" y="-31.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+    <display name="__dbTextures/jiandonghua/图层 11_23" type="image">
+     <transform x="-21.6" y="-17.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </display>
+   </slot>
+  </skin>
+  <animation name="jiandonghua" fadeInTime="0.3" duration="28" scale="1" loop="0" autoTween="1" tweenEasing="NaN">
+   <timeline name="图层 1" scale="1" offset="0">
+    <frame z="0" duration="11">
+     <transform x="-23.7" y="19.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="5">
+     <transform x="-23.7" y="19.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="3">
+     <transform x="-23.7" y="19.4" skX="-68.24" skY="-68.24" scX="1.000015" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="2">
+     <transform x="-23.7" y="19.4" skX="4.98" skY="4.98" scX="1.000015" scY="1.000015" pX="-0.05" pY="-0.05"/>
+    </frame>
+    <frame z="0" tweenEasing="0" duration="2">
+     <transform x="-23.7" y="19.4" skX="-4.5" skY="-4.5" scX="0.999985" scY="0.999985" pX="0" pY="0"/>
+    </frame>
+    <frame z="0" duration="5">
+     <transform x="-23.7" y="19.4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 2" scale="1" offset="0">
+    <frame z="1" duration="11">
+     <transform x="22.25" y="18.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="5">
+     <transform x="22.25" y="18.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="3">
+     <transform x="22.25" y="18.15" skX="68.65" skY="68.65" scX="0.999985" scY="0.999985" pX="0" pY="0"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="2">
+     <transform x="22.25" y="18.15" skX="-5.94" skY="-5.94" scX="1" scY="1" pX="0" pY="0.05"/>
+    </frame>
+    <frame z="1" tweenEasing="0" duration="2">
+     <transform x="22.25" y="18.15" skX="3.21" skY="3.21" scX="1.000031" scY="1.000031" pX="0.05" pY="0"/>
+    </frame>
+    <frame z="1" duration="5">
+     <transform x="22.25" y="18.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+   </timeline>
+   <timeline name="图层 9" scale="1" offset="0">
+    <frame duration="19" displayIndex="-1"/>
+    <frame z="2" tweenEasing="NaN" duration="1">
+     <transform x="0" y="1.9" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="1" tweenEasing="NaN" duration="1">
+     <transform x="-0.25" y="-0.15" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="2" displayIndex="2" tweenEasing="NaN" duration="1">
+     <transform x="-0.4" y="-1.9" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="6" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 13" scale="1" offset="0">
+    <frame duration="19" displayIndex="-1"/>
+    <frame z="3" tweenEasing="0" duration="2">
+     <transform x="-23.7" y="19.4" skX="4.98" skY="4.98" scX="1.000015" scY="1.000015" pX="0" pY="0"/>
+    </frame>
+    <frame z="3" duration="1">
+     <transform x="-23.7" y="19.4" skX="-4.5" skY="-4.5" scX="0.999985" scY="0.999985" pX="0.05" pY="0.05"/>
+    </frame>
+    <frame duration="6" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 12" scale="1" offset="0">
+    <frame duration="19" displayIndex="-1"/>
+    <frame z="4" tweenEasing="0" duration="2">
+     <transform x="22.25" y="18.15" skX="-5.94" skY="-5.94" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="4" duration="1">
+     <transform x="22.25" y="18.15" skX="3.21" skY="3.21" scX="1.000031" scY="1.000031" pX="0.05" pY="-0.05"/>
+    </frame>
+    <frame duration="6" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 8" scale="1" offset="0">
+    <frame duration="19" displayIndex="-1"/>
+    <frame z="5" tweenEasing="NaN" duration="1">
+     <transform x="-21.05" y="-2.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="1" tweenEasing="NaN" duration="1">
+     <transform x="-27.95" y="-4.95" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="2" tweenEasing="NaN" duration="1">
+     <transform x="-27.15" y="-5.5" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="3" tweenEasing="NaN" duration="1">
+     <transform x="-31.45" y="-4.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="5" displayIndex="4" tweenEasing="NaN" duration="1">
+     <transform x="-38.7" y="-8.25" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="4" displayIndex="-1"/>
+   </timeline>
+   <timeline name="图层 11" scale="1" offset="0">
+    <frame duration="19" displayIndex="-1"/>
+    <frame z="6" tweenEasing="NaN" duration="1">
+     <transform x="16.25" y="-3.85" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" displayIndex="1" tweenEasing="NaN" duration="1">
+     <transform x="23.1" y="-3.45" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" displayIndex="2" tweenEasing="NaN" duration="1">
+     <transform x="22.3" y="-4" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" displayIndex="3" tweenEasing="NaN" duration="1">
+     <transform x="26.65" y="-2.95" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame z="6" displayIndex="4" tweenEasing="NaN" duration="1">
+     <transform x="33.85" y="-6.75" skX="0" skY="0" scX="1" scY="1" pX="0" pY="0"/>
+    </frame>
+    <frame duration="4" displayIndex="-1"/>
+   </timeline>
+  </animation>
+ </armature>
+</dragonBones>

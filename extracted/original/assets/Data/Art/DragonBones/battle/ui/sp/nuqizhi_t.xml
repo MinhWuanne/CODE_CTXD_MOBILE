@@ -1,0 +1,35 @@
+<TextureAtlas name="nuqizhi" imagePath="nuqizhi_t.png">
+ <SubTexture name="gste4" x="358" y="250" width="32" height="56"/>
+ <SubTexture name="jiantou" x="392" y="250" width="22" height="17"/>
+ <SubTexture name="assets/huo/001.png" x="1813" y="728" width="225" height="233"/>
+ <SubTexture name="assets/huo/002.png" x="1586" y="492" width="225" height="236"/>
+ <SubTexture name="assets/huo/003.png" x="681" y="492" width="225" height="236"/>
+ <SubTexture name="assets/huo/004.png" x="453" y="0" width="225" height="246"/>
+ <SubTexture name="assets/huo/005.png" x="0" y="0" width="225" height="247"/>
+ <SubTexture name="assets/huo/006.png" x="1812" y="0" width="224" height="244"/>
+ <SubTexture name="assets/huo/007.png" x="680" y="0" width="224" height="247"/>
+ <SubTexture name="assets/huo/008.png" x="227" y="0" width="224" height="248"/>
+ <SubTexture name="assets/huo/009.png" x="1359" y="0" width="224" height="245"/>
+ <SubTexture name="assets/huo/010.png" x="1585" y="245" width="224" height="244"/>
+ <SubTexture name="assets/huo/011.png" x="1359" y="247" width="224" height="242"/>
+ <SubTexture name="assets/huo/012.png" x="680" y="249" width="224" height="241"/>
+ <SubTexture name="assets/huo/013.png" x="906" y="247" width="224" height="243"/>
+ <SubTexture name="assets/huo/014.png" x="1811" y="246" width="224" height="244"/>
+ <SubTexture name="assets/huo/015.png" x="1133" y="0" width="224" height="245"/>
+ <SubTexture name="assets/huo/016.png" x="1132" y="247" width="225" height="241"/>
+ <SubTexture name="assets/huo/017.png" x="0" y="249" width="225" height="241"/>
+ <SubTexture name="assets/huo/018.png" x="453" y="248" width="225" height="241"/>
+ <SubTexture name="assets/huo/019.png" x="1359" y="491" width="225" height="237"/>
+ <SubTexture name="assets/huo/020.png" x="454" y="730" width="225" height="230"/>
+ <SubTexture name="assets/huo/021.png" x="908" y="730" width="225" height="229"/>
+ <SubTexture name="assets/huo/022.png" x="681" y="730" width="225" height="229"/>
+ <SubTexture name="assets/huo/023.png" x="0" y="730" width="225" height="231"/>
+ <SubTexture name="assets/huo/024.png" x="1813" y="492" width="225" height="234"/>
+ <SubTexture name="assets/huo/025.png" x="0" y="492" width="225" height="236"/>
+ <SubTexture name="assets/huo/026.png" x="1585" y="0" width="225" height="243"/>
+ <SubTexture name="assets/huo/027.png" x="906" y="0" width="225" height="245"/>
+ <SubTexture name="assets/huo/028.png" x="454" y="492" width="225" height="236"/>
+ <SubTexture name="assets/huo/029.png" x="227" y="491" width="225" height="238"/>
+ <SubTexture name="assets/huo/030.png" x="1132" y="490" width="225" height="238"/>
+ <SubTexture name="quan_00000副本.png" x="227" y="250" width="129" height="129"/>
+</TextureAtlas>

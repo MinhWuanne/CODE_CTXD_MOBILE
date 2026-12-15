@@ -1,0 +1,5 @@
+<TextureAtlas name="shenjiang" imagePath="shenjiang_t.png">
+ <SubTexture name="export/quandi" x="949" y="0" width="944" height="646"/>
+ <SubTexture name="export/guangquan" x="0" y="0" width="948" height="942"/>
+ <SubTexture name="export/guang" x="949" y="647" width="749" height="743"/>
+</TextureAtlas>

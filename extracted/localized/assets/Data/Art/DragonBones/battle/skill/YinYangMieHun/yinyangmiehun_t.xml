@@ -1,0 +1,36 @@
+<TextureAtlas name="yinyangmiehun" imagePath="yinyangmiehun_t.png">
+ <SubTexture name="liandao" x="483" y="460" width="304" height="303"/>
+ <SubTexture name="assets/shouji/003.png" x="1213" y="1192" width="220" height="139"/>
+ <SubTexture name="assets/shouji/005.png" x="1473" y="1065" width="257" height="220"/>
+ <SubTexture name="assets/shouji/007.png" x="0" y="1024" width="285" height="239"/>
+ <SubTexture name="assets/shouji/011.png" x="1473" y="820" width="287" height="245"/>
+ <SubTexture name="assets/shouji/014.png" x="483" y="763" width="299" height="266"/>
+ <SubTexture name="assets/shouji/015.png" x="0" y="460" width="358" height="333"/>
+ <SubTexture name="assets/shouji/016.png" x="1492" y="420" width="437" height="400"/>
+ <SubTexture name="assets/shouji/017.png" x="986" y="0" width="506" height="440"/>
+ <SubTexture name="assets/shouji/019.png" x="0" y="0" width="496" height="460"/>
+ <SubTexture name="assets/shouji/020.png" x="496" y="0" width="490" height="460"/>
+ <SubTexture name="assets/shouji/022.png" x="1492" y="0" width="482" height="420"/>
+ <SubTexture name="assets/shouji/023.png" x="986" y="440" width="467" height="338"/>
+ <SubTexture name="assets/shouji/024.png" x="0" y="793" width="319" height="231"/>
+ <SubTexture name="assets/shouji/026.png" x="1730" y="1234" width="299" height="159"/>
+ <SubTexture name="feijian_0000.png" x="432" y="460" width="51" height="352"/>
+ <SubTexture name="di" x="285" y="1228" width="293" height="173"/>
+ <SubTexture name="jianzong_0000.png" x="1760" y="820" width="74" height="414"/>
+ <SubTexture name="jianzong_0001.png" x="787" y="460" width="74" height="414"/>
+ <SubTexture name="jianzong_0003.png" x="1974" y="414" width="74" height="414"/>
+ <SubTexture name="jianzong_0004.png" x="1974" y="0" width="74" height="414"/>
+ <SubTexture name="jianzong_0005.png" x="1251" y="778" width="74" height="414"/>
+ <SubTexture name="jianzong_0007.png" x="1399" y="778" width="74" height="414"/>
+ <SubTexture name="jianzong_0009.png" x="358" y="460" width="74" height="414"/>
+ <SubTexture name="jianzong_0010.png" x="1325" y="778" width="74" height="414"/>
+ <SubTexture name="jianzong_0011.png" x="861" y="460" width="74" height="414"/>
+ <SubTexture name="assets/shifa/003.png" x="905" y="1034" width="308" height="184"/>
+ <SubTexture name="assets/shifa/005.png" x="603" y="1029" width="302" height="195"/>
+ <SubTexture name="assets/shifa/007.png" x="905" y="1218" width="284" height="189"/>
+ <SubTexture name="assets/shifa/010.png" x="0" y="1263" width="266" height="185"/>
+ <SubTexture name="assets/shifa/011.png" x="603" y="1224" width="274" height="196"/>
+ <SubTexture name="assets/shifa/013.png" x="935" y="778" width="316" height="256"/>
+ <SubTexture name="assets/shifa/015.png" x="285" y="1029" width="318" height="199"/>
+ <SubTexture name="assets/shifa/018.png" x="1834" y="820" width="131" height="76"/>
+</TextureAtlas>

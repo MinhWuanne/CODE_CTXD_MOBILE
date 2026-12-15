@@ -1,0 +1,10 @@
+<TextureAtlas name="fangyulijiacheng" imagePath="fangyulijiacheng_t.png">
+ <SubTexture name="fybuff_00002.png" x="604" y="302" width="300" height="300"/>
+ <SubTexture name="fybuff_00003.png" x="604" y="0" width="300" height="300"/>
+ <SubTexture name="fybuff_00004.png" x="0" y="0" width="300" height="300"/>
+ <SubTexture name="fybuff_00005.png" x="302" y="0" width="300" height="300"/>
+ <SubTexture name="fybuff_00006.png" x="302" y="604" width="300" height="300"/>
+ <SubTexture name="fybuff_00007.png" x="0" y="604" width="300" height="300"/>
+ <SubTexture name="fybuff_00000.png" x="302" y="302" width="300" height="300"/>
+ <SubTexture name="fybuff_00001.png" x="0" y="302" width="300" height="300"/>
+</TextureAtlas>
