@@ -1,0 +1,16 @@
+{
+  "gateway": { "host": "0.0.0.0", "port": 4001 },
+  "game": {
+    "host": "0.0.0.0",
+    "port": 9000,
+    "advertiseHost": "127.0.0.1",
+    "serverId": 1,
+    "serverName": "CTXD Local Test",
+    "serverState": 2,
+    "isNew": true,
+    "realmId": 1,
+    "realmName": "Local Test Realm",
+    "productLineId": 70
+  },
+  "announcement": { "title": "Local test server", "text": "" }
+}
