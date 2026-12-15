@@ -1,0 +1,4 @@
+server.config.json
+logs/
+captures/
+node_modules/
