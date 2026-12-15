@@ -1,0 +1,28 @@
+name: Windows Server Prototype
+
+on:
+  push:
+    branches:
+      - prototype/windows-server
+    paths:
+      - "server/**"
+      - ".github/workflows/server-prototype.yml"
+  pull_request:
+    paths:
+      - "server/**"
+      - ".github/workflows/server-prototype.yml"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run gateway tests
+        working-directory: server
+        run: npm test
