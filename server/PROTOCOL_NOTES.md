@@ -28,7 +28,7 @@ Observed HTTP commands in `LoginMgr.lua`:
 | `getRecommendInfo` | `productLineId`, `tagId`, `channel`, `version`, `userId`, `yx` | `state`, `data.recentList`, `data.recommandList` |
 | `getServerInfoByServerId` | `productId`, `serverId`, `tagId`, `channel`, `version`, `yx` | `state`, `data` |
 
-The Lua code checks `UserDefine.MsgRecvOK`; the numeric value of that constant has not yet been verified. Do not hardcode a guessed success value.
+The Lua code checks `UserDefine.MsgRecvOK`, which is explicitly set to **1** in `san_slgConstants.lua`. The common response envelope therefore needs at least `state` and `data`; error handlers also read `data.msg`.
 
 ## 2. TCP message bodies
 
@@ -81,3 +81,29 @@ Do not assume the current configured build channel uses the Vietnam/Mobo login b
 - Original server-side validation, database schema, and game-state logic.
 
 These must be verified before implementing a production-compatible gateway or TCP server.
+
+
+## 5. Server selection record and status
+
+The selected-server object consumed by the client contains these fields:
+
+- `serverTcpPort`: TCP port used by `Network.Connect`.
+- `serverHost`: TCP host/IP used by `Network.Connect`.
+- `serverId`: server identifier sent to `getRoleList` and `createRole`.
+- `serverName`: display name.
+- `serverState`: availability state.
+- `isNew`: whether the server is new.
+
+The login UI interprets server states as: `0` hidden/unavailable, `1` busy, `2` smooth, `3` maintenance. Before connecting, it blocks entry when the selected server state is `0` or `3`.
+
+## 6. Channel configuration and local account web flow
+
+The checked-in localized `constant_config.lua` sets `buildChannel = "701"`. `GameConfig.lua` maps 701/702 to product ID 70 and leaves the login gateway at `http://160.250.133.81:4001`. Vietnam channels 411/412 map to product ID 41 and set the gateway host to `192.168.1.111`; `ProductLine.lua` enables `useMobo` for those Vietnam channels. These are distinct configurations.
+
+The Windows/local account path in `LoginView.lua` calls `user@login` (or `user@createUser` for a new account) after the game TCP connection succeeds. The Android SDK path instead calls the channel-specific third-party login command.
+
+The localized Android login view also contains a native account dialog that receives a web base URL ending in `/qqsg`. Its callback expects JSON containing `ok`, `username`, and optionally `password`. When the configured host is empty, localhost, or 127.0.0.1, the current client helper substitutes the production host `160.250.133.81`; a local test build must account for this fallback rather than assuming it will call localhost.
+
+## 7. Vietnam TCP host mapping
+
+The packaged `assets/Data/Config/domain_to_ip.txt` maps the game hostnames `s1-32.vgplay.vn` through `s14-32.vgplay.vn` to fixed IPv4 addresses. `Network.Connect` calls `FixIp` before opening the TCP connection; this function swaps a hostname for its mapped IP (or the reverse) using that file. This mapping is for the game-server TCP hosts, not the HTTP login gateway.
